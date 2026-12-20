@@ -1,0 +1,40 @@
+name: crawler-benchmark-oss
+services:
+  redis:
+    image: redis:alpine
+  rabbitmq:
+    image: rabbitmq:3-management
+    healthcheck:
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "check_running"]
+      interval: 5s
+      retries: 12
+  nuq-postgres:
+    image: ghcr.io/firecrawl/nuq-postgres:latest
+    environment:
+      POSTGRES_PASSWORD: postgres
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 5s
+      retries: 12
+  api:
+    image: ghcr.io/firecrawl/firecrawl:latest
+    command: node dist/src/harness.js --start-docker
+    ports: ["127.0.0.1:33002:3002"]
+    depends_on:
+      redis: {condition: service_started}
+      rabbitmq: {condition: service_healthy}
+      nuq-postgres: {condition: service_healthy}
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3002
+      ENV: local
+      USE_DB_AUTHENTICATION: "false"
+      OPENAI_API_KEY: ${WCODE_API_KEY:?missing WCODE_API_KEY}
+      OPENAI_BASE_URL: https://wcode.net/api/gpt/v1
+      MODEL_NAME: qwen3.5-35b-a3b
+      REDIS_URL: redis://redis:6379
+      REDIS_RATE_LIMIT_URL: redis://redis:6379
+      POSTGRES_HOST: nuq-postgres
+      NUQ_RABBITMQ_URL: amqp://rabbitmq:5672
+      NUQ_WORKER_COUNT: 2
+      NUM_WORKERS_PER_QUEUE: 3

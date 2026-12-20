@@ -1,0 +1,3321 @@
+{
+  "config": {
+    "method": "crawl4ai",
+    "version": "0.8.0",
+    "model": "qwen3.5-35b-a3b",
+    "dataset_sha256": "b846e65f81d20441b9b73d853a72f0f108f5e7336feafdcb08f6df2420b0b2ec"
+  },
+  "summary": {
+    "schema_valid": 0.93,
+    "precision": 0.21586721611721613,
+    "recall": 0.2220952380952381,
+    "f1": 0.21746964224286205,
+    "exact_match": 0.15,
+    "n": 100,
+    "success_rate": 0.93
+  },
+  "rows": [
+    {
+      "page_id": "docs_python_org_3_library_stdtypes_html",
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "html_sha256": "c344aae7f7c0bdfe42c537130c9adf7b5519ee47b4efdad367d178b35a73dbf5",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "operation": "`x in s`",
+            "description": "`True` if an item of _s_ is equal to _x_ , else `False`"
+          },
+          {
+            "operation": "`x not in s`",
+            "description": "`False` if an item of _s_ is equal to _x_ , else `True`"
+          },
+          {
+            "operation": "`s + t`",
+            "description": "the concatenation of _s_ and _t_"
+          },
+          {
+            "operation": "`s * n` or `n * s`",
+            "description": "equivalent to adding _s_ to itself _n_ times"
+          },
+          {
+            "operation": "`s[i]`",
+            "description": "_i_ th item of _s_ , origin 0"
+          },
+          {
+            "operation": "`s[i:j]`",
+            "description": "slice of _s_ from _i_ to _j_"
+          },
+          {
+            "operation": "`s[i:j:k]`",
+            "description": "slice of _s_ from _i_ to _j_ with step _k_"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_os_html",
+      "url": "https://docs.python.org/3/library/os.html",
+      "html_sha256": "6276dd6d8778d92f92cccf4b4846093ae68052ce56e5f430f4a61ad00148693a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "clock_id": "* [`time.CLOCK_REALTIME`](https://docs.python.org/3/library/time.html#time.CLOCK_REALTIME \\\"time.CLOCK_REALTIME\\\")",
+            "behavior": "If _clockid_ is [`time.CLOCK_REALTIME`](https://docs.python.org/3/library/time.html#time.CLOCK_REALTIME \\\"time.CLOCK_REALTIME\\\"), a settable system-wide real-time clock is used. If system clock is changed, timer setting need to be updated."
+          },
+          {
+            "clock_id": "* [`time.CLOCK_MONOTONIC`](https://docs.python.org/3/library/time.html#time.CLOCK_MONOTONIC \\\"time.CLOCK_MONOTONIC\\\")",
+            "behavior": "If _clockid_ is [`time.CLOCK_MONOTONIC`](https://docs.python.org/3/library/time.html#time.CLOCK_MONOTONIC \\\"time.CLOCK_MONOTONIC\\\"), a non-settable monotonically increasing clock is used. Even if the system clock is changed, the timer setting will not be affected."
+          },
+          {
+            "clock_id": "* [`time.CLOCK_BOOTTIME`](https://docs.python.org/3/library/time.html#time.CLOCK_BOOTTIME \\\"time.CLOCK_BOOTTIME\\\") (Since Linux 3.15 for timerfd_create)",
+            "behavior": "If _clockid_ is [`time.CLOCK_BOOTTIME`](https://docs.python.org/3/library/time.html#time.CLOCK_BOOTTIME \\\"time.CLOCK_BOOTTIME\\\"), same as [`time.CLOCK_MONOTONIC`](https://docs.python.org/3/library/time.html#time.CLOCK_MONOTONIC \\\"time.CLOCK_MONOTONIC\\\" except it includes any time that the system is suspended."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_multiprocessing_html",
+      "url": "https://docs.python.org/3/library/multiprocessing.html",
+      "html_sha256": "76246c77971e464a9a8b991c3e9b891adc74d26c7c5d38fa55ac944c8ffbd38d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "group",
+            "default": "None_",
+            "description": "_group_ should always be `None`; it exists solely for compatibility with [`threading.Thread`](https://docs.python.org/3/library/threading.html#threading.Thread \"threading.Thread\")."
+          },
+          {
+            "parameter": "target",
+            "default": "None_",
+            "description": "_target_ is the callable object to be invoked by the [`run()`](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Process.run \"multiprocessing.Process.run\") method. It defaults to `None`, meaning nothing is called."
+          },
+          {
+            "parameter": "name",
+            "default": "None_",
+            "description": "_name_ is the process name (see [`name`](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Process.name \"multiprocessing.Process.name\") for more details)."
+          },
+          {
+            "parameter": "args",
+            "default": "()_",
+            "description": "_args_ is the argument tuple for the target invocation."
+          },
+          {
+            "parameter": "kwargs",
+            "default": "{}_",
+            "description": "_kwargs_ is a dictionary of keyword arguments for the target invocation."
+          },
+          {
+            "parameter": "daemon",
+            "default": "None_",
+            "description": "If provided, the keyword-only _daemon_ argument sets the process [`daemon`](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Process.daemon \"multiprocessing.Process.daemon\") flag to `True` or `False`. If `None` (the default), this flag will be inherited from the creating process."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_datetime_html",
+      "url": "https://docs.python.org/3/library/datetime.html",
+      "html_sha256": "25cdf5b81d5ea320cbf3fd7b8dce88e0e0a9050709018af4e0dba254e5701743",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "Missing items array: ['parameter', 'constraint', 'error']",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_ctypes_html",
+      "url": "https://docs.python.org/3/library/ctypes.html",
+      "html_sha256": "31ca92df8b78e3e4f1a8a89ad54c9e33b33e9a2b5eddf4e1dea271ec016f4306",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "ctypes_type": "[`c_int`](https://docs.python.org/3/library/ctypes.html#ctypes.c_int \\\"ctypes.c_int\\\")",
+            "c_type": "int",
+            "python_type": "[`int`](https://docs.python.org/3/library/functions.html#int \\\"int\\\")",
+            "type_code": "`\\'i\\'`"
+          },
+          {
+            "ctypes_type": "[`c_uint`](https://docs.python.org/3/library/ctypes.html#ctypes.c_uint \\\"ctypes.c_uint\\\")",
+            "c_type": "unsignedint",
+            "python_type": "[`int`](https://docs.python.org/3/library/functions.html#int \\\"int\\\")",
+            "type_code": "`\\'I\\'`"
+          },
+          {
+            "ctypes_type": "[`c_long`](https://docs.python.org/3/library/ctypes.html#ctypes.c_long \\\"ctypes.c_long\\\")",
+            "c_type": "long",
+            "python_type": "[`int`](https://docs.python.org/3/library/functions.html#int \\\"int\\\")",
+            "type_code": "`\\'l\\'`"
+          },
+          {
+            "ctypes_type": "[`c_longlong`](https://docs.python.org/3/library/ctypes.html#ctypes.c_longlong \\\"ctypes.c_longlong\\\")",
+            "c_type": "longlong",
+            "python_type": "[`int`](https://docs.python.org/3/library/functions.html#int \\\"int\\\")",
+            "type_code": "`\\'q\\'`"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_ssl_html",
+      "url": "https://docs.python.org/3/library/ssl.html",
+      "html_sha256": "591828322b0127f7092ff734e0c910cddfe4d9b1145690ae1721f590254eb7cd",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "[`PROTOCOL_TLS_CLIENT`](https://docs.python.org/3/library/ssl.html#ssl.PROTOCOL_TLS_CLIENT \\\\\"ssl.PROTOCOL_TLS_CLIENT\\\\\") or [`PROTOCOL_TLS_SERVER`](https://docs.python.org/3/library/ssl.html#ssl.PROTOCOL_TLS_SERVER \\\\\"ssl.PROTOCOL_TLS_SERVER\\\\\")",
+          "[`OP_NO_SSLv2`](https://docs.python.org/3/library/ssl.html#ssl.OP_NO_SSLv2 \\\\\"ssl.OP_NO_SSLv2\\\\\")",
+          "[`OP_NO_SSLv3`](https://docs.python.org/3/library/ssl.html#ssl.OP_NO_SSLv3 \\\\\"ssl.OP_NO_SSLv3\\\\\")",
+          "high encryption cipher suites without RC4 and without unauthenticated cipher suites",
+          "sets [`verify_mode`](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.verify_mode \\\\\"ssl.SSLContext.verify_mode\\\\\") to [`CERT_REQUIRED`](https://docs.python.org/3/library/ssl.html#ssl.CERT_REQUIRED \\\\\"ssl.CERT_REQUIRED\\\\\")",
+          "loads CA certificates (when at least one of _cafile_ , _capath_ or _cadata_ is given) or uses [`SSLContext.load_default_certs()`](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.load_default_certs \\\\\"ssl.SSLContext.load_default_certs\\\\\") to load default CA certificates",
+          "When [`keylog_filename`](https://docs.python.org/3/library/ssl.html#ssl.SSLContext.keylog_filename \\\\\"ssl.SSLContext.keylog_filename\\\\\") is supported and the environment variable `SSLKEYLOGFILE` is set, `create_default_context()` enables key logging.",
+          "[`VERIFY_X509_PARTIAL_CHAIN`](https://docs.python.org/3/library/ssl.html#ssl.VERIFY_X509_PARTIAL_CHAIN \\\\\"ssl.VERIFY_X509_PARTIAL_CHAIN\\\\\") and [`VERIFY_X509_STRICT`](https://docs.python.org/3/library/ssl.html#ssl.VERIFY_X509_STRICT \\\\\"ssl.VERIFY_X509_STRICT\\\\\")"
+        ]
+      },
+      "precision": 0.125,
+      "recall": 0.14285714285714285,
+      "f1": 0.13333333333333333,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_functions_html",
+      "url": "https://docs.python.org/3/library/functions.html",
+      "html_sha256": "a3330c3c28f4c1edfb94372d7684e6b03cbed9b6c2340b60c065e75bf55e711a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "filter()",
+          "float()",
+          "format()",
+          "frozenset()",
+          "getattr()",
+          "globals()"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_sqlite3_html",
+      "url": "https://docs.python.org/3/library/sqlite3.html",
+      "html_sha256": "0608797355113c52dde6637f0e665172c57a502c2c3881cb57740b9dfe72cf0e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "table",
+            "param_type": "str",
+            "default_value": null
+          },
+          {
+            "param_name": "column",
+            "param_type": "str",
+            "default_value": null
+          },
+          {
+            "param_name": "rowid",
+            "param_type": "int",
+            "default_value": null
+          },
+          {
+            "param_name": "readonly",
+            "param_type": "bool",
+            "default_value": "False"
+          },
+          {
+            "param_name": "name",
+            "param_type": "str",
+            "default_value": "'main'"
+          }
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_socket_html",
+      "url": "https://docs.python.org/3/library/socket.html",
+      "html_sha256": "d5f1588a63c772d15d27d3a31e0c6a54048ebb9c5506de94151a466eb58896f8",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "Missing items array: ['target', 'version', 'description', 'error']",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_argparse_html",
+      "url": "https://docs.python.org/3/library/argparse.html",
+      "html_sha256": "25926f6d7e3a85b19076ef7675dca80392cf639ac1d098ca6df9d98f6d77860b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "argparse.RawDescriptionHelpFormatter",
+          "argparse.RawTextHelpFormatter",
+          "argparse.ArgumentDefaultsHelpFormatter",
+          "argparse.MetavarTypeHelpFormatter"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_decimal_html",
+      "url": "https://docs.python.org/3/library/decimal.html",
+      "html_sha256": "1bf22efe96bf80b7322c009d13977b2959f0f227dcfc00e52970ea2242e77236",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "signal_class": "decimal.Clamped",
+            "description": "Altered an exponent to fit representation constraints. Typically, clamping occurs when an exponent falls outside the contextâ’s [`Emin`](https://docs.python.org/3/library/decimal.html#decimal.Context.Emin \\\"decimal.Context.Emin\\\") and [`Emax`](https://docs.python.org/3/library/decimal.html#decimal.Context.Emax \\\"decimal.Context.Emax\\\") limits. If possible, the exponent is reduced to fit by adding zeros to the coefficient."
+          },
+          {
+            "signal_class": "decimal.DecimalException",
+            "description": "Base class for other signals and a subclass of [`ArithmeticError`](https://docs.python.org/3/library/exceptions.html#ArithmeticError \\\"ArithmeticError\\\")."
+          },
+          {
+            "signal_class": "decimal.DivisionByZero",
+            "description": "Signals the division of a non-infinite number by zero. Can occur with division, modulo division, or when raising a number to a negative power. If this signal is not trapped, returns `Infinity` or `-Infinity` with the sign determined by the inputs to the calculation."
+          },
+          {
+            "signal_class": "decimal.Inexact",
+            "description": "Indicates that rounding occurred and the result is not exact. Signals when non-zero digits were discarded during rounding. The rounded result is returned. The signal flag or trap is used to detect when results are inexact."
+          },
+          {
+            "signal_class": "decimal.InvalidOperation",
+            "description": "An invalid operation was performed. Indicates that an operation was requested that does not make sense. If not trapped, returns `NaN`. Possible causes include: ``` Infinity - Infinity 0 * Infinity Infinity / Infinity x % 0 Infinity % x sqrt(-x) and x > 0 0 ** 0 x ** (non-integer) x ** Infinity ```"
+          },
+          {
+            "signal_class": "decimal.Overflow",
+            "description": "Numerical overflow. Indicates the exponent is larger than [`Context.Emax`](https://docs.python.org/3/library/decimal.html#decimal.Context.Emax \\\"decimal.Context.Emax\\\") after rounding has occurred. If not trapped, the result depends on the rounding mode, either pulling inward to the largest representable finite number or rounding outward to `Infinity`. In either case, [`Inexact`](https://docs.python.org/3/library/decimal.html#decimal.Inexact \\\"decimal.Inexact\\\") and [`Rounded`](https://docs.python.org/3/library/decimal.html#decimal.Rounded \\\"decimal.Rounded\\\") are also signaled."
+          },
+          {
+            "signal_class": "decimal.Rounded",
+            "description": "Rounding occurred though possibly no information was lost. Signaled whenever rounding discards digits; even if those digits are zero (such as rounding `5.00` to `5.0`). If not trapped, returns the result unchanged. This signal is used to detect loss of significant digits."
+          },
+          {
+            "signal_class": "decimal.Subnormal",
+            "description": "Exponent was lower than [`Emin`](https://docs.python.org/3/library/decimal.html#decimal.Context.Emin \\\"decimal.Context.Emin\\\") prior to rounding. Occurs when an operation result is subnormal (the exponent is too small). If not trapped, returns the result unchanged."
+          },
+          {
+            "signal_class": "decimal.Underflow",
+            "description": "Numerical underflow with result rounded to zero. Occurs when a subnormal result is pushed to zero by rounding. [`Inexact`](https://docs.python.org/3/library/decimal.html#decimal.Inexact \\\"decimal.Inexact\\\") and [`Subnormal`](https://docs.python.org/3/library/decimal.html#decimal.Subnormal \\\"decimal.Subnormal\\\") are also signaled."
+          },
+          {
+            "signal_class": "decimal.FloatOperation",
+            "description": "Enable stricter semantics for mixing floats and Decimals. If the signal is not trapped (default), mixing floats and Decimals is permitted in the [`Decimal`](https://docs.python.org/3/library/decimal.html#decimal.Decimal \\\"decimal.Decimal\\\") constructor, [`create_decimal()`](https://docs.python.org/3/library/decimal.html#decimal.Context.create_decimal \\\"decimal.Context.create_decimal\\\") and all comparison operators. Both conversion and comparisons are exact. Any occurrence of a mixed operation is silently recorded by setting `FloatOperation` in the context flags. Explicit conversions with [`from_float()`](https://docs.python.org/3/library/decimal.html#decimal.Decimal.from_float \\\"decimal.Decimal.from_float\\\") or [`create_decimal_from_float()`](https://docs.python.org/3/library/decimal.html#decimal.Context.create_decimal_from_float \\\"decimal.Context.create_decimal_from_float\\\") do not set the flag. Otherwise (the signal is trapped), only equality comparisons and explicit conversions are silent. All other mixed operations raise `FloatOperation`. The following table summarizes the hierarchy of signals:"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_optparse_html",
+      "url": "https://docs.python.org/3/library/optparse.html",
+      "html_sha256": "0ef438db23fb6edf7f4eeeda53b9722759f9aa4d73a24d8562019bee3e4f5e56",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "Missing items array: ['library_name', 'description', 'included_since', 'error']",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_re_html",
+      "url": "https://docs.python.org/3/library/re.html",
+      "html_sha256": "d32b592f2ac8d8424b1f2bd060070c86daf608e7a3861bebf37b0fc5e173db8a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "token_type": "NUMBER",
+            "regex_pattern": "r'\\d+(\\.\\d*)?'"
+          },
+          {
+            "token_type": "ASSIGN",
+            "regex_pattern": "r':='"
+          },
+          {
+            "token_type": "END",
+            "regex_pattern": "r';'"
+          },
+          {
+            "token_type": "ID",
+            "regex_pattern": "r'[A-Za-z]+'"
+          },
+          {
+            "token_type": "OP",
+            "regex_pattern": "r'[+\\-*/]'"
+          },
+          {
+            "token_type": "NEWLINE",
+            "regex_pattern": "r'\\n'"
+          },
+          {
+            "token_type": "SKIP",
+            "regex_pattern": "r'[ \\t]+'"
+          },
+          {
+            "token_type": "MISMATCH",
+            "regex_pattern": "r'.'"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_logging_html",
+      "url": "https://docs.python.org/3/library/logging.html",
+      "html_sha256": "aec20ad868cba88435da3417b87ee2cb01a3f2af5aade71a701e68af8c215891",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "['{\\n  \"items\": [\\n    {\\n      \"param_name\": \"name\",\\n      \"type\": \"[_str_](https://docs.python.org/3/library/stdtypes.html#str \\\\\\\\\\\\\\\\\\\\\"str\\\\\\\\\\\\\\\\\\\\\")\",\\n      \"description\": \"The name of the lo",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_pathlib_html",
+      "url": "https://docs.python.org/3/library/pathlib.html",
+      "html_sha256": "1872e8c0c01258b5e64770eff972fb9608f4229d5e3fd12e9e3a6be2905eb10c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "os_function": "os.path.splitext()",
+            "pathlib_equivalent": "PurePath.stem, PurePath.suffix"
+          },
+          {
+            "os_function": "os.path.join()",
+            "pathlib_equivalent": "PurePath.joinpath()"
+          },
+          {
+            "os_function": "os.path.isabs()",
+            "pathlib_equivalent": "PurePath.is_absolute()"
+          },
+          {
+            "os_function": "os.path.expanduser()",
+            "pathlib_equivalent": "Path.expanduser()"
+          },
+          {
+            "os_function": "os.path.realpath()",
+            "pathlib_equivalent": "Path.resolve()"
+          }
+        ]
+      },
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "www_postgresql_org_docs_current_sql_select_html",
+      "url": "https://www.postgresql.org/docs/current/sql-select.html",
+      "html_sha256": "78383eca158d5b11aa0ee78b95f455cbc3c14403c77f7295d9db5e53fb4d9cd0",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "UPDATE",
+          "NO KEY UPDATE",
+          "SHARE",
+          "KEY SHARE"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_codecs_html",
+      "url": "https://docs.python.org/3/library/codecs.html",
+      "html_sha256": "18e168e9b45603b725b1a276ccfcf09cebe3ea871a422f290e7ccfcfd2b22093",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "codec": "idna",
+            "meaning": "Implement [**RFC 3490**](https://datatracker.ietf.org/doc/html/rfc3490.html), see also [`encodings.idna`](https://docs.python.org/3/library/codecs.html#module-encodings.idna \\\"encodings.idna: Internationalized Domain Names implementation\\\"). Only `errors=\\'strict\\'` is supported."
+          },
+          {
+            "codec": "mbcs",
+            "meaning": "Windows only: Encode the operand according to the ANSI codepage (CP_ACP)."
+          },
+          {
+            "codec": "oem",
+            "meaning": "Windows only: Encode the operand according to the OEM codepage (CP_OEMCP). Added in version 3.6."
+          },
+          {
+            "codec": "punycode",
+            "meaning": "Implement [**RFC 3492**](https://datatracker.ietf.org/doc/html/rfc3492.html). Stateful codecs are not supported."
+          }
+        ]
+      },
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_curses_html",
+      "url": "https://docs.python.org/3/library/curses.html",
+      "html_sha256": "1b1c7c5ac2f066e1ecb4916ce1989eed1b05c299855b8c132d3a16200323d7ab",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "key": "`Control`-`A`",
+            "action": "Go to left edge of window."
+          },
+          {
+            "key": "`Control`-`D`",
+            "action": "Delete character under cursor."
+          },
+          {
+            "key": "`Control`-`G`",
+            "action": "Terminate, returning the window contents."
+          },
+          {
+            "key": "`Control`-`H`",
+            "action": "Delete character backward."
+          },
+          {
+            "key": "`Control`-`J`",
+            "action": "Terminate if the window is 1 line, otherwise insert newline."
+          },
+          {
+            "key": "`Control`-`K`",
+            "action": "If line is blank, delete it, otherwise clear to end of line."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_subprocess_html",
+      "url": "https://docs.python.org/3/library/subprocess.html",
+      "html_sha256": "b6ce2c99c1af1570e9ea9984185d1a9fff97c2e79e3e7eb4ae9030094f0eeeb6",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "dwFlags",
+          "hStdInput",
+          "hStdOutput",
+          "hStdError",
+          "wShowWindow",
+          "lpAttributeList"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_configparser_html",
+      "url": "https://docs.python.org/3/library/configparser.html",
+      "html_sha256": "805e91a9bde0c53fe46609743b8024bc86d3b320f6d00902b9b9e7dc4e730332",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "aspect": "键值分隔符",
+            "default_rule": "(\\'=\\', \\':\\')"
+          },
+          {
+            "aspect": "注释前缀字符",
+            "default_rule": "(\\'#\\', \\';\\')"
+          },
+          {
+            "aspect": "节名大小写敏感性",
+            "default_rule": "By default, section names are case sensitive"
+          },
+          {
+            "aspect": "键的大小写敏感性",
+            "default_rule": "keys in sections are case-insensitive and stored in lowercase"
+          },
+          {
+            "aspect": "键值首尾空格处理方式",
+            "default_rule": "Leading and trailing whitespace is removed from keys and values."
+          },
+          {
+            "aspect": "未命名节的访问常量",
+            "default_rule": "configparser.UNNAMED_SECTION"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_logging_handlers_html",
+      "url": "https://docs.python.org/3/library/logging.handlers.html",
+      "html_sha256": "0d52f9ab765bbe1786018f900745be83338f52bdd55a9c08e0b58f6324bdea16",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "address",
+            "default_value": "(\\'localhost\\', SYSLOG_UDP_PORT)"
+          },
+          {
+            "param_name": "facility",
+            "default_value": "LOG_USER"
+          },
+          {
+            "param_name": "socktype",
+            "default_value": "socket.SOCK_DGRAM"
+          },
+          {
+            "param_name": "timeout",
+            "default_value": "None"
+          }
+        ]
+      },
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_asyncio_task_html",
+      "url": "https://docs.python.org/3/library/asyncio-task.html",
+      "html_sha256": "52ff97fd4fd6dde4cd9d96e313b97de075cb2c7b77136cdeb6e2c05f3e70e48f",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "Missing items array: ['parameter', 'description', 'error']",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_threading_html",
+      "url": "https://docs.python.org/3/library/threading.html",
+      "html_sha256": "5bb6d416c0bf77d0b655d3617ad6e2f2402de68d46884fb7973dedba76d3417f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "_exc_type_",
+          "_exc_value_",
+          "_exc_traceback_",
+          "_thread_"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_tarfile_html",
+      "url": "https://docs.python.org/3/library/tarfile.html",
+      "html_sha256": "8d4b97a672dde16fbaf715476110764887b9ac4239fb2b1e11a49bc70fbe7180",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "tarfile.tar_filter(_member_ , _path_)",
+          "Implements the `\\'tar\\'` filter.",
+          "* Strip leading slashes (`/` and [`os.sep`](https://docs.python.org/3/library/os.html#os.sep \\\"os.sep\\\")) from filenames.",
+          "* [Refuse](https://docs.python.org/3/library/tarfile.html#tarfile-extraction-refuse) to extract files with absolute paths (in case the name is absolute even after stripping slashes, e.g. `C:/foo` on Windows). This raises [`AbsolutePathError`](https://docs.python.org/3/library/tarfile.html#tarfile.AbsolutePathError \\\"tarfile.AbsolutePathError\\\").",
+          "* [Refuse](https://docs.python.org/3/library/tarfile.html#tarfile-extraction-refuse) to extract files whose absolute path (after following symlinks) would end up outside the destination. This raises [`OutsideDestinationError`](https://docs.python.org/3/library/tarfile.html#tarfile.OutsideDestinationError \\\"tarfile.OutsideDestinationError\\\").",
+          "* Clear high mode bits (setuid, setgid, sticky) and group/other write bits ([`S_IWGRP`](https://docs.python.org/3/library/stat.html#stat.S_IWGRP \\\"stat.S_IWGRP\\\") | [`S_IWOTH`](https://docs.python.org/3/library/stat.html#stat.S_IWOTH \\\"stat.S_IWOTH\\\")). Return the modified `TarInfo` member."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_io_html",
+      "url": "https://docs.python.org/3/library/io.html",
+      "html_sha256": "df1be57a41e0bfab1d2c2e6eb683b012e4a02f9cde1e45c1de4ccc2788bab117",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "BufferedWriter",
+          "BufferedReader",
+          "BufferedRWPair",
+          "BytesIO"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.888888888888889,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_collections_html",
+      "url": "https://docs.python.org/3/library/collections.html",
+      "html_sha256": "b35d0e8e606c3c014c9dda79205f6ec6abc50c1c0a8855f868f1d947784c6b3a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "append(_item_ , _/_",
+          "appendleft(_item_ , _/_",
+          "clear()",
+          "copy()",
+          "count(_value_ , _/_",
+          "extend(_iterable_ , _/_",
+          "extendleft(_iterable_ , _/_",
+          "index(_value_[, _start_[, _stop_])",
+          "insert(_index_ , _value_ , _/_",
+          "pop()",
+          "popleft()",
+          "remove(_value_ , _/_",
+          "reverse()",
+          "rotate(_n =1_, _/_"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_pickle_html",
+      "url": "https://docs.python.org/3/library/pickle.html",
+      "html_sha256": "d895f0a81d425fb6c8a78bd250d95f509cccecfe8822f6a044d2ac2d68eb61c9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "python_version": "3.0",
+            "default_protocol": "3"
+          },
+          {
+            "python_version": "3.8",
+            "default_protocol": "4"
+          },
+          {
+            "python_version": "3.14",
+            "default_protocol": "5"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_itertools_html",
+      "url": "https://docs.python.org/3/library/itertools.html",
+      "html_sha256": "02b991faddd4bb09ee5511a426a0a6596bd297a3286c5f781b3ebc895e6833a1",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "['{\\n  \"items\": [\\n    {\\n      \"name\": \"accumulate()\",\\n      \"arguments\": \"p [,func]\",\\n      \"example_output\": \"accumulate([1,2,3,4,5]) â\\\\\\\\u0086\\\\\\\\u0092 1 3 6 10 15\"\\n    },\\n    {\\n      \"name\"",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_string_html",
+      "url": "https://docs.python.org/3/library/string.html",
+      "html_sha256": "3deb8f840d1cd50ab48efb0430298e7132167f67172e8a75d66e6e34fb6e5249",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "align",
+            "valid_values": [
+              "\\\"<\\\"",
+              "\\\">\\\"",
+              "\\\"=\\\"",
+              "\\\"^\\\""
+            ]
+          },
+          {
+            "parameter": "sign",
+            "valid_values": [
+              "\\\"+\\\"",
+              "\\\"-\\\"",
+              "\\\" \\\""
+            ]
+          },
+          {
+            "parameter": "grouping",
+            "valid_values": [
+              "\\\",\\\"",
+              "\\\"_\\\""
+            ]
+          },
+          {
+            "parameter": "type",
+            "valid_values": [
+              "\\\"b\\\"",
+              "\\\"c\\\"",
+              "\\\"d\\\"",
+              "\\\"e\\\"",
+              "\\\"E\\\"",
+              "\\\"f\\\"",
+              "\\\"F\\\"",
+              "\\\"g\\\"",
+              "\\\"G\\\"",
+              "\\\"n\\\"",
+              "\\\"o\\\"",
+              "\\\"s\\\"",
+              "\\\"x\\\"",
+              "\\\"X\\\"",
+              "\\\"%\\\""
+            ]
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_statistics_html",
+      "url": "https://docs.python.org/3/library/statistics.html",
+      "html_sha256": "4f9c510f25da74538f8d63d2324be7083fb4dc7354a32fa8537537eec5a6bd2d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "median()",
+          "median_low()",
+          "median_high()",
+          "median_grouped()",
+          "mode()",
+          "multimode()",
+          "quantiles()"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_exceptions_html",
+      "url": "https://docs.python.org/3/library/exceptions.html",
+      "html_sha256": "3e973cb727ffc5decf9c531ab5e2339c50f531adcecfe73f4fef974473189c5e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "EAGAIN",
+          "EALREADY",
+          "EWOULDBLOCK",
+          "EINPROGRESS"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_logging_config_html",
+      "url": "https://docs.python.org/3/library/logging.config.html",
+      "html_sha256": "7f6bce5784d8725d530e6b00ee80a2d788507024c96a5047ef6a8abd531dc3bc",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "* A `level` which is not a string or which is a string not corresponding to an actual logging level.",
+          "* A `propagate` value which is not a boolean.",
+          "* An id which does not have a corresponding destination.",
+          "* A non-existent handler id found during an incremental call.",
+          "* An invalid logger name.",
+          "* Inability to resolve to an internal or external object."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_enum_html",
+      "url": "https://docs.python.org/3/library/enum.html",
+      "html_sha256": "1876b7cee01b4ca518793e48a5d03a74830ba86e5c229912b0418a98bba5f40b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "_name_",
+            "description": "name of the member"
+          },
+          {
+            "name": "_value_",
+            "description": "value of the member; can be set in `__new__`"
+          },
+          {
+            "name": "_missing_()",
+            "description": "a lookup function used when a value is not found; may be overridden"
+          },
+          {
+            "name": "_ignore_",
+            "description": "a list of names, either as a [`list`](https://docs.python.org/3/library/stdtypes.html#list \"list\") or a [`str`](https://docs.python.org/3/library/stdtypes.html#str \"str\"), that will not be transformed into members, and will be removed from the final class"
+          },
+          {
+            "name": "_order_",
+            "description": "no longer used, kept for backward compatibility (class attribute, removed during class creation)"
+          },
+          {
+            "name": "_generate_next_value_()",
+            "description": "used to get an appropriate value for an enum member; may be overridden"
+          },
+          {
+            "name": "_add_alias_()",
+            "description": "adds a new name as an alias to an existing member."
+          },
+          {
+            "name": "_add_value_alias_()",
+            "description": "adds a new value as an alias to an existing member."
+          },
+          {
+            "name": "_repr_*",
+            "description": "(e.g. `_repr_html_`), as used in IPythonâs rich display"
+          }
+        ]
+      },
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1": 0.7058823529411765,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_time_html",
+      "url": "https://docs.python.org/3/library/time.html",
+      "html_sha256": "5b3b3d9f162d92369596feb65d2a506ec0244dc9b5f10fcc4def8a67f3d9fd12",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "time.altzone",
+            "description": "The offset of the local DST timezone, in seconds west of UTC, if one is defined. This is negative if the local DST timezone is east of UTC (as in Western Europe, including the UK). Only use this if `daylight` is nonzero. See note below."
+          },
+          {
+            "name": "time.daylight",
+            "description": "Nonzero if a DST timezone is defined. See note below."
+          },
+          {
+            "name": "time.timezone",
+            "description": "The offset of the local (non-DST) timezone, in seconds west of UTC (negative in most of Western Europe, positive in the US, zero in the UK). See note below."
+          },
+          {
+            "name": "time.tzname",
+            "description": "A tuple of two strings: the first is the name of the local non-DST timezone, the second is the name of the local DST timezone. If no DST timezone is defined, the second string should not be used. See note below."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_compression_zstd_html",
+      "url": "https://docs.python.org/3/library/compression.zstd.html",
+      "html_sha256": "75c654b83ba98609039bbef863ba3120b7550ac88ef6bcc40d01f3593ca8d602",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "_options_",
+            "description": "When reading, the _options_ argument can be a dictionary providing advanced decompression parameters; see [`DecompressionParameter`](https://docs.python.org/3/library/compression.zstd.html#compression.zstd.DecompressionParameter \\\"compression.zstd.DecompressionParameter\\\") for detailed information about supported parameters."
+          },
+          {
+            "parameter": "_options_",
+            "description": "When writing, the _options_ argument can be a dictionary providing advanced compression parameters; see [`CompressionParameter`](https://docs.python.org/3/library/compression.zstd.html#compression.zstd.CompressionParameter \\\"compression.zstd.CompressionParameter\\\") for detailed information about supported parameters."
+          },
+          {
+            "parameter": "_level_",
+            "description": "When reading, if the _level_ argument is not None, a `TypeError` will be raised."
+          },
+          {
+            "parameter": "_level_",
+            "description": "The _level_ argument is the compression level to use when writing compressed data."
+          },
+          {
+            "parameter": "_zstd_dict_",
+            "description": "The _zstd_dict_ argument is a [`ZstdDict`](https://docs.python.org/3/library/compression.zstd.html#compression.zstd.ZstdDict \\\"compression.zstd.ZstdDict\\\") instance to be used during decompression."
+          },
+          {
+            "parameter": "_zstd_dict_",
+            "description": "The _zstd_dict_ argument is a [`ZstdDict`](https://docs.python.org/3/library/compression.zstd.html#compression.zstd.ZstdDict \\\"compression.zstd.ZstdDict\\\") instance to be used during compression."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "kubernetes_io_docs_concepts_services_networking_service",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/service",
+      "html_sha256": "aaabf84717af6eba6bbfeef04bd3ec3add451920f0d84b63e65b59115be1d5ea",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "scenario": "If you create your own controller code to manage EndpointSlices",
+            "recommended_value": "\"my-domain.example/name-of-controller\""
+          },
+          {
+            "scenario": "If you are using a third party tool",
+            "recommended_value": "use the name of the tool in all-lowercase and change spaces and other punctuation to dashes (`-`)"
+          },
+          {
+            "scenario": "If people are directly using a tool such as `kubectl` to manage EndpointSlices",
+            "recommended_value": "use a name that describes this manual management, such as \"staff\" or \"cluster-admins\""
+          },
+          {
+            "scenario": "You should avoid using the reserved value",
+            "recommended_value": "\"controller\""
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_shutil_html",
+      "url": "https://docs.python.org/3/library/shutil.html",
+      "html_sha256": "8d29be377a94fcc37e5983b08f259e1ba61b99e7dafa7b44cc705f1e0ce3f347",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "platform": "macOS",
+            "mechanism": "On macOS [fcopyfile](http://www.manpagez.com/man/3/copyfile/) is used to copy the file content (not metadata)."
+          },
+          {
+            "platform": "Linux",
+            "mechanism": "On Linux [`os.copy_file_range()`](https://docs.python.org/3/library/os.html#os.copy_file_range \\\"os.copy_file_range\\\") or [`os.sendfile()`](https://docs.python.org/3/library/os.html#os.sendfile \\\"os.sendfile\\\") is used."
+          },
+          {
+            "platform": "Solaris",
+            "mechanism": "On Solaris [`os.sendfile()`](https://docs.python.org/3/library/os.html#os.sendfile \\\"os.sendfile\\\") is used."
+          },
+          {
+            "platform": "Windows",
+            "mechanism": "On Windows [`shutil.copyfile()`](https://docs.python.org/3/library/shutil.html#shutil.copyfile \\\"shutil.copyfile\\\") uses a bigger default buffer size (1 MiB instead of 64 KiB) and a [`memoryview()`](https://docs.python.org/3/library/stdtypes.html#memoryview \\\"memoryview\\\")-based variant of [`shutil.copyfileobj()`](https://docs.python.org/3/library/shutil.html#shutil.copyfileobj \\\"shutil.copyfileobj\\\") is used."
+          },
+          {
+            "platform": "Linux",
+            "mechanism": "Copy-on-write or server-side copy may be used internally via [`os.copy_file_range()`](https://docs.python.org/3/library/os.html#os.copy_file_range \\\"os.copy_file_range\\\") on supported Linux filesystems."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_zipfile_html",
+      "url": "https://docs.python.org/3/library/zipfile.html",
+      "html_sha256": "8447e5cc8b3c83bf45ed5eedde12e9b228bbbe7fefe6670318f432307c96fa99",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "compression_method": "ZIP_STORED",
+            "required_module": null
+          },
+          {
+            "compression_method": "ZIP_DEFLATED",
+            "required_module": "zlib"
+          },
+          {
+            "compression_method": "ZIP_BZIP2",
+            "required_module": "bz2"
+          },
+          {
+            "compression_method": "ZIP_LZMA",
+            "required_module": "lzma"
+          },
+          {
+            "compression_method": "ZIP_ZSTANDARD",
+            "required_module": "compression.zstd"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_difflib_html",
+      "url": "https://docs.python.org/3/library/difflib.html",
+      "html_sha256": "c6a19f86b86d8c3b1920cd8aa4f2259fffcd310c085d4a2dcf3e81545618574e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "code": "\"- \"",
+            "meaning": "line unique to file1"
+          },
+          {
+            "code": "\"+ \"",
+            "meaning": "line unique to file2"
+          },
+          {
+            "code": "\" \"",
+            "meaning": "line common to both files"
+          },
+          {
+            "code": "\"? \"",
+            "meaning": "line not present in either input file"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_reference_grammar_html",
+      "url": "https://docs.python.org/3/reference/grammar.html",
+      "html_sha256": "57ad2514169024cfe57d8e2be0f563687559607eb2b2f45df1645780eebbbd95",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "notation": "Strings with double quotes (\\\")",
+            "meaning": "denote SOFT KEYWORDS"
+          },
+          {
+            "notation": "Strings with single quotes (\\')",
+            "meaning": "denote KEYWORDS"
+          },
+          {
+            "notation": "Upper case names (NAME)",
+            "meaning": "denote tokens in the Grammar/Tokens file"
+          },
+          {
+            "notation": "Rule names starting with \\\"invalid_\\\"",
+            "meaning": "are used for specialized syntax errors"
+          },
+          {
+            "notation": "rule_name: expression",
+            "meaning": "Optionally, a type can be included right after the rule name, which specifies the return type of the C or Python function corresponding to the rule:"
+          },
+          {
+            "notation": "rule_name[return_type]: expression",
+            "meaning": "If the return type is omitted, then a void * is returned in C and an Any in Python."
+          },
+          {
+            "notation": "e1 e2",
+            "meaning": "Match e1, then match e2."
+          },
+          {
+            "notation": "e1 | e2",
+            "meaning": "Match e1 or e2."
+          },
+          {
+            "notation": "( e )",
+            "meaning": "Match e (allows also to use other operators in the group like \\'(e)*\\')"
+          },
+          {
+            "notation": "[ e ] or e?",
+            "meaning": "Optionally match e."
+          },
+          {
+            "notation": "e*",
+            "meaning": "Match zero or more occurrences of e."
+          },
+          {
+            "notation": "e+",
+            "meaning": "Match one or more occurrences of e."
+          },
+          {
+            "notation": "s.e+",
+            "meaning": "Match one or more occurrences of e, separated by s. The generated parse tree does not include the separator. This is otherwise identical to (e (s e)*)."
+          },
+          {
+            "notation": "&e",
+            "meaning": "Succeed if e can be parsed, without consuming any input."
+          },
+          {
+            "notation": "!e",
+            "meaning": "Fail if e can be parsed, without consuming any input."
+          },
+          {
+            "notation": "~",
+            "meaning": "Commit to the current alternative, even if it fails to parse."
+          },
+          {
+            "notation": "&&e",
+            "meaning": "Eager parse e. The parser will not backtrack and will immediately fail with SyntaxError if e cannot be parsed."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_math_html",
+      "url": "https://docs.python.org/3/library/math.html",
+      "html_sha256": "c34ce747d6768a713012ac74e2c79077ad480086f81f5029729fbefde312e958",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "function_name": "math.comb(_n_ , _k_)",
+            "version_info": "Added in version 3.8.",
+            "exception_boundary_behavior": "Raises [`TypeError`](https://docs.python.org/3/library/exceptions.html#TypeError \\\"TypeError\\\") if either of the arguments are not integers. Raises [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") if either of the arguments are negative."
+          },
+          {
+            "function_name": "math.perm(_n_ , _k =None_)",
+            "version_info": "Added in version 3.8.",
+            "exception_boundary_behavior": "Raises [`TypeError`](https://docs.python.org/3/library/exceptions.html#TypeError \\\"TypeError\\\") if either of the arguments are not integers. Raises [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") if either of the arguments are negative."
+          },
+          {
+            "function_name": "math.fma(_x_ , _y_ , _z_)",
+            "version_info": "Added in version 3.13.",
+            "exception_boundary_behavior": "In these cases, `math.fma` returns a NaN, and does not raise any exception."
+          },
+          {
+            "function_name": "math.remainder(_x_ , _y_)",
+            "version_info": "Added in version 3.7.",
+            "exception_boundary_behavior": "Special cases follow IEEE 754: in particular, `remainder(x, math.inf)` is _x_ for any finite _x_ , and `remainder(x, 0)` and `remainder(math.inf, x)` raise [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") for any non-NaN _x_ ."
+          },
+          {
+            "function_name": "math.nextafter(_x_ , _y_ , _steps =1_)",
+            "version_info": "Added in version 3.9. Changed in version 3.12: Added the _steps_ argument.",
+            "exception_boundary_behavior": "If _x_ is equal to _y_ , return _y_ , unless _steps_ is zero."
+          },
+          {
+            "function_name": "math.ulp(_x_)",
+            "version_info": "Added in version 3.9.",
+            "exception_boundary_behavior": "* If _x_ is a NaN (not a number), return _x_. * If _x_ is negative, return `ulp(-x)`. * If _x_ is a positive infinity, return _x_. * If _x_ is equal to zero, return the smallest positive _denormalized_ representable float (smaller than the minimum positive _normalized_ float, [`sys.float_info.min`](https://docs.python.org/3/library/sys.html#sys.float_info \\\"sys.float_info\\\")). * If _x_ is equal to the largest positive representable float, return the value of the least significant bit of _x_ , such that the first float smaller than _x_ is `x - ulp(x)`. * Otherwise (_x_ is a positive finite number), return the value of the least significant bit of _x_ , such that the first float bigger than _x_ is `x + ulp(x)`."
+          },
+          {
+            "function_name": "math.pow(_x_ , _y_)",
+            "version_info": "Changed in version 3.11: The special cases `pow(0.0, -inf)` and `pow(-0.0, -inf)` were changed to return `inf` instead of raising [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\"), for consistency with IEEE 754.",
+            "exception_boundary_behavior": "If both _x_ and _y_ are finite, _x_ is negative, and _y_ is not an integer then `pow(x, y)` is undefined, and raises [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\")."
+          },
+          {
+            "function_name": "math.sumprod(_p_ , _q_)",
+            "version_info": "Added in version 3.12.",
+            "exception_boundary_behavior": "Raises [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") if the inputs do not have the same length."
+          },
+          {
+            "function_name": "math.isclose(_a_ , _b_ , _*_ , _rel_tol =1e-09_, _abs_tol =0.0_)",
+            "version_info": "Added in version 3.5.",
+            "exception_boundary_behavior": "The IEEE 754 special values of `NaN`, `inf`, and `-inf` will be handled according to IEEE rules. Specifically, `NaN` is not considered close to any other value, including `NaN`. `inf` and `-inf` are only considered close to themselves."
+          },
+          {
+            "function_name": "math.isfinite(_x_)",
+            "version_info": "Added in version 3.2.",
+            "exception_boundary_behavior": "(Note that `0.0` _is_ considered finite.)"
+          },
+          {
+            "function_name": "math.gcd(_* integers_)",
+            "version_info": "Added in version 3.5. Changed in version 3.9: Added support for an arbitrary number of arguments. Formerly, only two arguments were supported.",
+            "exception_boundary_behavior": "If all arguments are zero, then the returned value is `0`. `gcd()` without arguments returns `0`."
+          },
+          {
+            "function_name": "math.lcm(_* integers_)",
+            "version_info": "Added in version 3.9.",
+            "exception_boundary_behavior": "If any of the arguments is zero, then the returned value is `0`. `lcm()` without arguments returns `1`."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_functools_html",
+      "url": "https://docs.python.org/3/library/functools.html",
+      "html_sha256": "d2162ed655cc1212e213fcc0f36732f8e86826cb40244ffce9ce5b861a38be9e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "partial.func",
+            "description": "A callable object or function. Calls to the [`partial`](https://docs.python.org/3/library/functools.html#functools.partial \\\"functools.partial\\`) object will be forwarded to [`func`](https://docs.python.org/3/library/functools.html#functools.partial.func \\\"functools.partial.func\\`) with new arguments and keywords."
+          },
+          {
+            "name": "partial.args",
+            "description": "The leftmost positional arguments that will be prepended to the positional arguments provided to a [`partial`](https://docs.python.org/3/library/functools.html#functools.partial \\\"functools.partial\\`) object call."
+          },
+          {
+            "name": "partial.keywords",
+            "description": "The keyword arguments that will be supplied when the [`partial`](https://docs.python.org/3/library/functools.html#functools.partial \\\"functools.partial\\`) object is called."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "developer_mozilla_org_en_US_docs_Web_HTTP_Guides_Caching",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "html_sha256": "aeceb6e45844b841300c3fa9c18272ec2b490bb974032877afbb4223a14d2a1b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "qpack_number": "37",
+            "cache_control_value": "cache-control max-age=604800",
+            "duration": "one week"
+          },
+          {
+            "qpack_number": "38",
+            "cache_control_value": "cache-control max-age=2592000",
+            "duration": "one month"
+          },
+          {
+            "qpack_number": "41",
+            "cache_control_value": "cache-control public, max-age=31536000",
+            "duration": "one year"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_index_html",
+      "url": "https://docs.python.org/3/library/index.html",
+      "html_sha256": "a54beff26cd5e89af27577183a49ba237588648e8076ef19764acb92fb7da5d9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "standard library",
+          "optional components",
+          "built-in modules (written in C)",
+          "modules written in Python",
+          "additional components",
+          "collection of packages",
+          "components (from individual programs and modules to packages and entire application development frameworks)"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_concurrent_futures_html",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "html_sha256": "c92809231366f4c04c581a8972c6c808aa3f53e3973943df1500567b24f62548",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "constant": "concurrent.futures.FIRST_COMPLETED[¶](https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.FIRST_COMPLETED \\\"Link to this definition\\\")",
+            "description": "The function will return when any future finishes or is cancelled."
+          },
+          {
+            "constant": "concurrent.futures.FIRST_EXCEPTION[¶](https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.FIRST_EXCEPTION \\\"Link to this definition\\\")",
+            "description": "The function will return when any future finishes by raising an exception. If no future raises an exception then it is equivalent to [`ALL_COMPLETED`](https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.ALL_COMPLETED \\\"concurrent.futures.ALL_COMPLETED\\\")."
+          },
+          {
+            "constant": "concurrent.futures.ALL_COMPLETED[¶](https://docs.python.org/3/library/concurrent.futures.html#concurrent.futures.ALL_COMPLETED \\\"Link to this definition\\\")",
+            "description": "The function will return when all futures finish or are cancelled."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_hashlib_html",
+      "url": "https://docs.python.org/3/library/hashlib.html",
+      "html_sha256": "f7e9be2adff564a9a224d427295fba7513bbc8422c001844b19f86f1d27d25ec",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "_key_",
+            "description": "key for keyed hashing (up to 64 bytes for BLAKE2b, up to 32 bytes for BLAKE2s)."
+          },
+          {
+            "param_name": "_salt_",
+            "description": "salt for randomized hashing (up to 16 bytes for BLAKE2b, up to 8 bytes for BLAKE2s)."
+          },
+          {
+            "param_name": "_person_",
+            "description": "personalization string (up to 16 bytes for BLAKE2b, up to 8 bytes for BLAKE2s)."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_struct_html",
+      "url": "https://docs.python.org/3/library/struct.html",
+      "html_sha256": "f7cab3987bb3d306e83b303326c770e56fcd98e8a3d6f4ef1d4800282ffd6ff9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "i",
+          "I",
+          "l",
+          "L"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_random_html",
+      "url": "https://docs.python.org/3/library/random.html",
+      "html_sha256": "283223dcee7f017f565dcc0de6ad2348153873348909f2fee51a90a4812e58f3",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "function": "random.random()",
+            "parameters": "()",
+            "constraints_or_range": "Return the next random floating-point number in the range 0.0 <= X < 1.0"
+          },
+          {
+            "function": "random.uniform(_a_ , _b_)",
+            "parameters": "_a_ , _b_",
+            "constraints_or_range": "Return a random floating-point number N such that a <= N <= b for a <= b and b <= N <= a for b < a. The end-point value b may or may not be included in the range depending on floating-point rounding in the expression a + (b-a) * random()."
+          },
+          {
+            "function": "random.triangular(_low_ , _high_ , _mode_)",
+            "parameters": "_low_ , _high_ , _mode_",
+            "constraints_or_range": "Return a random floating-point number N such that low <= N <= high and with the specified mode between those bounds. The low and high bounds default to zero and one. The mode argument defaults to the midpoint between the bounds, giving a symmetric distribution."
+          },
+          {
+            "function": "random.betavariate(_alpha_ , _beta_)",
+            "parameters": "_alpha_ , _beta_",
+            "constraints_or_range": "Beta distribution. Conditions on the parameters are alpha > 0 and beta > 0. Returned values range between 0 and 1."
+          },
+          {
+            "function": "random.expovariate(_lambd =1.0_)",
+            "parameters": "_lambd =1.0_",
+            "constraints_or_range": "Exponential distribution. _lambd_ is 1.0 divided by the desired mean. It should be nonzero. (The parameter would be called â“lambdaâ”, but that is a reserved word in Python.) Returned values range from 0 to positive infinity if lambd is positive, and from negative infinity to 0 if lambd is negative."
+          },
+          {
+            "function": "random.gammavariate(_alpha_ , _beta_)",
+            "parameters": "_alpha_ , _beta_",
+            "constraints_or_range": "Gamma distribution. (_Not_ the gamma function!) The shape and scale parameters, _alpha_ and _beta_ , must have positive values. (Calling conventions vary and some sources define â‘betaâ’ as the inverse of the scale). The probability distribution function is:\nx ** (alpha - 1) * math.exp(-x / beta)\npdf(x) = --------------------------------------\nmath.gamma(alpha) * beta ** alpha"
+          },
+          {
+            "function": "random.gauss(_mu =0.0_, _sigma =1.0_)",
+            "parameters": "_mu =0.0_, _sigma =1.0_",
+            "constraints_or_range": "Normal distribution, also called the Gaussian distribution. _mu_ is the mean, and _sigma_ is the standard deviation. This is slightly faster than the normalvariate() function defined below. Multithreading note: When two threads call this function simultaneously, it is possible that they will receive the same return value. This can be avoided in three ways. 1) Have each thread use a different instance of the random number generator. 2) Put locks around all calls. 3) Use the slower, but thread-safe normalvariate() function instead."
+          },
+          {
+            "function": "random.lognormvariate(_mu_ , _sigma_)",
+            "parameters": "_mu_ , _sigma_",
+            "constraints_or_range": "Log normal distribution. If you take the natural logarithm of this distribution, youâ’ll get a normal distribution with mean _mu_ and standard deviation _sigma_. _mu_ can have any value, and _sigma_ must be greater than zero."
+          },
+          {
+            "function": "random.normalvariate(_mu =0.0_, _sigma =1.0_)",
+            "parameters": "_mu =0.0_, _sigma =1.0_",
+            "constraints_or_range": "Normal distribution. _mu_ is the mean, and _sigma_ is the standard deviation."
+          },
+          {
+            "function": "random.vonmisesvariate(_mu_ , _kappa_)",
+            "parameters": "_mu_ , _kappa_",
+            "constraints_or_range": "_mu_ is the mean angle, expressed in radians between 0 and 2*_pi_ , and _kappa_ is the concentration parameter, which must be greater than or equal to zero. If _kappa_ is equal to zero, this distribution reduces to a uniform random angle over the range 0 to 2*_pi_ ."
+          },
+          {
+            "function": "random.paretovariate(_alpha_)",
+            "parameters": "_alpha_",
+            "constraints_or_range": "Pareto distribution. _alpha_ is the shape parameter."
+          },
+          {
+            "function": "random.weibullvariate(_alpha_ , _beta_)",
+            "parameters": "_alpha_ , _beta_",
+            "constraints_or_range": "Weibull distribution. _alpha_ is the scale parameter and _beta_ is the shape parameter."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_select_html",
+      "url": "https://docs.python.org/3/library/select.html",
+      "html_sha256": "f79f6b7d3855c0b5030eb72e5298ceac979d646d9f46d880865a07c2ec2a1ed4",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "constant": "`EPOLLRDHUP`",
+            "meaning": "Stream socket peer closed connection or shut down writing half of connection."
+          },
+          {
+            "constant": "`EPOLLRDNORM`",
+            "meaning": "Equivalent to `EPOLLIN`"
+          },
+          {
+            "constant": "`EPOLLRDBAND`",
+            "meaning": "Priority data band can be read."
+          },
+          {
+            "constant": "`EPOLLWRNORM`",
+            "meaning": "Equivalent to `EPOLLOUT`."
+          },
+          {
+            "constant": "`EPOLLWRBAND`",
+            "meaning": "Priority data may be written."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_os_path_html",
+      "url": "https://docs.python.org/3/library/os.path.html",
+      "html_sha256": "4674515c4f917e23dbc26807dcc58fd89268e6c430ce04f8b776df264c434386",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "exists(): Changed in version 3.8: exists(), lexists(), isdir(), isfile(), islink(), and ismount() now return False instead of raising an exception for paths that contain characters or bytes unrepresentable at the OS level.",
+          "lexists(): Changed in version 3.8: exists(), lexists(), isdir(), isfile(), islink(), and ismount() now return False instead of raising an exception for paths that contain characters or bytes unrepresentable at the OS level.",
+          "isdir(): Changed in version 3.8: exists(), lexists(), isdir(), isfile(), islink(), and ismount() now return False instead of raising an exception for paths that contain characters or bytes unrepresentable at the OS level.",
+          "isfile(): Changed in version 3.8: exists(), lexists(), isdir(), isfile(), islink(), and ismount() now return False instead of raising an exception for paths that contain characters or bytes unrepresentable at the OS level.",
+          "islink(): Changed in version 3.8: exists(), lexists(), isdir(), isfile(), islink(), and ismount() now return False instead of raising an exception for paths that contain characters or bytes unrepresentable at the OS level.",
+          "ismount(): Changed in version 3.8: exists(), lexists(), isdir(), isfile(), islink(), and ismount() now return False instead of raising an exception for paths that contain characters or bytes unrepresentable at the OS level.",
+          "os.path.expanduser(_path_)[¶](https://docs.python.org/3/library/os.path.html#os.path.expanduser \\\\\"Link to this definition\\\\\"): Changed in version 3.8: No longer uses HOME on Windows.",
+          "os.path.realpath(_path_ , _/_ , _*_ , _strict =False_)[¶](https://docs.python.org/3/library/os.path.html#os.path.realpath \\\\\"Link to this definition\\\\\"): Changed in version 3.8: Symbolic links and junctions are now resolved on Windows."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_tutorial_datastructures_html",
+      "url": "https://docs.python.org/3/tutorial/datastructures.html",
+      "html_sha256": "a6da3a472c258f7f0f639170fb74648f98920dffda07705acaa9e98dbe9b5cee",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "method_name": "list.remove(_value_ , _/_)",
+            "description": "Remove the first item from the list whose value is equal to _value_. It raises a [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") if there is no such item.",
+            "exception": "ValueError"
+          },
+          {
+            "method_name": "list.pop(_index =-1_, _/_)",
+            "description": "Remove the item at the given position in the list, and return it. If no index is specified, `a.pop()` removes and returns the last item in the list. It raises an [`IndexError`](https://docs.python.org/3/library/exceptions.html#IndexError \\\"IndexError\\\") if the list is empty or the index is outside the list range.",
+            "exception": "IndexError"
+          },
+          {
+            "method_name": "list.index(_value_[, _start_[, _stop_]])",
+            "description": "Return zero-based index of the first occurrence of _value_ in the list. Raises a [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") if there is no such item.",
+            "exception": "ValueError"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_csv_html",
+      "url": "https://docs.python.org/3/library/csv.html",
+      "html_sha256": "03d6254a6f475d1b6eff36f67dadef72e89bcda8be3ca6850a08b765cbeae5b8",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "csvwriter.writerow(_row_ , _/_)",
+            "description": "Write the _row_ parameter to the writerâs file object, formatted according to the current [`Dialect`](https://docs.python.org/3/library/csv.html#csv.Dialect \\\"csv.Dialect\\\" \\\"Link to this definition\\\") . Return the return value of the call to the _write_ method of the underlying file object."
+          },
+          {
+            "name": "csvwriter.writerows(_rows_ , _/_)",
+            "description": "Write all elements in _rows_ (an iterable of _row_ objects as described above) to the writerâs file object, formatted according to the current dialect."
+          },
+          {
+            "name": "csvwriter.dialect",
+            "description": "A read-only description of the dialect in use by the writer."
+          },
+          {
+            "name": "DictWriter.writeheader()",
+            "description": "Write a row with the field names (as specified in the constructor) to the writerâs file object, formatted according to the current dialect. Return the return value of the [`csvwriter.writerow()`](https://docs.python.org/3/library/csv.html#csv.csvwriter.writerow \\\"csv.csvwriter.writerow\\\") call used internally."
+          }
+        ]
+      },
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_calendar_html",
+      "url": "https://docs.python.org/3/library/calendar.html",
+      "html_sha256": "3cab8ee3a92a5190f2221239ce3b9d9cbf9919d06e25fce0a4a0bae0d053776e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "--locale LOCALE, -L LOCALE[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-locale \\\"Link to this definition\\\") The locale to use for month and weekday names. Defaults to English.",
+          "--encoding ENCODING, -e ENCODING[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-encoding \\\"Link to this definition\\\") The encoding to use for output. [`--encoding`](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-encoding) is required if [`--locale`](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-locale) is set.",
+          "--type {text,html}, -t {text,html}[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-type \\\"Link to this definition\\\") Print the calendar to the terminal as text, or as an HTML document.",
+          "--first-weekday FIRST_WEEKDAY, -f FIRST_WEEKDAY[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-first-weekday \\\"Link to this definition\\\") The weekday to start each week. Must be a number between 0 (Monday) and 6 (Sunday). Defaults to 0. Added in version 3.13.",
+          "--width WIDTH, -w WIDTH[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-width \\\"Link to this definition\\\") The width of the date column in terminal columns. The date is printed centred in the column. Any value lower than 2 is ignored. Defaults to 2.",
+          "--lines LINES, -l LINES[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-lines \\\"Link to this definition\\\") The number of lines for each week in terminal rows. The date is printed top-aligned. Any value lower than 1 is ignored. Defaults to 1.",
+          "--spacing SPACING, -s SPACING[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-spacing \\\"Link to this definition\\\") The space between months in columns. Any value lower than 2 is ignored. Defaults to 6.",
+          "--months MONTHS, -m MONTHS[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-months \\\"Link to this definition\\\") The number of months printed per row. Defaults to 3. Changed in version 3.14: By default, todayâs date is highlighted in color and can be [controlled using environment variables](https://docs.python.org/3/using/cmdline.html#using-on-controlling-color).",
+          "--css CSS, -c CSS[¶](https://docs.python.org/3/library/calendar.html#cmdoption-calendar-css \\\"Link to this definition\\\") The path of a CSS stylesheet to use for the calendar. This must either be relative to the generated HTML, or an absolute HTTP or `file:///` URL."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_collections_abc_html",
+      "url": "https://docs.python.org/3/library/collections.abc.html",
+      "html_sha256": "68db2b62ed312517a4d35674db60224b0eb7e04d9119c26cf7aa6d6cded38c8b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "abc_name": "Iterator",
+            "inherits_from": "Iterable",
+            "abstract_methods": "`__next__`",
+            "mixin_methods": "`__iter__`"
+          },
+          {
+            "abc_name": "Generator",
+            "inherits_from": "Iterator",
+            "abstract_methods": "`send`, `throw`",
+            "mixin_methods": "`close`, `__iter__`, `__next__`"
+          },
+          {
+            "abc_name": "Sequence",
+            "inherits_from": "Reversible, Collection",
+            "abstract_methods": "`__getitem__`, `__len__`",
+            "mixin_methods": "`__contains__`, `__iter__`, `__reversed__`, index, and count"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_operator_html",
+      "url": "https://docs.python.org/3/library/operator.html",
+      "html_sha256": "0138dd161323ea2eae1a0f7b96429c6443ee9f4b4c1bcf315793be070938fd52",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "operation": "Bitwise And",
+            "syntax": "`a & b`",
+            "function": "`and_(a, b)`"
+          },
+          {
+            "operation": "Bitwise Exclusive Or",
+            "syntax": "`a ^ b`",
+            "function": "`xor(a, b)`"
+          },
+          {
+            "operation": "Bitwise Inversion",
+            "syntax": "`~ a`",
+            "function": "`invert(a)`"
+          },
+          {
+            "operation": "Bitwise Or",
+            "syntax": "`a | b`",
+            "function": "`or_(a, b)`"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_tempfile_html",
+      "url": "https://docs.python.org/3/library/tempfile.html",
+      "html_sha256": "139cb7d6b523378debad82925c237594ae0b66d726a89060f724a976106570de",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "_mode",
+            "default_value": "\\'w+b\\'_ "
+          },
+          {
+            "param_name": "_buffering",
+            "default_value": "-1_"
+          },
+          {
+            "param_name": "_encoding",
+            "default_value": "None_"
+          },
+          {
+            "param_name": "_newline",
+            "default_value": "None_"
+          },
+          {
+            "param_name": "_suffix",
+            "default_value": "None_"
+          },
+          {
+            "param_name": "_prefix",
+            "default_value": "None_"
+          },
+          {
+            "param_name": "_dir",
+            "default_value": "None_"
+          },
+          {
+            "param_name": "_errors",
+            "default_value": "None_"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_lzma_html",
+      "url": "https://docs.python.org/3/library/lzma.html",
+      "html_sha256": "c266394cd6cc15ab58bf3de56e1716dc9e0c96fb9914f86cbff1511828c3a14d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "constant": "`CHECK_NONE`",
+            "description": "No integrity check. This is the default (and the only acceptable value) for `FORMAT_ALONE` and `FORMAT_RAW`."
+          },
+          {
+            "constant": "`CHECK_CRC32`",
+            "description": "32-bit Cyclic Redundancy Check."
+          },
+          {
+            "constant": "`CHECK_CRC64`",
+            "description": "64-bit Cyclic Redundancy Check. This is the default for `FORMAT_XZ`."
+          },
+          {
+            "constant": "`CHECK_SHA256`",
+            "description": "256-bit Secure Hash Algorithm."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_weakref_html",
+      "url": "https://docs.python.org/3/library/weakref.html",
+      "html_sha256": "fd709ce49ca00f5c8ee1f4d703d76775f18bff8ae3d009484894c6af3b475ea5",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "feature": "weakref.finalize(_obj_ , _func_ , _/_ , _* args_, _** kwargs_)",
+            "original_text": "Return a callable finalizer object which will be called when _obj_ is garbage collected."
+          },
+          {
+            "feature": "finalizer lifecycle state",
+            "original_text": "A finalizer is considered _alive_ until it is called (either explicitly or at garbage collection), and after that it is _dead_."
+          },
+          {
+            "feature": "calling behavior",
+            "original_text": "Calling a live finalizer returns the result of evaluating func(*arg, **kwargs), whereas calling a dead finalizer returns None."
+          },
+          {
+            "feature": "exception handling",
+            "original_text": "Exceptions raised by finalizer callbacks during garbage collection will be shown on the standard error output, but cannot be propagated. They are handled in the same way as exceptions raised from an objectâ’s __del__() method or a weak referenceâ’s callback."
+          },
+          {
+            "feature": "program exit behavior",
+            "original_text": "When the program exits, each remaining live finalizer is called unless its atexit attribute has been set to false."
+          },
+          {
+            "feature": "execution order",
+            "original_text": "They are called in reverse order of creation."
+          },
+          {
+            "feature": "interpreter shutdown behavior",
+            "original_text": "A finalizer will never invoke its callback during the later part of the interpreter shutdown when module globals are liable to have been replaced by None."
+          },
+          {
+            "feature": "reference constraint",
+            "original_text": "It is important to ensure that func , args and kwargs do not own any references to obj , either directly or indirectly, since otherwise obj will never be garbage collected."
+          },
+          {
+            "feature": "bound method constraint",
+            "original_text": "In particular, func should not be a bound method of obj."
+          },
+          {
+            "feature": "version",
+            "original_text": "Added in version 3.4."
+          },
+          {
+            "feature": "__call__()",
+            "original_text": "If _self_ is alive then mark it as dead and return the result of calling func(*args, **kwargs). If _self_ is dead then return None."
+          },
+          {
+            "feature": "detach()",
+            "original_text": "If _self_ is alive then mark it as dead and return the tuple (obj, func, args, kwargs). If _self_ is dead then return None."
+          },
+          {
+            "feature": "peek()",
+            "original_text": "If _self_ is alive then return the tuple (obj, func, args, kwargs). If _self_ is dead then return None."
+          },
+          {
+            "feature": "alive",
+            "original_text": "Property which is true if the finalizer is alive, false otherwise."
+          },
+          {
+            "feature": "atexit",
+            "original_text": "A writable boolean property which by default is true. When the program exits, it calls all remaining live finalizers for which atexit is true. They are called in reverse order of creation."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_types_html",
+      "url": "https://docs.python.org/3/library/types.html",
+      "html_sha256": "aa400cd2aed634d24cbb1762f163534793ef90d3448894633eb863edf34f5218",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "input_condition": "_gen_func_ is a generator function",
+            "handling_rule": "it will be modified in-place."
+          },
+          {
+            "input_condition": "_gen_func_ is not a generator function",
+            "handling_rule": "it will be wrapped."
+          },
+          {
+            "input_condition": "it returns an instance of [`collections.abc.Generator`](https://docs.python.org/3/library/collections.abc.html#collections.abc.Generator \\\\\"collections.abc.Generator\\\\\")",
+            "handling_rule": "the instance will be wrapped in an _awaitable_ proxy object."
+          },
+          {
+            "input_condition": "All other types of objects",
+            "handling_rule": "will be returned as is."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_threadsafety_html",
+      "url": "https://docs.python.org/3/library/threadsafety.html",
+      "html_sha256": "caa95e28b09d79590cc7b7978278a3a0177bd13ef796671a77367ae26daa0e7b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "s |= other # other must be set/frozenset",
+          "s &= other # other must be set/frozenset",
+          "s -= other # other must be set/frozenset",
+          "s ^= other # other must be set/frozenset",
+          "s & other # other must be set/frozenset",
+          "s | other # other must be set/frozenset",
+          "s - other # other must be set/frozenset",
+          "s ^ other # other must be set/frozenset"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_multiprocessing_shared_memory_html",
+      "url": "https://docs.python.org/3/library/multiprocessing.shared_memory.html",
+      "html_sha256": "d3d91cd7afc20df0c7d4d6b1ac7863ad4940de79df150eddc5331ba1146f21d7",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "name",
+            "default_value": "None"
+          },
+          {
+            "param_name": "create",
+            "default_value": "False"
+          },
+          {
+            "param_name": "size",
+            "default_value": "0"
+          },
+          {
+            "param_name": "track",
+            "default_value": "True"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_dbm_html",
+      "url": "https://docs.python.org/3/library/dbm.html",
+      "html_sha256": "87a0dcd410cf45cb0e24fd20b9eb7078611208a14ae9fcb9f0f5d4e1bb9db80d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "option": "\\'r\\'",
+            "description": "Open existing database for reading only."
+          },
+          {
+            "option": "\\'w\\'",
+            "description": "Open existing database for reading and writing."
+          },
+          {
+            "option": "\\'c\\'",
+            "description": "Open database for reading and writing, creating it if it doesnât exist."
+          },
+          {
+            "option": "\\'n\\'",
+            "description": "Always create a new, empty database, open for reading and writing."
+          },
+          {
+            "option": "\\'f\\'",
+            "description": "Open the database in fast mode. Writes to the database will not be synchronized."
+          },
+          {
+            "option": "\\'s\\'",
+            "description": "Synchronized mode. Changes to the database will be written immediately to the file."
+          },
+          {
+            "option": "\\'u\\'",
+            "description": "Do not lock database. Not all flags are valid for all versions of GDBM. See the [`open_flags`](https://docs.python.org/3/library/dbm.html#dbm.gnu.open_flags \\\"dbm.gnu.open_flags\\\") member for a list of supported flag characters."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_zlib_html",
+      "url": "https://docs.python.org/3/library/zlib.html",
+      "html_sha256": "463e3e530af8c7da0f2ab911b1327865d7f7093a718b49c730b60a514f314086",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "field": "函数签名",
+            "content": "zlib.adler32(_data_[, _value_])"
+          },
+          {
+            "field": "返回值类型",
+            "content": "The result is an unsigned 32-bit integer."
+          },
+          {
+            "field": "`value` 参数的作用说明",
+            "content": "If _value_ is present, it is used as the starting value of the checksum; otherwise, a default value of 1 is used. Passing in _value_ allows computing a running checksum over the concatenation of several inputs."
+          },
+          {
+            "field": "算法安全性警告",
+            "content": "The algorithm is not cryptographically strong, and should not be used for authentication or digital signatures. Since the algorithm is designed for use as a checksum algorithm, it is not suitable for use as a general hash algorithm."
+          },
+          {
+            "field": "版本变更记录",
+            "content": "Changed in version 3.0: The result is always unsigned."
+          }
+        ]
+      },
+      "precision": 0.2,
+      "recall": 0.2,
+      "f1": 0.20000000000000004,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_platform_html",
+      "url": "https://docs.python.org/3/library/platform.html",
+      "html_sha256": "aaf54ffc8a93e5fd88add0f859bbca0db0d1300ec108509c28d20f7e82b6bfa8",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "`release`",
+          "`api_level`",
+          "`manufacturer`",
+          "`model`",
+          "`device`",
+          "`is_emulator`"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_zoneinfo_html",
+      "url": "https://docs.python.org/3/library/zoneinfo.html",
+      "html_sha256": "78e500c70cd61587849d73244e93083eee4ecabebbf6004a3e9abfee4cddf5e2",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "`posix/`",
+          "`right/`",
+          "`posixrules`"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_string_templatelib_html",
+      "url": "https://docs.python.org/3/library/string.templatelib.html",
+      "html_sha256": "25d1ca09f44e7737a8b36d8107f2fdb28f16a053f53ffce61b4b75bf0bbc988e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "flag": "'s'",
+            "function": "str()",
+            "fstring_equiv": "!s"
+          },
+          {
+            "flag": "'r'",
+            "function": "repr()",
+            "fstring_equiv": "!r"
+          },
+          {
+            "flag": "'a'",
+            "function": "ascii()",
+            "fstring_equiv": "!a"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_heapq_html",
+      "url": "https://docs.python.org/3/library/heapq.html",
+      "html_sha256": "378b6818e71f792472d327dc8cddf1c52a2bae3946fba47228b86960b546933f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "* Sort stability: how do you get two tasks with equal priorities to be returned in the order they were originally added?",
+          "* Tuple comparison breaks for (priority, task) pairs if the priorities are equal and the tasks do not have a default comparison order.",
+          "* If the priority of a task changes, how do you move it to a new position in the heap?",
+          "* Or if a pending task needs to be deleted, how do you find it and remove it from the queue?"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_pprint_html",
+      "url": "https://docs.python.org/3/library/pprint.html",
+      "html_sha256": "6c3233348e542ff13c46102243fca9d2d5d5d18c6b9c721899e2e1ba440d8985",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "stream",
+            "data_type": "([file-like object](https://docs.python.org/3/glossary.html#term-file-like-object) | None)",
+            "default_value": "None"
+          },
+          {
+            "param_name": "indent",
+            "data_type": "[_int_](https://docs.python.org/3/library/functions.html#int \\\"int\\\")",
+            "default_value": "1"
+          },
+          {
+            "param_name": "width",
+            "data_type": "[_int_](https://docs.python.org/3/library/functions.html#int \\\"int\\\")",
+            "default_value": "80"
+          },
+          {
+            "param_name": "depth",
+            "data_type": "[_int_](https://docs.python.org/3/library/functions.html#int \\\"int\\\") _|__None_)",
+            "default_value": "None"
+          },
+          {
+            "param_name": "compact",
+            "data_type": "[_bool_](https://docs.python.org/3/library/functions.html#bool \\\"bool\\\")",
+            "default_value": "False"
+          },
+          {
+            "param_name": "sort_dicts",
+            "data_type": "[_bool_](https://docs.python.org/3/library/functions.html#bool \\\"bool\\\")",
+            "default_value": "False"
+          },
+          {
+            "param_name": "underscore_numbers",
+            "data_type": "[_bool_](https://docs.python.org/3/library/functions.html#bool \\\"bool\\\")",
+            "default_value": "False"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_bz2_html",
+      "url": "https://docs.python.org/3/library/bz2.html",
+      "html_sha256": "0e346c431d79d7b316d56c6926309419a557fc8fea2fbcdf13acbe23ffa331ca",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "mode",
+            "category": "binary_modes",
+            "description": "for binary mode",
+            "value": "`\\'r\\'`, `\\'rb\\'`, `\\'w\\'`, `\\'wb\\'`, `\\'x\\'`, `\\'xb\\'`, `\\'a\\'` or `\\'ab\\'`"
+          },
+          {
+            "parameter": "mode",
+            "category": "text_modes",
+            "description": "for text mode",
+            "value": "`\\'rt\\'`, `\\'wt\\'`, `\\'xt\\'`, or `\\'at\\'`"
+          },
+          {
+            "parameter": "mode",
+            "category": "default_mode",
+            "description": "The default is",
+            "value": "`\\'rb\\'`"
+          },
+          {
+            "parameter": "compresslevel",
+            "category": "range",
+            "description": "The _compresslevel_ argument is an integer from",
+            "value": "1 to 9"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_cmath_html",
+      "url": "https://docs.python.org/3/library/cmath.html",
+      "html_sha256": "0f9397cfd90f8d93ce1896585840fdbec1c368f77e42174a3eecbed7cf65f137",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "cmath.tau",
+            "description": "The mathematical constant _Ï_ , as a float.",
+            "equivalent": null
+          },
+          {
+            "name": "cmath.inf",
+            "description": "Floating-point positive infinity.",
+            "equivalent": "float('inf')"
+          },
+          {
+            "name": "cmath.infj",
+            "description": "Complex number with zero real part and positive infinity imaginary part.",
+            "equivalent": "complex(0.0, float('inf'))"
+          },
+          {
+            "name": "cmath.nan",
+            "description": "A floating-point \"not a number\" (NaN) value.",
+            "equivalent": "float('nan')"
+          },
+          {
+            "name": "cmath.nanj",
+            "description": "Complex number with zero real part and NaN imaginary part.",
+            "equivalent": "complex(0.0, float('nan'))"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_readline_html",
+      "url": "https://docs.python.org/3/library/readline.html",
+      "html_sha256": "d7364431aa05a67d4c6933dc10cf4c6995391d5c035704ee6a83ee416ffac8be",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "function_name": "readline.read_history_file([_filename_])",
+            "default_filename": "~/.history",
+            "underlying_library_call": "read_history()",
+            "special_note": "Load a readline history file, and append it to the history list. The default filename is ~/.history. This calls read_history() in the underlying library and raises an [auditing event](https://docs.python.org/3/library/sys.html#auditing) open with the file name if given and \"~/.history\" otherwise. Changed in version 3.14: The auditing event was added."
+          },
+          {
+            "function_name": "readline.write_history_file([_filename_])",
+            "default_filename": "~/.history",
+            "underlying_library_call": "write_history()",
+            "special_note": "Save the history list to a readline history file, overwriting any existing file. This calls write_history() in the underlying library and raises an [auditing event](https://docs.python.org/3/library/sys.html#auditing) open with the file name if given and \"~/.history\" otherwise. Changed in version 3.14: The auditing event was added."
+          },
+          {
+            "function_name": "readline.append_history_file(_nelements_[, _filename_])",
+            "default_filename": "~/.history",
+            "underlying_library_call": "append_history()",
+            "special_note": "Append the last _nelements_ items of history to a file. The file must already exist. This calls append_history() in the underlying library. This function only exists if Python was compiled for a version of the library that supports it. It raises an [auditing event](https://docs.python.org/3/library/sys.html#auditing) open with the file name if given and \"~/.history\" otherwise. Added in version 3.5. Changed in version 3.14: The auditing event was added."
+          },
+          {
+            "function_name": "readline.get_history_length()",
+            "default_filename": "",
+            "underlying_library_call": "",
+            "special_note": "Set or return the desired number of lines to save in the history file. The [write_history_file()](...) function uses this value to truncate the history file, by calling history_truncate_file() in the underlying library."
+          },
+          {
+            "function_name": "readline.set_history_length(_length_)",
+            "default_filename": "",
+            "underlying_library_call": "",
+            "special_note": "Set or return the desired number of lines to save in the history file. The [write_history_file()](...) function uses this value to truncate the history file, by calling history_truncate_file() in the underlying library."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_array_html",
+      "url": "https://docs.python.org/3/library/array.html",
+      "html_sha256": "9ec585fbaef77ac0db1298300476bb354e928d902b662369d79e3018dd34be67",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "\\'h\\'",
+          "\\'H\\'",
+          "\\'i\\'",
+          "\\'I\\'",
+          "\\'l\\'",
+          "\\'L\\'",
+          "\\'q\\'",
+          "\\'Q\\'"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_cmd_html",
+      "url": "https://docs.python.org/3/library/cmd.html",
+      "html_sha256": "409b16e15aa6a20f9e0a15e60861cb7e33d6215dd1b8bf3b4fb9511e5d50f23c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "condition": "An end-of-file on input",
+            "behavior": "is passed back as the string `\\'EOF\\'`."
+          },
+          {
+            "condition": "An interpreter instance will recognize a command name `foo`",
+            "behavior": "if and only if it has a method `do_foo()`."
+          },
+          {
+            "condition": "a line beginning with the character `\\'?\\'`",
+            "behavior": "is dispatched to the method [`do_help()`](https://docs.python.org/3/library/cmd.html#cmd.Cmd.do_help \\\"cmd.Cmd.do_help\\\")."
+          },
+          {
+            "condition": "a line beginning with the character `\\'!\\'`",
+            "behavior": "is dispatched to the method `do_shell()` (if such a method is defined)."
+          },
+          {
+            "condition": "when the [`postcmd()`](https://docs.python.org/3/library/cmd.html#cmd.Cmd.postcmd \\\"cmd.Cmd.postcmd\\\") method returns a true value",
+            "behavior": "This method will return"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_textwrap_html",
+      "url": "https://docs.python.org/3/library/textwrap.html",
+      "html_sha256": "e05449427380163657f7b36808719a746aeb1cecd5e96ed2695c53b603bb0eea",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "_expand_tabs",
+          "_replace_whitespace",
+          "_break_long_words",
+          "_drop_whitespace",
+          "_break_on_hyphens"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_gzip_html",
+      "url": "https://docs.python.org/3/library/gzip.html",
+      "html_sha256": "3cc816740f6b7fdb13dd1862e94cf0f47353d57f2241c591d277ec36d01d74f9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Example of how to read a compressed file:",
+          "Example of how to create a compressed GZIP file:",
+          "Example of how to GZIP compress an existing file:",
+          "Example of how to GZIP compress a binary string:"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_fractions_html",
+      "url": "https://docs.python.org/3/library/fractions.html",
+      "html_sha256": "d0738ba8c56a9d4aa193ddb995d6e666cd3c10889e6bf4ffa74a003cfb8a77fc",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "signature": "fractions.Fraction(_numerator =0_, _denominator =1_)",
+            "argument_requirement": "The first version requires that _numerator_ and _denominator_ are instances of [`numbers.Rational`](https://docs.python.org/3/library/numbers.html#numbers.Rational \\\"numbers.Rational\\\")"
+          },
+          {
+            "signature": "fractions.Fraction(_number_)",
+            "argument_requirement": "The second version requires that _number_ is an instance of [`numbers.Rational`](https://docs.python.org/3/library/numbers.html#numbers.Rational \\\"numbers.Rational\\\") or has the `as_integer_ratio()` method"
+          },
+          {
+            "signature": "fractions.Fraction(_string_)",
+            "argument_requirement": "The last version of the constructor expects a string."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_contextvars_html",
+      "url": "https://docs.python.org/3/library/contextvars.html",
+      "html_sha256": "cab040bfe4adf0a70a20266a3d6b77a6d18f7b8db43c111d3d58f38bcd7d135f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "signature": "contextvars.ContextVar(_name_[, _*_ , _default_])[¶]",
+            "description": "This class is used to declare a new Context Variable, e.g.: ``` var: ContextVar[int] = ContextVar(\\'var\\', default=42) ``` The required _name_ parameter is used for introspection and debug purposes. The optional keyword-only _default_ parameter is returned by [`ContextVar.get()`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar.get \\\"contextvars.ContextVar.get\\\") when no value for the variable is found in the current context."
+          },
+          {
+            "signature": "name[¶]",
+            "description": "The name of the variable. This is a read-only property. Added in version 3.7.1."
+          },
+          {
+            "signature": "get([_default_])[¶]",
+            "description": "Return a value for the context variable for the current context. If there is no value for the variable in the current context, the method will: * return the value of the _default_ argument of the method, if provided; or * return the default value for the context variable, if it was created with one; or * raise a [`LookupError`](https://docs.python.org/3/library/exceptions.html#LookupError \\\"LookupError\\\")."
+          },
+          {
+            "signature": "set(_value_)[¶]",
+            "description": "Call to set a new value for the context variable in the current context. The required _value_ argument is the new value for the context variable. Returns a [`Token`](https://docs.python.org/3/library/contextvars.html#contextvars.Token \\\"contextvars.Token\\\") object that can be used to restore the variable to its previous value via the [`ContextVar.reset()`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar.reset \\\"contextvars.ContextVar.reset\\\") method."
+          },
+          {
+            "signature": "reset(_token_)[¶]",
+            "description": "Reset the context variable to the value it had before the [`ContextVar.set()`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar.set \\\"contextvars.ContextVar.set\\\") that created the _token_ was used."
+          },
+          {
+            "signature": "_class_ contextvars.Token[¶]",
+            "description": "_Token_ objects are returned by the [`ContextVar.set()`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar.set \\\"contextvars.ContextVar.set\\\") method. They can be passed to the [`ContextVar.reset()`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar.reset \\\"contextvars.ContextVar.reset\\\") method to revert the value of the variable to what it was before the corresponding _set_. A single token cannot reset a context variable more than once. Tokens support the [context manager protocol](https://docs.python.org/3/reference/datamodel.html#context-managers) to automatically reset context variables."
+          },
+          {
+            "signature": "var[¶]",
+            "description": "A read-only property. Points to the [`ContextVar`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar \\\"contextvars.ContextVar\\\") object that created the token."
+          },
+          {
+            "signature": "old_value[¶]",
+            "description": "A read-only property. Set to the value the variable had before the [`ContextVar.set()`](https://docs.python.org/3/library/contextvars.html#contextvars.ContextVar.set \\\"contextvars.ContextVar.set\\\") method call that created the token. It points to [`Token.MISSING`](https://docs.python.org/3/library/contextvars.html#contextvars.Token.MISSING \\\"contextvars.Token.MISSING\\\") if the variable was not set before the call."
+          },
+          {
+            "signature": "MISSING[¶]",
+            "description": "A marker object used by [`Token.old_value`](https://docs.python.org/3/library/contextvars.html#contextvars.Token.old_value \\\"contextvars.Token.old_value\\\")."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_concurrent_interpreters_html",
+      "url": "https://docs.python.org/3/library/concurrent.interpreters.html",
+      "html_sha256": "ac875ae8fdb04f88436f3f86f4dc7f527bb4be3a3d4e9caa2fe1989e27257a5a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "[`None`]",
+          "[`bool`]",
+          "[`bytes`]",
+          "[`str`]",
+          "[`int`]",
+          "[`float`]",
+          "[`tuple`]"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_queue_html",
+      "url": "https://docs.python.org/3/library/queue.html",
+      "html_sha256": "0a0f58965852a199ba2eff59b146d5793500f8eec4d638be3c96f1f98f3b87b6",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "queue_type": "queue.Queue",
+            "retrieval_rule": "the first tasks added are the first retrieved",
+            "sorting_module": null
+          },
+          {
+            "queue_type": "queue.LifoQueue",
+            "retrieval_rule": "the most recently added entry is the first retrieved (operating like a stack)",
+            "sorting_module": null
+          },
+          {
+            "queue_type": "queue.PriorityQueue",
+            "retrieval_rule": "the lowest valued entry is retrieved first",
+            "sorting_module": "`heapq`"
+          },
+          {
+            "queue_type": "queue.SimpleQueue",
+            "retrieval_rule": "FIFO queue type",
+            "sorting_module": null
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_tutorial_index_html",
+      "url": "https://docs.python.org/3/tutorial/index.html",
+      "html_sha256": "7c40465f478993814870a7c34595b4c2086121ffb87babea11211629e8ec2a9f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "easy to learn",
+          "powerful programming language",
+          "efficient high-level data structures",
+          "simple but effective approach to object-oriented programming",
+          "elegant syntax",
+          "dynamic typing",
+          "interpreted nature"
+        ]
+      },
+      "precision": 0.7142857142857143,
+      "recall": 1.0,
+      "f1": 0.8333333333333333,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_graphlib_html",
+      "url": "https://docs.python.org/3/library/graphlib.html",
+      "html_sha256": "6e6bbb02929eceb40ecd3ee06dd24fb45eb5c579da5bb8305b82f3ee67e3a2cb",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "* Create an instance of the `TopologicalSorter` with an optional initial graph.",
+          "* Add additional nodes to the graph.",
+          "* Call [`prepare()`](https://docs.python.org/3/library/graphlib.html#graphlib.TopologicalSorter.prepare \\\"graphlib.TopologicalSorter.prepare\\\") on the graph.",
+          "* While [`is_active()`](https://docs.python.org/3/library/graphlib.html#graphlib.TopologicalSorter.is_active \\\"graphlib.TopologicalSorter.is_active\\\") is `True`, iterate over the nodes returned by [`get_ready()`](https://docs.python.org/3/library/graphlib.html#graphlib.TopologicalSorter.get_ready \\\"graphlib.TopologicalSorter.get_ready\\\") and process them.",
+          "* Call [`done()`](https://docs.python.org/3/library/graphlib.html#graphlib.TopologicalSorter.done \\\"graphlib.TopologicalSorter.done\\\") on each node as it finishes processing."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_selectors_html",
+      "url": "https://docs.python.org/3/library/selectors.html",
+      "html_sha256": "d327de21eeec4e986b14df9c47fce2f7041628db0b19d08670430223bc0df01f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "field_name": "fileobj",
+            "description": "File object registered."
+          },
+          {
+            "field_name": "fd",
+            "description": "Underlying file descriptor."
+          },
+          {
+            "field_name": "events",
+            "description": "Events that must be waited for on this file object."
+          },
+          {
+            "field_name": "data",
+            "description": "Optional opaque data associated to this file object: for example, this could be used to store a per-client session ID."
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_intro_html",
+      "url": "https://docs.python.org/3/library/intro.html",
+      "html_sha256": "95cedb98c26663b929ed7f371038fb4c0d8eddc4c74e0785105ad3aea9d5b26e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "fork()",
+          "execve()",
+          "waitpid()",
+          "kill()"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_fileinput_html",
+      "url": "https://docs.python.org/3/library/fileinput.html",
+      "html_sha256": "166e040a6207f420356b1bd8cff5809c04656d1b2e03e6ebfca6c0c656ace118",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "This iterates over the lines of all files listed in `sys.argv[1:]`, defaulting to `sys.stdin` if the list is empty.",
+          "If a filename is `\\\\'-\\\\'`, it is also replaced by `sys.stdin` and the optional arguments _mode_ and _openhook_ are ignored.",
+          "If `sys.stdin` is used more than once, the second and further use will return no lines, except perhaps for interactive use, or if it has been explicitly reset (e.g. using `sys.stdin.seek(0)`).",
+          "Empty files are opened and immediately closed; the only time their presence in the list of filenames is noticeable at all is when the last file opened is empty.",
+          "Lines are returned with any newlines intact, which means that the last line in a file may not have one."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_bisect_html",
+      "url": "https://docs.python.org/3/library/bisect.html",
+      "html_sha256": "b25f07d5975fe7b5fff46aba7b6d5e2883362d8c1350fc7b6ac8b34bb0b00aca",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "function_name": "index",
+            "description": "\\'Locate the leftmost value exactly equal to x\\'",
+            "underlying_bisect": "bisect_left"
+          },
+          {
+            "function_name": "find_lt",
+            "description": "\\'Find rightmost value less than x\\'",
+            "underlying_bisect": "bisect_left"
+          },
+          {
+            "function_name": "find_le",
+            "description": "\\'Find rightmost value less than or equal to x\\'",
+            "underlying_bisect": "bisect_right"
+          },
+          {
+            "function_name": "find_gt",
+            "description": "\\'Find leftmost value greater than x\\'",
+            "underlying_bisect": "bisect_right"
+          },
+          {
+            "function_name": "find_ge",
+            "description": "\\'Find leftmost item greater than or equal to x\\'",
+            "underlying_bisect": "bisect_left"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_numbers_html",
+      "url": "https://docs.python.org/3/library/numbers.html",
+      "html_sha256": "6ff664f584c7b2b9f348c557b61bdc8782bc49294e98f853c8da278ea5dfe665",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "type_name": "Integral",
+            "check_condition": "isinstance(other, Integral)",
+            "return_expression": "return int(other) + int(self)",
+            "method_name": "__radd__"
+          },
+          {
+            "type_name": "Real",
+            "check_condition": "isinstance(other, Real)",
+            "return_expression": "return float(other) + float(self)",
+            "method_name": "__radd__"
+          },
+          {
+            "type_name": "Complex",
+            "check_condition": "isinstance(other, Complex)",
+            "return_expression": "return complex(other) + complex(self)",
+            "method_name": "__radd__"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_stat_html",
+      "url": "https://docs.python.org/3/library/stat.html",
+      "html_sha256": "84a98b4b9472832f0032820440de01b67d150f36b882bfe51c7a65b548075814",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "Missing items array: ['function_name', 'description', 'error']",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_shelve_html",
+      "url": "https://docs.python.org/3/library/shelve.html",
+      "html_sha256": "cc21d1b45b98d87c6126b7af39f8a47231ae11f6193e7ed77a918b660a4ca088",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "_filename_",
+            "default_value": "",
+            "description": "The filename specified is the base filename for the underlying database."
+          },
+          {
+            "param_name": "_flag",
+            "default_value": "\\\\''c\\\\''_",
+            "description": "The optional _flag_ parameter has the same interpretation as the _flag_ parameter of [`dbm.open()`](https://docs.python.org/3/library/dbm.html#dbm.open \\\\\"dbm.open\\\\\")."
+          },
+          {
+            "param_name": "_protocol",
+            "default_value": "None_",
+            "description": "The version of the pickle protocol can be specified with the _protocol_ parameter."
+          },
+          {
+            "param_name": "_writeback",
+            "default_value": "False_",
+            "description": "If the optional _writeback_ parameter is set to `True`, all entries accessed are also cached in memory, and written back on [`sync()`](https://docs.python.org/3/library/shelve.html#shelve.Shelf.sync \\\\\"shelve.Shelf.sync\\\\\") and [`close()`](https://docs.python.org/3/library/shelve.html#shelve.Shelf.close \\\\\"shelve.Shelf.close\\\\\"); this can make it handier to mutate mutable entries in the persistent dictionary, but, if many entries are accessed, it can consume vast amounts of memory for the cache, and it can make the close operation very slow since all accessed entries are written back (there is no way to determine which accessed entries are mutable, nor which ones were actually mutated)."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_errno_html",
+      "url": "https://docs.python.org/3/library/errno.html",
+      "html_sha256": "43166b7a1e24bca033ae2f34a723be20c95baf979832487dfa4a1fb890981421",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "errno_symbol": "errno.EPERM",
+            "exception_class": "PermissionError"
+          },
+          {
+            "errno_symbol": "errno.ENOENT",
+            "exception_class": "FileNotFoundError"
+          },
+          {
+            "errno_symbol": "errno.ESRCH",
+            "exception_class": "ProcessLookupError"
+          },
+          {
+            "errno_symbol": "errno.EINTR",
+            "exception_class": "InterruptedError"
+          },
+          {
+            "errno_symbol": "errno.ECHILD",
+            "exception_class": "ChildProcessError"
+          },
+          {
+            "errno_symbol": "errno.EAGAIN",
+            "exception_class": "BlockingIOError"
+          },
+          {
+            "errno_symbol": "errno.EACCES",
+            "exception_class": "PermissionError"
+          },
+          {
+            "errno_symbol": "errno.EEXIST",
+            "exception_class": "FileExistsError"
+          },
+          {
+            "errno_symbol": "errno.ENOTDIR",
+            "exception_class": "NotADirectoryError"
+          },
+          {
+            "errno_symbol": "errno.EISDIR",
+            "exception_class": "IsADirectoryError"
+          },
+          {
+            "errno_symbol": "errno.EPIPE",
+            "exception_class": "BrokenPipeError"
+          },
+          {
+            "errno_symbol": "errno.EWOULDBLOCK",
+            "exception_class": "BlockingIOError"
+          },
+          {
+            "errno_symbol": "errno.ECONNABORTED",
+            "exception_class": "ConnectionAbortedError"
+          },
+          {
+            "errno_symbol": "errno.ECONNRESET",
+            "exception_class": "ConnectionResetError"
+          },
+          {
+            "errno_symbol": "errno.ESHUTDOWN",
+            "exception_class": "BrokenPipeError"
+          },
+          {
+            "errno_symbol": "errno.ETIMEDOUT",
+            "exception_class": "TimeoutError"
+          },
+          {
+            "errno_symbol": "errno.ECONNREFUSED",
+            "exception_class": "ConnectionRefusedError"
+          },
+          {
+            "errno_symbol": "errno.EALREADY",
+            "exception_class": "BlockingIOError"
+          },
+          {
+            "errno_symbol": "errno.EINPROGRESS",
+            "exception_class": "BlockingIOError"
+          },
+          {
+            "errno_symbol": "errno.ENOTCAPABLE",
+            "exception_class": "PermissionError"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_glob_html",
+      "url": "https://docs.python.org/3/library/glob.html",
+      "html_sha256": "82c1e30a1c65fe5bfe641081477b11781ec9d9f7ccb6f474647c93ae3bbecb79",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "pattern": "\\\\'.*/.*\\\\'",
+            "result": "[\\\\'./1.gif\\\\', \\\\'./2.txt\\\\']"
+          },
+          {
+            "pattern": "\\\\'.*\\.gif\\\\'",
+            "result": "[\\\\'1.gif\\\\', \\\\'card.gif\\\\']"
+          },
+          {
+            "pattern": "\\\\'?\\.gif\\\\'",
+            "result": "[\\\\'1.gif\\\\']"
+          },
+          {
+            "pattern": "\\\\'.*/.*\\.txt\\\\'",
+            "result": "[\\\\'2.txt\\\\', \\\\'sub/3.txt\\\\']"
+          },
+          {
+            "pattern": "\\\\'.*/\\\\'",
+            "result": "[\\\\'./\\\\', \\\\'./sub/\\\\']"
+          },
+          {
+            "pattern": "\\\\'.*\\.gif\\\\'",
+            "result": "[\\\\'card.gif\\\\']"
+          },
+          {
+            "pattern": "\\\\'.c*\\\\'",
+            "result": "[\\\\'.card.gif\\\\']"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_marshal_html",
+      "url": "https://docs.python.org/3/library/marshal.html",
+      "html_sha256": "11a89cc7cbacd86fc5809de717ba06999d96fab3454d16fa962547d8e1224294",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Details of the format are undocumented on purpose; it may change between Python versions (although it rarely does).",
+          "This is not a general âpersistenceâ module. For general persistence and transfer of Python objects through RPC calls, see the modules [`pickle`](https://docs.python.org/3/library/pickle.html#module-pickle \\\"pickle: Convert Python objects to streams of bytes and back.\\\") and [`shelve`](https://docs.python.org/3/library/shelve.html#module-shelve \\\"shelve: Python object persistence.\\\").",
+          "Therefore, the Python maintainers reserve the right to modify the marshal format in backward incompatible ways should the need arise.",
+          "The format of code objects is not compatible between Python versions, even if the version of the format is the same.",
+          "De-serializing a code object in the incorrect Python version has undefined behavior.",
+          "If youâre serializing and de-serializing Python objects, use the `pickle` module instead â the performance is comparable, version independence is guaranteed, and pickle supports a substantially wider range of objects than marshal.",
+          "Warning The `marshal` module is not intended to be secure against erroneous or maliciously constructed data. Never unmarshal data received from an untrusted or unauthenticated source.",
+          "Not all Python object types are supported; in general, only objects whose value is independent from a particular invocation of Python can be written and read by this module.",
+          "It should be understood that these are supported only if the values contained therein are themselves supported.",
+          "Recursive containers are supported since `version` 3.",
+          "[Code objects](https://docs.python.org/3/reference/datamodel.html#code-objects) are only supported if _allow_code_ is true.",
+          "If the value has (or contains an object that has) an unsupported type, a [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") exception is raised â but garbage data will also be written to the file. The object will not be properly read back by [`load()`](https://docs.python.org/3/library/marshal.html#marshal.load \\\"marshal.load\\\").",
+          "If no valid value is read (e.g. because the data has a different Python versionâs incompatible marshal format), raise [`EOFError`](https://docs.python.org/3/library/exceptions.html#EOFError \\\"EOFError\\\"), [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError \\\"ValueError\\\") or [`TypeError`](https://docs.python.org/3/library/exceptions.html#TypeError \\\"TypeError\\\")."
+        ]
+      },
+      "precision": 0.15384615384615385,
+      "recall": 0.3333333333333333,
+      "f1": 0.21052631578947367,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_thread_html",
+      "url": "https://docs.python.org/3/library/_thread.html",
+      "html_sha256": "aeb5b1e64cefcc15931e406deefe8c378d7001b67bc4b24fb2a92f2b2a85cfc9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "_thread.error",
+          "_thread.LockType",
+          "_thread.start_new_thread(_function_ , _args_[, _kwargs_])",
+          "_thread.interrupt_main(_signum =signal.SIGINT_, _/_)",
+          "_thread.exit()",
+          "_thread.allocate_lock()",
+          "_thread.get_ident()",
+          "_thread.get_native_id()",
+          "_thread.stack_size([_size_])",
+          "_thread.TIMEOUT_MAX",
+          "lock.acquire(_blocking =True_, _timeout =-1_)",
+          "lock.release()",
+          "lock.locked()"
+        ]
+      },
+      "precision": 0.07692307692307693,
+      "recall": 0.3333333333333333,
+      "f1": 0.125,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_unicodedata_html",
+      "url": "https://docs.python.org/3/library/unicodedata.html",
+      "html_sha256": "a070b0506c6fa28864d9dbc66e2fa0827e0193142dc7898382a3dccb9cfa5d11",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "field": "UCD 数据版本",
+            "value": "UCD version 16.0.0"
+          },
+          {
+            "field": "引用的 Unicode 标准附录编号",
+            "value": "Unicode Standard Annex #44"
+          },
+          {
+            "field": "查找失败时抛出的异常类型",
+            "value": "KeyError"
+          },
+          {
+            "field": "3.3 版本新增支持的两种特性名称",
+            "value": "name aliases"
+          },
+          {
+            "field": "3.3 版本新增支持的两种特性名称",
+            "value": "named sequences"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_reprlib_html",
+      "url": "https://docs.python.org/3/library/reprlib.html",
+      "html_sha256": "3289a88eb877eae21c2a9d7ab2c94d23b2957839ce0a2735f5385248440b9c06",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "attribute": "maxlevel",
+            "default_value": "6"
+          },
+          {
+            "attribute": "maxdict",
+            "default_value": "4"
+          },
+          {
+            "attribute": "maxarray",
+            "default_value": "5"
+          },
+          {
+            "attribute": "maxstring",
+            "default_value": "30"
+          },
+          {
+            "attribute": "maxlong",
+            "default_value": "40"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_curses_ascii_html",
+      "url": "https://docs.python.org/3/library/curses.ascii.html",
+      "html_sha256": "8e6dd5bd5327ef11566e93d2bc7276fb75a5c3aa90d218334739f764a4291f61",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "constant": "curses.ascii.TAB[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.TAB \\\\\"Link to this definition\\\\\")",
+            "meaning": "Tab"
+          },
+          {
+            "constant": "curses.ascii.HT[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.HT \\\\\"Link to this definition\\\\\")",
+            "meaning": "Alias for [`TAB`](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.TAB \\\\\"curses.ascii.TAB\\\\\"): â\\u0080\\u009cHorizontal tabâ\\u0080\\u009d"
+          },
+          {
+            "constant": "curses.ascii.LF[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.LF \\\\\"Link to this definition\\\\\")",
+            "meaning": "Line feed"
+          },
+          {
+            "constant": "curses.ascii.NL[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.NL \\\\\"Link to this definition\\\\\")",
+            "meaning": "Alias for [`LF`](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.LF \\\\\"curses.ascii.LF\\\\\"): â\\u0080\\u009cNew lineâ\\u0080\\u009d"
+          },
+          {
+            "constant": "curses.ascii.VT[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.VT \\\\\"Link to this definition\\\\\")",
+            "meaning": "Vertical tab"
+          },
+          {
+            "constant": "curses.ascii.FF[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.FF \\\\\"Link to this definition\\\\\")",
+            "meaning": "Form feed"
+          },
+          {
+            "constant": "curses.ascii.CR[Â¶](https://docs.python.org/3/library/curses.ascii.html#curses.ascii.CR \\\\\"Link to this definition\\\\\")",
+            "meaning": "Carriage return"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_filecmp_html",
+      "url": "https://docs.python.org/3/library/filecmp.html",
+      "html_sha256": "24ab1970a41dc1d0db7bdf8acffd11c9d6114b50b8a2f5acd41194cb8ab1ecf1",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "attribute": "left_list",
+            "description": "Files and subdirectories in _a_ , filtered by _hide_ and _ignore_."
+          },
+          {
+            "attribute": "right_list",
+            "description": "Files and subdirectories in _b_ , filtered by _hide_ and _ignore_."
+          },
+          {
+            "attribute": "common",
+            "description": "Files and subdirectories in both _a_ and _b_."
+          },
+          {
+            "attribute": "left_only",
+            "description": "Files and subdirectories only in _a_."
+          },
+          {
+            "attribute": "right_only",
+            "description": "Files and subdirectories only in _b_."
+          },
+          {
+            "attribute": "common_dirs",
+            "description": "Subdirectories in both _a_ and _b_."
+          },
+          {
+            "attribute": "common_files",
+            "description": "Files in both _a_ and _b_."
+          },
+          {
+            "attribute": "common_funny",
+            "description": "Names in both _a_ and _b_ , such that the type differs between the directories, or names for which [`os.stat()`](https://docs.python.org/3/library/os.html#os.stat \\\"os.stat\\`) reports an error."
+          },
+          {
+            "attribute": "same_files",
+            "description": "Files which are identical in both _a_ and _b_ , using the classâs file comparison operator."
+          },
+          {
+            "attribute": "diff_files",
+            "description": "Files which are in both _a_ and _b_ , whose contents differ according to the classâs file comparison operator."
+          },
+          {
+            "attribute": "funny_files",
+            "description": "Files which are in both _a_ and _b_ , but could not be compared."
+          },
+          {
+            "attribute": "subdirs",
+            "description": "A dictionary mapping names in [`common_dirs`](https://docs.python.org/3/library/filecmp.html#filecmp.common_dirs \\\"filecmp.common_dirs\\\") to `dircmp` instances (or MyDirCmp instances if this instance is of type MyDirCmp, a subclass of `dircmp`). Changed in version 3.10: Previously entries were always `dircmp` instances. Now entries are the same type as _self_ , if _self_ is a subclass of `dircmp`."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_plistlib_html",
+      "url": "https://docs.python.org/3/library/plistlib.html",
+      "html_sha256": "8f8779c6c76483178aaf5b95deb86aa9bbb35663901019ea72ef47f03255c537",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "version": "3.4",
+            "description": "Changed in version 3.4: New API, old API deprecated. Support for binary format plists added."
+          },
+          {
+            "version": "3.8",
+            "description": "Changed in version 3.8: Support added for reading and writing [`UID`](https://docs.python.org/3/library/plistlib.html#plistlib.UID \\\"plistlib.UID\\\") tokens in binary plists as used by NSKeyedArchiver and NSKeyedUnarchiver."
+          },
+          {
+            "version": "3.9",
+            "description": "Changed in version 3.9: Old API removed."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          },
+          {
+            "version": "3.13",
+            "description": "Changed in version 3.13: The keyword-only parameter _aware_datetime_ has been added."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          },
+          {
+            "version": "3.13",
+            "description": "Changed in version 3.13: _data_ can be a string when _fmt_ equals [`FMT_XML`](https://docs.python.org/3/library/plistlib.html#plistlib.FMT_XML\\\")."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          },
+          {
+            "version": "3.13",
+            "description": "Changed in version 3.13: The keyword-only parameter _aware_datetime_ has been added."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          },
+          {
+            "version": "3.8",
+            "description": "Added in version 3.8."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          },
+          {
+            "version": "3.4",
+            "description": "Added in version 3.4."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_secrets_html",
+      "url": "https://docs.python.org/3/library/secrets.html",
+      "html_sha256": "6021a8ffd9ba37a6f71c36c6f6a5b986bae1dca01c70a520860b77c4ca93f1ed",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Generate an eight-character alphanumeric password:",
+          "Generate a ten-character alphanumeric password with at least one lowercase character, at least one uppercase character, and at least three digits:",
+          "Generate an [XKCD-style passphrase](https://xkcd.com/936/):",
+          "Generate a hard-to-guess temporary URL containing a security token suitable for password recovery applications:"
+        ]
+      },
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_hmac_html",
+      "url": "https://docs.python.org/3/library/hmac.html",
+      "html_sha256": "3b9609e2dd0880b1f863b039e2c35526ef418a89f147fd76943b7152dced7363",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param": "_key_",
+            "description": "_key_ is a bytes or bytearray object giving the secret key. Changed in version 3.4: Parameter _key_ can be a bytes or bytearray object."
+          },
+          {
+            "param": "_msg=None_",
+            "description": "If _msg_ is present, the method call `update(msg)` is made. Parameter _msg_ can be of any type supported by [`hashlib`](https://docs.python.org/3/library/hashlib.html#module-hashlib \\\\\"hashlib: Secure hash and message digest algorithms.\\\\\")."
+          },
+          {
+            "param": "_digestmod_",
+            "description": "_digestmod_ is the digest name, digest constructor or module for the HMAC object to use. It may be any name suitable to [`hashlib.new()`](https://docs.python.org/3/library/hashlib.html#hashlib.new \\\\\"hashlib.new\\\\\"). Despite its argument position, it is required. Changed in version 3.4: Parameter _digestmod_ can be the name of a hash algorithm. Changed in version 3.8: The _digestmod_ argument is now required. Pass it as a keyword argument to avoid awkwardness when you do not have an initial _msg_."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_sched_html",
+      "url": "https://docs.python.org/3/library/sched.html",
+      "html_sha256": "5a3bacfcb4b3d5798f6cc137d781da8437dd356e61ce956fb02b480f56b67f65",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "_time_",
+            "description": "The _time_ argument should be a numeric type compatible with the return value of the _timefunc_ function passed to the constructor."
+          },
+          {
+            "param_name": "_priority_",
+            "description": "Events scheduled for the same _time_ will be executed in the order of their _priority_. A lower number represents a higher priority."
+          },
+          {
+            "param_name": "_action_",
+            "description": "Executing the event means executing action(*argument, **kwargs)."
+          },
+          {
+            "param_name": "_argument_",
+            "description": "_argument_ is a sequence holding the positional arguments for _action_."
+          },
+          {
+            "param_name": "_kwargs_",
+            "description": "_kwargs_ is a dictionary holding the keyword arguments for _action_."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    }
+  ]
+}

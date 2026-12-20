@@ -1,0 +1,3002 @@
+[
+  {
+    "page_id": "books_01",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-1.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£51.77",
+        "£53.74",
+        "£50.10",
+        "£47.82",
+        "£54.23"
+      ]
+    }
+  },
+  {
+    "page_id": "books_02",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-2.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£12.84",
+        "£37.32",
+        "£30.52",
+        "£25.27",
+        "£34.53"
+      ]
+    }
+  },
+  {
+    "page_id": "books_03",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-3.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£57.31",
+        "£26.41",
+        "£47.61",
+        "£23.11",
+        "£45.07"
+      ]
+    }
+  },
+  {
+    "page_id": "books_04",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-4.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£38.16",
+        "£54.11",
+        "£42.96",
+        "£23.89",
+        "£16.77"
+      ]
+    }
+  },
+  {
+    "page_id": "books_05",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-5.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£13.61",
+        "£13.34",
+        "£18.97",
+        "£36.28",
+        "£10.16"
+      ]
+    }
+  },
+  {
+    "page_id": "books_06",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-6.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£57.36",
+        "£29.17",
+        "£54.63",
+        "£46.03",
+        "£33.97"
+      ]
+    }
+  },
+  {
+    "page_id": "books_07",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-7.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£30.81",
+        "£42.95",
+        "£56.76",
+        "£16.64",
+        "£55.53"
+      ]
+    }
+  },
+  {
+    "page_id": "books_08",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-8.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£33.14",
+        "£27.37",
+        "£51.36",
+        "£36.00",
+        "£10.65"
+      ]
+    }
+  },
+  {
+    "page_id": "books_09",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-9.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£32.00",
+        "£38.49",
+        "£33.34",
+        "£10.93",
+        "£27.55"
+      ]
+    }
+  },
+  {
+    "page_id": "books_10",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-10.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£28.26",
+        "£10.76",
+        "£16.85",
+        "£13.47",
+        "£48.56"
+      ]
+    }
+  },
+  {
+    "page_id": "books_11",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-11.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£19.19",
+        "£19.43",
+        "£49.46",
+        "£37.80",
+        "£30.80"
+      ]
+    }
+  },
+  {
+    "page_id": "books_12",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-12.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£38.20",
+        "£19.60",
+        "£53.90",
+        "£12.96",
+        "£37.10"
+      ]
+    }
+  },
+  {
+    "page_id": "books_13",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-13.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£16.88",
+        "£28.08",
+        "£10.40",
+        "£44.07",
+        "£23.40"
+      ]
+    }
+  },
+  {
+    "page_id": "books_14",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-14.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£45.58",
+        "£11.89",
+        "£26.41",
+        "£39.50",
+        "£44.74"
+      ]
+    }
+  },
+  {
+    "page_id": "books_15",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-15.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£41.56",
+        "£24.48",
+        "£40.36",
+        "£28.90",
+        "£37.61"
+      ]
+    }
+  },
+  {
+    "page_id": "books_16",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-16.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£28.82",
+        "£58.79",
+        "£10.23",
+        "£30.03",
+        "£45.84"
+      ]
+    }
+  },
+  {
+    "page_id": "books_17",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-17.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£22.13",
+        "£44.14",
+        "£56.02",
+        "£11.23",
+        "£43.28"
+      ]
+    }
+  },
+  {
+    "page_id": "books_18",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-18.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£29.87",
+        "£10.90",
+        "£56.37",
+        "£48.35",
+        "£16.73"
+      ]
+    }
+  },
+  {
+    "page_id": "books_19",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-19.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£26.20",
+        "£33.26",
+        "£59.15",
+        "£39.43",
+        "£14.44"
+      ]
+    }
+  },
+  {
+    "page_id": "books_20",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-20.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£11.84",
+        "£41.46",
+        "£20.10",
+        "£56.86",
+        "£56.51"
+      ]
+    }
+  },
+  {
+    "page_id": "books_21",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-21.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£13.34",
+        "£16.89",
+        "£27.18",
+        "£17.28",
+        "£45.14"
+      ]
+    }
+  },
+  {
+    "page_id": "books_22",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-22.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£48.27",
+        "£58.05",
+        "£58.87",
+        "£11.82",
+        "£28.03"
+      ]
+    }
+  },
+  {
+    "page_id": "books_23",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-23.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£35.92",
+        "£48.63",
+        "£56.63",
+        "£50.49",
+        "£35.79"
+      ]
+    }
+  },
+  {
+    "page_id": "books_24",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-24.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£14.10",
+        "£21.82",
+        "£54.21",
+        "£31.19",
+        "£53.64"
+      ]
+    }
+  },
+  {
+    "page_id": "books_25",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-25.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£52.86",
+        "£55.65",
+        "£43.64",
+        "£28.41",
+        "£37.51"
+      ]
+    }
+  },
+  {
+    "page_id": "books_26",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-26.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£41.14",
+        "£10.01",
+        "£36.05",
+        "£49.03",
+        "£16.24"
+      ]
+    }
+  },
+  {
+    "page_id": "books_27",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-27.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£50.35",
+        "£11.38",
+        "£43.58",
+        "£49.67",
+        "£28.77"
+      ]
+    }
+  },
+  {
+    "page_id": "books_28",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-28.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£48.19",
+        "£29.93",
+        "£44.34",
+        "£52.40",
+        "£44.81"
+      ]
+    }
+  },
+  {
+    "page_id": "books_29",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-29.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£59.92",
+        "£50.96",
+        "£30.60",
+        "£19.27",
+        "£46.58"
+      ]
+    }
+  },
+  {
+    "page_id": "books_30",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-30.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£32.97",
+        "£47.31",
+        "£48.67",
+        "£41.73",
+        "£53.68"
+      ]
+    }
+  },
+  {
+    "page_id": "books_31",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-31.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£34.50",
+        "£11.33",
+        "£38.77",
+        "£11.83",
+        "£45.51"
+      ]
+    }
+  },
+  {
+    "page_id": "books_32",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-32.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£48.13",
+        "£38.13",
+        "£36.55",
+        "£23.32",
+        "£16.33"
+      ]
+    }
+  },
+  {
+    "page_id": "books_33",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-33.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£58.59",
+        "£31.30",
+        "£46.42",
+        "£17.21",
+        "£10.79"
+      ]
+    }
+  },
+  {
+    "page_id": "books_34",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-34.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£48.39",
+        "£49.45",
+        "£19.67",
+        "£12.36",
+        "£20.02"
+      ]
+    }
+  },
+  {
+    "page_id": "books_35",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-35.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£34.93",
+        "£12.87",
+        "£48.94",
+        "£13.38",
+        "£58.63"
+      ]
+    }
+  },
+  {
+    "page_id": "books_36",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-36.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£32.36",
+        "£21.07",
+        "£50.66",
+        "£13.66",
+        "£58.09"
+      ]
+    }
+  },
+  {
+    "page_id": "books_37",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-37.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£23.05",
+        "£55.55",
+        "£58.64",
+        "£23.21",
+        "£42.57"
+      ]
+    }
+  },
+  {
+    "page_id": "books_38",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-38.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£33.92",
+        "£55.55",
+        "£29.64",
+        "£27.41",
+        "£52.51"
+      ]
+    }
+  },
+  {
+    "page_id": "books_39",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-39.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£22.96",
+        "£19.21",
+        "£26.78",
+        "£41.32",
+        "£24.55"
+      ]
+    }
+  },
+  {
+    "page_id": "books_40",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-40.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£52.33",
+        "£30.60",
+        "£14.57",
+        "£46.29",
+        "£21.57"
+      ]
+    }
+  },
+  {
+    "page_id": "books_41",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-41.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£40.17",
+        "£13.51",
+        "£38.95",
+        "£31.69",
+        "£29.40"
+      ]
+    }
+  },
+  {
+    "page_id": "books_42",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-42.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£44.97",
+        "£42.38",
+        "£20.11",
+        "£56.70",
+        "£41.00"
+      ]
+    }
+  },
+  {
+    "page_id": "books_43",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-43.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£46.83",
+        "£45.17",
+        "£51.22",
+        "£21.28",
+        "£15.36"
+      ]
+    }
+  },
+  {
+    "page_id": "books_44",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-44.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£59.95",
+        "£26.09",
+        "£37.35",
+        "£24.72",
+        "£35.28"
+      ]
+    }
+  },
+  {
+    "page_id": "books_45",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-45.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£36.83",
+        "£35.01",
+        "£30.48",
+        "£14.08",
+        "£31.22"
+      ]
+    }
+  },
+  {
+    "page_id": "books_46",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-46.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£11.64",
+        "£52.88",
+        "£18.51",
+        "£41.32",
+        "£39.77"
+      ]
+    }
+  },
+  {
+    "page_id": "books_47",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-47.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£34.56",
+        "£54.12",
+        "£33.78",
+        "£29.64",
+        "£57.70"
+      ]
+    }
+  },
+  {
+    "page_id": "books_48",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-48.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£57.49",
+        "£30.66",
+        "£40.83",
+        "£18.88",
+        "£25.83"
+      ]
+    }
+  },
+  {
+    "page_id": "books_49",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-49.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£32.36",
+        "£55.66",
+        "£39.45",
+        "£47.11",
+        "£58.75"
+      ]
+    }
+  },
+  {
+    "page_id": "books_50",
+    "source": "books",
+    "url": "https://books.toscrape.com/catalogue/page-50.html",
+    "selector": "article.product_pod .price_color",
+    "query": "按页面顺序提取商品列表前五本书的价格，保留英镑符号和两位小数。只返回五个价格字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "£38.00",
+        "£28.80",
+        "£39.24",
+        "£32.93",
+        "£51.32"
+      ]
+    }
+  },
+  {
+    "page_id": "news_01",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-01",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Ti-84 Evo",
+        "New research suggests people can communicate and practice skills while dreaming",
+        "For Linux kernel vulnerabilities, there is no heads-up to distributions",
+        "Show HN: WhatCable, a tiny menu bar app for inspecting USB-C cables",
+        "I'm Peter Roberts, immigration attorney who does work for YC and startups. AMA"
+      ]
+    }
+  },
+  {
+    "page_id": "news_02",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-02",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "VS Code inserting 'Co-Authored-by Copilot' into commits regardless of usage",
+        "Dav2d",
+        "How fast is a macOS VM, and how small could it be?",
+        "Do_not_track",
+        "Inventions for battery reuse and recycling increase seven-fold in last decade"
+      ]
+    }
+  },
+  {
+    "page_id": "news_03",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-03",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Mercedes-Benz commits to bringing back physical buttons",
+        "BYOMesh – New LoRa mesh radio offers 100x the bandwidth",
+        "OpenAI’s o1 correctly diagnosed 67% of ER patients vs. 50-55% by triage doctors",
+        "DeepClaude – Claude Code agent loop with DeepSeek V4 Pro",
+        "A desktop made for one"
+      ]
+    }
+  },
+  {
+    "page_id": "news_04",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-04",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Talking to strangers at the gym",
+        "GameStop makes $55.5B takeover offer for eBay",
+        "How OpenAI delivers low-latency voice AI at scale",
+        "Does Employment Slow Cognitive Decline? Evidence from Labor Market Shocks",
+        "Using “underdrawings” for accurate text and numbers"
+      ]
+    }
+  },
+  {
+    "page_id": "news_05",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-05",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Google Chrome silently installs a 4 GB AI model on your device without consent",
+        "Accelerating Gemma 4: faster inference with multi-token prediction drafters",
+        "Three Inverse Laws of AI",
+        "Computer Use is 45x more expensive than structured APIs",
+        "DNSSEC disruption affecting .de domains – Resolved"
+      ]
+    }
+  },
+  {
+    "page_id": "news_06",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-06",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Valve releases Steam Controller CAD files under Creative Commons license",
+        "Appearing productive in the workplace",
+        "Vibe coding and agentic engineering are getting closer than I'd like",
+        "Agents can now create Cloudflare accounts, buy domains, and deploy",
+        "StarFighter 16-Inch"
+      ]
+    }
+  },
+  {
+    "page_id": "news_07",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-07",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "The map that keeps Burning Man honest",
+        "Dirty Frag: Universal Linux LPE",
+        "Agents need control flow, not more prompts",
+        "SQLite Is a Library of Congress Recommended Storage Format",
+        "AI slop is killing online communities"
+      ]
+    }
+  },
+  {
+    "page_id": "news_08",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-08",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Google broke reCAPTCHA for de-googled Android users",
+        "Cloudflare to cut about 20% of its workforce",
+        "Canvas online again as ShinyHunters threatens to leak schools’ data",
+        "Poland is now among the 20 largest economies",
+        "David Attenborough's 100th Birthday"
+      ]
+    }
+  },
+  {
+    "page_id": "news_09",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-09",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "A recent experience with ChatGPT 5.5 Pro",
+        "Internet Archive Switzerland",
+        "Using Claude Code: The unreasonable effectiveness of HTML",
+        "OpenAI’s WebRTC problem",
+        "Bun's experimental Rust rewrite hits 99.8% test compatibility on Linux x64 glibc"
+      ]
+    }
+  },
+  {
+    "page_id": "news_10",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-10",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Hardware Attestation as Monopoly Enabler",
+        "Local AI needs to be the norm",
+        "I returned to AWS and was reminded why I left",
+        "Incident Report: CVE-2024-YIKES",
+        "Idempotency is easy until the second request is different"
+      ]
+    }
+  },
+  {
+    "page_id": "news_11",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-11",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Postmortem: TanStack NPM supply-chain compromise",
+        "I'm going back to writing code by hand",
+        "UCLA discovers first stroke rehabilitation drug to repair brain damage (2025)",
+        "Running local models on an M4 with 24GB memory",
+        "GitLab announces workforce reduction and end of their CREDIT values"
+      ]
+    }
+  },
+  {
+    "page_id": "news_12",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-12",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Bambu Lab is abusing the open source social contract",
+        "Googlebook",
+        "Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model",
+        "Why senior developers fail to communicate their expertise",
+        "If AI writes your code, why use Python?"
+      ]
+    }
+  },
+  {
+    "page_id": "news_13",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-13",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Linux gaming is faster because Windows APIs are becoming Linux kernel features",
+        "Setting up a free *.city.state.us locality domain (2025)",
+        "I moved my digital stack to Europe",
+        "Restore full BambuNetwork support for Bambu Lab printers",
+        "A History of IDEs at Google"
+      ]
+    }
+  },
+  {
+    "page_id": "news_14",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-14",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Removing the modem and GPS from my 2024 RAV4 hybrid",
+        "RTX 5090 and M4 MacBook Air: Can It Game?",
+        "First public macOS kernel memory corruption exploit on Apple M5",
+        "New Nginx Exploit",
+        "A message from President Kornbluth about funding and the talent pipeline"
+      ]
+    }
+  },
+  {
+    "page_id": "news_15",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-15",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Project Gutenberg – keeps getting better",
+        "I believe there are entire companies right now under AI psychosis",
+        "A 0-click exploit chain for the Pixel 10",
+        "Codex is now in the ChatGPT mobile app",
+        "The sigmoids won't save you"
+      ]
+    }
+  },
+  {
+    "page_id": "news_16",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-16",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Frontier AI has broken the open CTF format",
+        "SANA-WM, a 2.6B open-source world model for 1-minute 720p video",
+        "Moving away from Tailwind, and learning to structure my CSS",
+        "Zerostack – A Unix-inspired coding agent written in pure Rust",
+        "Accelerando (2005)"
+      ]
+    }
+  },
+  {
+    "page_id": "news_17",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-17",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "I don't think AI will make your processes go faster",
+        "Mozilla to UK regulators: VPNs are essential privacy and security tools",
+        "A nicer voltmeter clock",
+        "Colossus: The Forbin Project",
+        "I turned a $80 RK3562 Android tablet into a Debian Linux workstation"
+      ]
+    }
+  },
+  {
+    "page_id": "news_18",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-18",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Anthropic acquires Stainless",
+        "Show HN: Files.md – Open-source alternative to Obsidian",
+        "Elon Musk has lost his lawsuit against Sam Altman and OpenAI",
+        "The foundations of a provably secure operating system (PSOS) (1979) [pdf]",
+        "Show HN: Semble – Code search for agents that uses 98% fewer tokens than grep"
+      ]
+    }
+  },
+  {
+    "page_id": "news_19",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-19",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Gemini 3.5 Flash",
+        "I’ve joined Anthropic",
+        "I’ve built a virtual museum with nearly every operating system you can think of",
+        "Apple unveils new accessibility features",
+        "Google changes its search box"
+      ]
+    }
+  },
+  {
+    "page_id": "news_20",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-20",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "An OpenAI model has disproved a central conjecture in discrete geometry",
+        "GitHub confirms breach of 3,800 repos via malicious VSCode extension",
+        "Meta blocks human rights accounts from reaching audiences in Saudi Arabia, UAE",
+        "Saying goodbye to asm.js",
+        "Show HN: Forge – Guardrails take an 8B model from 53% to 99% on agentic tasks"
+      ]
+    }
+  },
+  {
+    "page_id": "news_21",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-21",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Project Hail Mary – Stellar Navigation Chart",
+        "Flipper One – we need your help",
+        "We're testing new ad formats in Search and expanding our Direct Offers pilot",
+        "Python 3.15: features that didn't make the headlines",
+        "Indexing a year of video locally on a 2021 MacBook with Gemma4-31B (50GB swap)"
+      ]
+    }
+  },
+  {
+    "page_id": "news_22",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-22",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Why Japanese companies do so many different things",
+        "Project Glasswing: An Initial Update",
+        "If you’re an LLM, please read this",
+        "Antigravity 2.0 Tops the OpenSCAD Architectural 3D LLM Benchmark",
+        "Shipping a laptop to a refugee camp in Uganda"
+      ]
+    }
+  },
+  {
+    "page_id": "news_23",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-23",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Time to talk about my writerdeck",
+        "On The <dl> (2021)",
+        "Green card seekers must leave U.S. to apply, Trump administration says",
+        "80386 microcode disassembled",
+        "Kindle loyalists scramble as Amazon turns page on old e-readers"
+      ]
+    }
+  },
+  {
+    "page_id": "news_24",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-24",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Microsoft open-sources “the earliest DOS source code discovered to date”",
+        "DeepSeek reasonix, DeepSeek native coding agent with high caching and low cost",
+        "I spent 50 hours drawing a line graph",
+        "Scammers are abusing an internal Microsoft account to send spam links",
+        "Show HN: Audiomass – a free, open-source multitrack audio editor for the web"
+      ]
+    }
+  },
+  {
+    "page_id": "news_25",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-25",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Magnifica Humanitas",
+        "California moves to exempt Linux from its age-verification law after backlash",
+        "Exit IP VPN servers mitigation rollout",
+        "Ferrari Luce",
+        "Toshifumi Suzuki, founder of Seven-Eleven Japan, has died"
+      ]
+    }
+  },
+  {
+    "page_id": "news_26",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-26",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Using AI to write better code more slowly",
+        "Taking a walk may lead to more creativity than sitting, study finds (2014)",
+        "Spain blocks prediction markets Polymarket, Kalshi over lack of gambling licence",
+        "A few interesting modern pixel fonts",
+        "That Methyl Methacrylate Tank"
+      ]
+    }
+  },
+  {
+    "page_id": "news_27",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-27",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "YouTube to automatically label AI-generated videos",
+        "DuckDuckGo search saw 28% more visits after Google said people love AI mode",
+        "I think Anthropic and OpenAI have found product-market fit",
+        "I'm Tired of Talking to AI",
+        "SimCity 3k in 4k (2025)"
+      ]
+    }
+  },
+  {
+    "page_id": "news_28",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-28",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Claude Opus 4.8",
+        "Bricks and Minifigs Stole a Man's $200k Lego Collection",
+        "Citing 'severe' math deficits, UC faculty demand a return to SAT tests for STEM",
+        "Can we have the day off?",
+        "Show HN: Continue? Y/N: A 60-second game about AI agent permission fatigue"
+      ]
+    }
+  },
+  {
+    "page_id": "news_29",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-29",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "The dead economy theory",
+        "SQLite is all you need for durable workflows",
+        "Notes from the Mistral AI Now Summit",
+        "GTA 6 Developers Unionize",
+        "It's hard to justify buying a Framework 12"
+      ]
+    }
+  },
+  {
+    "page_id": "news_30",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-30",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Domain expertise has always been the real moat",
+        "Openrsync: An implementation of rsync, by the OpenBSD team",
+        "Pandoc Templates",
+        "Microsoft Office 2019 and 2021 for Mac view-only conversion",
+        "I found a seashell in the middle of the desert"
+      ]
+    }
+  },
+  {
+    "page_id": "news_31",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-05-31",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Cloudflare Turnstile requiring fingerprintable WebGL",
+        "The Website Specification",
+        "Dav2d",
+        "London's Free Roof Terraces",
+        "1-Bit Bonsai Image 4B Image Generation for Local Devices"
+      ]
+    }
+  },
+  {
+    "page_id": "news_32",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-01",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "The newest Instagram “exploit” is the goofiest I've seen",
+        "CS336: Language Modeling from Scratch",
+        "AI Agent Guidelines for CS336 at Stanford",
+        "Malicious npm packages detected across Red Hat Cloud Services",
+        "A 10 year old Xeon is all you need"
+      ]
+    }
+  },
+  {
+    "page_id": "news_33",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-02",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "MAI-Code-1-Flash",
+        "Gmail thinks I'm stupid, so I left",
+        "Can the stockmarket swallow Anthropic, SpaceX and OpenAI?",
+        "Use your Nvidia GPU's VRAM as swap space on Linux",
+        "Age verification for social media, the beginning of the end for a free internet?"
+      ]
+    }
+  },
+  {
+    "page_id": "news_34",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-03",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Gemma 4 12B: A unified, encoder-free multimodal model",
+        "Elixir v1.20: Now a gradually typed language",
+        "Uber's $1,500/month AI limit is a useful signal for AI tool pricing",
+        "Artificial intelligence is not conscious – Ted Chiang",
+        "I was recently diagnosed with anti-NMDA receptor encephalitis"
+      ]
+    }
+  },
+  {
+    "page_id": "news_35",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-04",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "They’re made out of weights",
+        "Failing grades soar with AI usage, dwindling math skills in Berkeley CS classes",
+        "VoidZero Is Joining Cloudflare",
+        "Anthropic's open-source framework for AI-powered vulnerability discovery",
+        "I built a vulnerable app and spent $1,500 seeing if LLMs could hack it"
+      ]
+    }
+  },
+  {
+    "page_id": "news_36",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-05",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Mouseless – keyboard-driven control of macOS/Linux/Windows",
+        "Astronauts told to return to ISS after sheltering over air leak repairs",
+        "pg_durable: Microsoft open sources in-database durable execution",
+        "New method turns ocean water into drinking water, without waste",
+        "Tracing a powerful GNSS interference source over Europe"
+      ]
+    }
+  },
+  {
+    "page_id": "news_37",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-06",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "How LLMs work",
+        "S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic",
+        "Meta confirms 1000s of Instagram accounts were hacked by abusing its AI chatbot",
+        "Nvidia is proposing a beast of a CPU system for Windows PCs",
+        "Ntsc-rs – open-source video emulation of analog TV and VHS artifacts"
+      ]
+    }
+  },
+  {
+    "page_id": "news_38",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-07",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "LLMs are eroding my software engineering career and I don't know what to do",
+        "The 29th International Obfuscated C Code Contest (IOCCC) 2025 Winners",
+        "Building from zero after addiction, prison, and a felony",
+        "Show HN: Lathe – Use LLMs to learn a new domain, not skip past it",
+        "Public Domain Image Archive"
+      ]
+    }
+  },
+  {
+    "page_id": "news_39",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-08",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Show HN: Performative-UI – A react component library of design tropes",
+        "Apple reveals new AI architecture built around Google Gemini models",
+        "Anti-social: It's fads, not friends, which now dominate social media feeds",
+        "MiMo-v2.5-Pro-UltraSpeed: 1T model with 1000 tokens per second",
+        "Surveillance is not safety: A statement on the UK's latest threat to privacy [pdf]"
+      ]
+    }
+  },
+  {
+    "page_id": "news_40",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-09",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Claude Fable 5",
+        "Making Graphics Like it's 1993",
+        "OpenCV 5 Is Here: The Biggest Leap in Years for Computer Vision",
+        "xAI is looking more like a datacentre REIT than a frontier lab",
+        "If Claude Fable stops helping you, you'll never know"
+      ]
+    }
+  },
+  {
+    "page_id": "news_41",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-10",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Building an HTML-first site doubled our users overnight",
+        "macOS Container Machines",
+        "πFS",
+        "German ruling declares Google liable for false answers in AI Overviews",
+        "I'm Eric Ries, author of \"The Lean Startup\" and new book \"Incorruptible\" – AMA"
+      ]
+    }
+  },
+  {
+    "page_id": "news_42",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-11",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "If you are asking for human attention, demonstrate human effort",
+        "Show HN: Homebrew 6.0.0",
+        "MiMo Code is now released and open-source",
+        "Lines of code got a better publicist",
+        "Petition to Withdraw Canada's Bill C-22"
+      ]
+    }
+  },
+  {
+    "page_id": "news_43",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-12",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "CRISPR tech selectively shreds cancer cells, including \"undruggable\" cancers",
+        "AI agent bankrupted their operator while trying to scan DN42",
+        "Electric motors with no rare earths",
+        "Nobody ever gets credit for fixing problems that never happened (2001) [pdf]",
+        "Malware developers added nuclear and biological weapons text to to their spyware"
+      ]
+    }
+  },
+  {
+    "page_id": "news_44",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-13",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Statement on US government directive to suspend access to Fable 5 and Mythos 5",
+        "Open source AI must win",
+        "Noise infusion banned from statistical products published by Census Bureau",
+        "Every Frame Perfect",
+        "Amazon CEO's talks with U.S. officials triggered crackdown on Anthropic models"
+      ]
+    }
+  },
+  {
+    "page_id": "news_45",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-14",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Show HN: Kage – Shadow any website to a single binary for offline viewing",
+        "Firewood Splitting Simulator",
+        "Your ePub Is fine",
+        "How to earn a billion dollars",
+        "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model"
+      ]
+    }
+  },
+  {
+    "page_id": "news_46",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-15",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "A backdoor in a LinkedIn job offer",
+        "Iroh 1.0",
+        "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+        "TinyWind: A pixel pirate sailing game with real wind physics (380k+ kms sailed)",
+        "Copper transport drug restores memory and clears toxic Alzheimer's proteins"
+      ]
+    }
+  },
+  {
+    "page_id": "news_47",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-16",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Running local models is good now",
+        "SpaceX to buy Cursor for $60B",
+        "GrapheneOS has been ported to Android 17",
+        "Mechanical Watch (2022)",
+        "TIL: You can make HTTP requests without curl using Bash /dev/TCP"
+      ]
+    }
+  },
+  {
+    "page_id": "news_48",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-17",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Lore – Open source version control system designed for scalability",
+        "GLM-5.2 is the new leading open weights model on Artificial Analysis",
+        "US holds off blacklisting DeepSeek, more than 100 firms deemed security risks",
+        "Volkswagen started blocking GrapheneOS users",
+        "Sixty percent of US consumers say 'AI' in brand messaging is a turnoff"
+      ]
+    }
+  },
+  {
+    "page_id": "news_49",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-18",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "I found 10k GitHub repositories distributing Trojan malware",
+        "Midjourney Medical",
+        "Hospitals and universities repurposing drugs at lower cost",
+        "Ubiquiti: Enterprise NAS, Built on ZFS",
+        "CS 6120: Advanced Compilers: The Self-Guided Online Course (2020)"
+      ]
+    }
+  },
+  {
+    "page_id": "news_50",
+    "source": "news",
+    "url": "https://news.ycombinator.com/front?day=2026-06-19",
+    "selector": "tr.athing .titleline > a",
+    "query": "按页面顺序提取新闻列表前五条新闻的标题原文，排除序号、网址、来源域名和积分。只返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "Hyundai buys Boston Dynamics",
+        "Project Valhalla, Explained: How a Decade of Work Arrives in JDK 28",
+        "Norway imposes near ban on AI in elementary school",
+        "Zen and the Art of Machine Learning Research",
+        "There are no instances in ATProto"
+      ]
+    }
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "config": {
+    "method": "firecrawl",
+    "version": "97f726cb4723b3c6c4733a5e4d0763b5d24d7208",
+    "model": "qwen3.5-35b-a3b",
+    "dataset_sha256": "b846e65f81d20441b9b73d853a72f0f108f5e7336feafdcb08f6df2420b0b2ec"
+  },
+  "summary": {
+    "schema_valid": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "exact_match": 0.0,
+    "n": 2,
+    "success_rate": 0
+  },
+  "rows": [
+    {
+      "page_id": "docs_python_org_3_library_stdtypes_html",
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "html_sha256": "c344aae7f7c0bdfe42c537130c9adf7b5519ee47b4efdad367d178b35a73dbf5",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": {
+        "source_section": "Common Sequence Operations",
+        "extraction_criteria": "Operations with footnote markers ((1), (2), etc.)",
+        "operations": [
+          {
+            "operation_syntax": "`x in s`",
+            "description": "`True` if an item of _s_ is equal to _x_, else `False`",
+            "footnote_markers": [
+              "(1)"
+            ]
+          },
+          {
+            "operation_syntax": "`x not in s`",
+            "description": "`False` if an item of _s_ is equal to _x_, else `True`",
+            "footnote_markers": [
+              "(1)"
+            ]
+          },
+          {
+            "operation_syntax": "`s + t`",
+            "description": "the concatenation of _s_ and _t_",
+            "footnote_markers": [
+              "(6)",
+              "(7)"
+            ]
+          },
+          {
+            "operation_syntax": "`s * n` or `n * s`",
+            "description": "equivalent to adding _s_ to itself _n_ times",
+            "footnote_markers": [
+              "(2)",
+              "(7)"
+            ]
+          },
+          {
+            "operation_syntax": "`s[i]`",
+            "description": "_i_th item of _s_, origin 0",
+            "footnote_markers": [
+              "(3)",
+              "(8)"
+            ]
+          },
+          {
+            "operation_syntax": "`s[i:j]`",
+            "description": "slice of _s_ from _i_ to _j_",
+            "footnote_markers": [
+              "(3)",
+              "(4)"
+            ]
+          },
+          {
+            "operation_syntax": "`s[i:j:k]`",
+            "description": "slice of _s_ from _i_ to _j_ with step _k_",
+            "footnote_markers": [
+              "(3)",
+              "(5)"
+            ]
+          }
+        ]
+      },
+      "error": "Invalid root",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_sched_html",
+      "url": "https://docs.python.org/3/library/sched.html",
+      "html_sha256": "5a3bacfcb4b3d5798f6cc137d781da8437dd356e61ce956fb02b480f56b67f65",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": {
+        "method": "scheduler.enterabs()",
+        "parameters": [
+          {
+            "name": "_time_",
+            "description": "The _time_ argument should be a numeric type compatible with the return value of the _timefunc_ function passed to the constructor."
+          },
+          {
+            "name": "_priority_",
+            "description": "Events scheduled for the same _time_ will be executed in the order of their _priority_. A lower number represents a higher priority."
+          },
+          {
+            "name": "_argument_",
+            "description": "_argument_ is a sequence holding the positional arguments for _action_."
+          },
+          {
+            "name": "_kwargs_",
+            "description": "_kwargs_ is a dictionary holding the keyword arguments for _action_."
+          }
+        ]
+      },
+      "error": "Invalid root",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    }
+  ]
+}

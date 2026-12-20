@@ -1,0 +1,2019 @@
+{
+  "config": {
+    "method": "crawl4ai",
+    "version": "0.8.0",
+    "model": "qwen3.5-35b-a3b",
+    "dataset_sha256": "4b7540fe8de6036cfb987fac940253a3a6aa9358fd33a638801fcb268b3ec255"
+  },
+  "summary": {
+    "schema_valid": 1,
+    "precision": 0.954,
+    "recall": 0.954,
+    "f1": 0.9540000000000001,
+    "exact_match": 0.81,
+    "n": 100,
+    "success_rate": 1
+  },
+  "rows": [
+    {
+      "page_id": "books_01",
+      "url": "https://books.toscrape.com/catalogue/page-1.html",
+      "html_sha256": "badda4a626611ba216a36120a8a333e484031dbc4d3aa72599b1d9e75bd2cf64",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£51.77",
+          "£53.74",
+          "£50.10",
+          "£47.82",
+          "£54.23"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_02",
+      "url": "https://books.toscrape.com/catalogue/page-2.html",
+      "html_sha256": "0965cf9b09b490d30cf971167528ddf31cfebf2ae543027a7632958fc745b57a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£12.84",
+          "£37.32",
+          "£30.52",
+          "£25.27",
+          "£34.53"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_03",
+      "url": "https://books.toscrape.com/catalogue/page-3.html",
+      "html_sha256": "6885e18a8811d240372d1d7d6dbb7d518c546f15bd347cb6c45bfa6f139678fa",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£57.31",
+          "£26.41",
+          "£47.61",
+          "£23.11",
+          "£45.07"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_04",
+      "url": "https://books.toscrape.com/catalogue/page-4.html",
+      "html_sha256": "2061aa106e22337d5a94a5316b912b963ee4f9a3237a8747e24c7631e5c09a27",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£38.16",
+          "£54.11",
+          "£42.96",
+          "£23.89",
+          "£16.77"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_05",
+      "url": "https://books.toscrape.com/catalogue/page-5.html",
+      "html_sha256": "88cdc9bb434312f9c9c74a187f2a959af05ae22738af62f13d71464777629d96",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£13.61",
+          "£13.34",
+          "£18.97",
+          "£36.28",
+          "£10.16"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_06",
+      "url": "https://books.toscrape.com/catalogue/page-6.html",
+      "html_sha256": "5c7e35b593867f0d7d455e0dbe0d34a374468ff0dd6bf85fc15b0ea82f926a2c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£57.36",
+          "£29.17",
+          "£54.63",
+          "£46.03",
+          "£33.97"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_07",
+      "url": "https://books.toscrape.com/catalogue/page-7.html",
+      "html_sha256": "f13855b9dfab67450d94fd315133fb90a891cd038de253fe16e8a8e2e0d62864",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£30.81",
+          "£42.95",
+          "£56.76",
+          "£16.64",
+          "£55.53"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_08",
+      "url": "https://books.toscrape.com/catalogue/page-8.html",
+      "html_sha256": "dde25afb9152b7a9b9f1fc8e6a0a960b649a76531b1e236dcd2d860ad047c513",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£33.14",
+          "£27.37",
+          "£51.36",
+          "£36.00",
+          "£10.65"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_09",
+      "url": "https://books.toscrape.com/catalogue/page-9.html",
+      "html_sha256": "2d1e07e88f1daf9cb5ba7e3a82d65d0d5766f847ba25a5d1bf65f4ba41e84595",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£32.00",
+          "£38.49",
+          "£33.34",
+          "£10.93",
+          "£27.55"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_10",
+      "url": "https://books.toscrape.com/catalogue/page-10.html",
+      "html_sha256": "440514340b7de4042998b0553d1a9d94dd634e6232444aa116ef1e6ef9095163",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£28.26",
+          "£10.76",
+          "£16.85",
+          "£13.47",
+          "£48.56"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_11",
+      "url": "https://books.toscrape.com/catalogue/page-11.html",
+      "html_sha256": "956a96e51b2f3e6b56a93ccb1545afd1045acb15ef6b82956d20b4979a512b6f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£19.19",
+          "£19.43",
+          "£49.46",
+          "£37.80",
+          "£30.80"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_12",
+      "url": "https://books.toscrape.com/catalogue/page-12.html",
+      "html_sha256": "8ac916802758289ab5ea1fe6064f32f2b6f1e34d61c11044052a32a0c0c5a448",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£38.20",
+          "£19.60",
+          "£53.90",
+          "£12.96",
+          "£37.10"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_13",
+      "url": "https://books.toscrape.com/catalogue/page-13.html",
+      "html_sha256": "8ce79a984233338d6410529f4c5fcc37d579517d8582a7f359981f5a57a98b84",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£16.88",
+          "£28.08",
+          "£10.40",
+          "£44.07",
+          "£23.40"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_14",
+      "url": "https://books.toscrape.com/catalogue/page-14.html",
+      "html_sha256": "8974e620a0d0f745cab16d0130e07cb15aa692c81e05f33b3c25f396447b9a3f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£45.58",
+          "£11.89",
+          "£26.41",
+          "£39.50",
+          "£44.74"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_15",
+      "url": "https://books.toscrape.com/catalogue/page-15.html",
+      "html_sha256": "c3b7a20df171d67422369229a6e2497a5bd50cd36f2a50fb921fd48b53ae4479",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£41.56",
+          "£24.48",
+          "£40.36",
+          "£28.90",
+          "£37.61"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_16",
+      "url": "https://books.toscrape.com/catalogue/page-16.html",
+      "html_sha256": "fb343a6dc8fa932b69bdc31cea724dbe07a8d02762e8adcd3c3f4e6ac9e5f4c1",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£28.82",
+          "£58.79",
+          "£10.23",
+          "£30.03",
+          "£45.84"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_17",
+      "url": "https://books.toscrape.com/catalogue/page-17.html",
+      "html_sha256": "2a7499b960a9b979ee290d3aa784afa1e0b8ce1c279110579d8ed8d1f2d5fd8a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£22.13",
+          "£44.14",
+          "£56.02",
+          "£11.23",
+          "£43.28"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_18",
+      "url": "https://books.toscrape.com/catalogue/page-18.html",
+      "html_sha256": "617f9ea0ad587378e9885d6ba64410794993b6643286d78f437e1a4bd4c15c9d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£29.87",
+          "£10.90",
+          "£56.37",
+          "£48.35",
+          "£16.73"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_19",
+      "url": "https://books.toscrape.com/catalogue/page-19.html",
+      "html_sha256": "9c1b94f2fb418c28e1cd481a2fd49a5576aebf840f076ba02e559aa3ec992d47",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£26.20",
+          "£33.26",
+          "£59.15",
+          "£39.43",
+          "£14.44"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_20",
+      "url": "https://books.toscrape.com/catalogue/page-20.html",
+      "html_sha256": "348b7858d097eb7752f5df8a4cd033f95c7568cf107b883121b99c4daa1d367c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£11.84",
+          "£41.46",
+          "£20.10",
+          "£56.86",
+          "£56.51"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_21",
+      "url": "https://books.toscrape.com/catalogue/page-21.html",
+      "html_sha256": "48dc6831711dd08c54021473e270edc8adb1f58c06752a193278e8d83abb3ee1",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£13.34",
+          "£16.89",
+          "£27.18",
+          "£17.28",
+          "£45.14"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_22",
+      "url": "https://books.toscrape.com/catalogue/page-22.html",
+      "html_sha256": "26c4b5e6501374f0c8535452f63e521c1ea4e5bf660c8216d50798e6faf71960",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£48.27",
+          "£58.05",
+          "£58.87",
+          "£11.82",
+          "£28.03"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_23",
+      "url": "https://books.toscrape.com/catalogue/page-23.html",
+      "html_sha256": "ded14ee7334e48f1c988a991c75cbb99222b1ce2b9881e140e960c054d8e3182",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£35.92",
+          "£48.63",
+          "£56.63",
+          "£50.49",
+          "£35.79"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_24",
+      "url": "https://books.toscrape.com/catalogue/page-24.html",
+      "html_sha256": "9c19827d5bdd135ce7f97c298f81601224a7fb66a346c50bd6fb2e0d0b31b078",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£14.10",
+          "£21.82",
+          "£54.21",
+          "£31.19",
+          "£53.64"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_25",
+      "url": "https://books.toscrape.com/catalogue/page-25.html",
+      "html_sha256": "85f2200c4af4ad7a33d8282c1f61bc8ec122b7b6b1a76baf75be69b9f902c572",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£52.86",
+          "£55.65",
+          "£43.64",
+          "£28.41",
+          "£37.51"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_26",
+      "url": "https://books.toscrape.com/catalogue/page-26.html",
+      "html_sha256": "5a0c2521fd0c59d034801df3b00ae034d2c5f8dd109cc61ad9bd1546d9032fc3",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£41.14",
+          "£10.01",
+          "£36.05",
+          "£49.03",
+          "£16.24"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_27",
+      "url": "https://books.toscrape.com/catalogue/page-27.html",
+      "html_sha256": "5562cd58929bfa5e9a7c947fc9a5c5f13e7391e50b56a2f499c95056ee786837",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£50.35",
+          "£11.38",
+          "£43.58",
+          "£49.67",
+          "£28.77"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_28",
+      "url": "https://books.toscrape.com/catalogue/page-28.html",
+      "html_sha256": "d346a2df9bb6c9c7d8bafdba3afb627fb1c7c8790cf35cde328238676287c52e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£48.19",
+          "£29.93",
+          "£44.34",
+          "£52.40",
+          "£44.81"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_29",
+      "url": "https://books.toscrape.com/catalogue/page-29.html",
+      "html_sha256": "917deeac6b1a83cbf62239736e1f04519aae537f695ac444d151db7cc1166fb4",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£59.92",
+          "£50.96",
+          "£30.60",
+          "£19.27",
+          "£46.58"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_30",
+      "url": "https://books.toscrape.com/catalogue/page-30.html",
+      "html_sha256": "6384df4d7ba6fb75b7d99d02fcddabeee73e4de9d9a8cbdf30508db6b04937a9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£32.97",
+          "£47.31",
+          "£48.67",
+          "£41.73",
+          "£53.68"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_31",
+      "url": "https://books.toscrape.com/catalogue/page-31.html",
+      "html_sha256": "62c89256e1bbb08e2c006699ca32cb5c33f9df099a856b4e625584347a44e28f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£34.50",
+          "£11.33",
+          "£38.77",
+          "£11.83",
+          "£45.51"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_32",
+      "url": "https://books.toscrape.com/catalogue/page-32.html",
+      "html_sha256": "5c4c4a912e4f16e23025b995c2a3c3f9e128ae0d2873eb943fdd20316a207d1a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£48.13",
+          "£38.13",
+          "£36.55",
+          "£23.32",
+          "£16.33"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_33",
+      "url": "https://books.toscrape.com/catalogue/page-33.html",
+      "html_sha256": "e746c6c95a795c933e987a352168120226aa661a404b4f00bc6e39a1641a555e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£58.59",
+          "£31.30",
+          "£46.42",
+          "£17.21",
+          "£10.79"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_34",
+      "url": "https://books.toscrape.com/catalogue/page-34.html",
+      "html_sha256": "f5a9130cd9a7439b9b5e56c22ad37fc41082326d0bb3a29c363853d012c233fd",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£48.39",
+          "£49.45",
+          "£19.67",
+          "£12.36",
+          "£20.02"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_35",
+      "url": "https://books.toscrape.com/catalogue/page-35.html",
+      "html_sha256": "2a70cbfbd5bf5dff448271aa3e994c14889aeb49b611309eead0125dfc8b04eb",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£34.93",
+          "£12.87",
+          "£48.94",
+          "£13.38",
+          "£58.63"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_36",
+      "url": "https://books.toscrape.com/catalogue/page-36.html",
+      "html_sha256": "4790a4c956af158c616929ee7078c340424a181ba7cfae87a8b72d65caceb926",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£32.36",
+          "£21.07",
+          "£50.66",
+          "£13.66",
+          "£58.09"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_37",
+      "url": "https://books.toscrape.com/catalogue/page-37.html",
+      "html_sha256": "5ef65d333df1265963a365df52580e31dab753fb3f73b4f24f0741540819e6d6",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£23.05",
+          "£55.55",
+          "£58.64",
+          "£23.21",
+          "£42.57"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_38",
+      "url": "https://books.toscrape.com/catalogue/page-38.html",
+      "html_sha256": "6c8e96c9abbc4f672ef6b21df5762792509bb0f094cd4fae369bf1e805b21a87",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£33.92",
+          "£55.55",
+          "£29.64",
+          "£27.41",
+          "£52.51"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_39",
+      "url": "https://books.toscrape.com/catalogue/page-39.html",
+      "html_sha256": "d12c6e0f1c0ed314c67385a7a9a226b497e8cf482993c124952b98af371a85c4",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£22.96",
+          "£19.21",
+          "£26.78",
+          "£41.32",
+          "£24.55"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_40",
+      "url": "https://books.toscrape.com/catalogue/page-40.html",
+      "html_sha256": "ce1e9a44da329f70a6bce30b6daca0de744adf740951896338be9a4b42c8e1df",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£52.33",
+          "£30.60",
+          "£14.57",
+          "£46.29",
+          "£21.57"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_41",
+      "url": "https://books.toscrape.com/catalogue/page-41.html",
+      "html_sha256": "ab72e80e96a22c5e2a67357ec9868fc61018266ed0b47f6a7b709cdc4b754b26",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£40.17",
+          "£13.51",
+          "£38.95",
+          "£31.69",
+          "£29.40"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_42",
+      "url": "https://books.toscrape.com/catalogue/page-42.html",
+      "html_sha256": "6557ee43ebcef5bdce4fb78924ba4f22727342d7762720c24a5fce1524122ca1",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£44.97",
+          "£42.38",
+          "£20.11",
+          "£56.70",
+          "£41.00"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_43",
+      "url": "https://books.toscrape.com/catalogue/page-43.html",
+      "html_sha256": "bad79fe228214fc8f2fd95072a6977062bb385a995453cc04381e7149b01715b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£46.83",
+          "£45.17",
+          "£51.22",
+          "£21.28",
+          "£15.36"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_44",
+      "url": "https://books.toscrape.com/catalogue/page-44.html",
+      "html_sha256": "5a5bbdf5b42f41a40855d175dcdf678bd9240e618ff29f4ef2291f3dd952b51b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£59.95",
+          "£26.09",
+          "£37.35",
+          "£24.72",
+          "£35.28"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_45",
+      "url": "https://books.toscrape.com/catalogue/page-45.html",
+      "html_sha256": "3b32531e877858fcbbfdb8c1ffa000fadc0c8e5e0ca8c29f6ddc6eb349f1a693",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£36.83",
+          "£35.01",
+          "£30.48",
+          "£14.08",
+          "£31.22"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_46",
+      "url": "https://books.toscrape.com/catalogue/page-46.html",
+      "html_sha256": "f2bfbc6d34c9e3b9db538d6a5fb1f1572b6ab926c264ace2171a7f84d8bf7b84",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£11.64",
+          "£52.88",
+          "£18.51",
+          "£41.32",
+          "£39.77"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_47",
+      "url": "https://books.toscrape.com/catalogue/page-47.html",
+      "html_sha256": "b9cb47de4a847aa6d95e65ef1ffe78567eab391fb41ff390e4b4ea0f086d1148",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£34.56",
+          "£54.12",
+          "£33.78",
+          "£29.64",
+          "£57.70"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_48",
+      "url": "https://books.toscrape.com/catalogue/page-48.html",
+      "html_sha256": "6edb9a3537722edca0e6cfd10f2fb24c030dd63bdb11acd2718d05e16e5974b4",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£57.49",
+          "£30.66",
+          "£40.83",
+          "£18.88",
+          "£25.83"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_49",
+      "url": "https://books.toscrape.com/catalogue/page-49.html",
+      "html_sha256": "90a5de78d60092144343325021d7c469e0db2e2958b96a661f209e0d9b3b2805",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£32.36",
+          "£55.66",
+          "£39.45",
+          "£47.11",
+          "£58.75"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "books_50",
+      "url": "https://books.toscrape.com/catalogue/page-50.html",
+      "html_sha256": "536fcceddc8f2f523719d16be0c3f1912064a3d20bb1f6c17974afd266137565",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "£38.00",
+          "£28.80",
+          "£39.24",
+          "£32.93",
+          "£51.32"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_01",
+      "url": "https://news.ycombinator.com/front?day=2026-05-01",
+      "html_sha256": "370144e8b8acd5c4d8d9ceff0f6c2bf4ae8c9cee083822e098ea7dbebd5d2ed0",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Ti-84 Evo",
+          "New research suggests people can communicate and practice skills while dreaming",
+          "For Linux kernel vulnerabilities, there is no heads-up to distributions",
+          "Show HN: WhatCable, a tiny menu bar app for inspecting USB-C cables",
+          "I\\\\'m Peter Roberts, immigration attorney who does work for YC and startups. AMA"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_02",
+      "url": "https://news.ycombinator.com/front?day=2026-05-02",
+      "html_sha256": "38cfad72d118a391f5f501ab32e07ec3a17df0f3838fb4964a6634dec19bbb91",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "VS Code inserting \\'Co-Authored-by Copilot\\' into commits regardless of usage",
+          "Dav2d",
+          "How fast is a macOS VM, and how small could it be?",
+          "Do_not_track",
+          "Inventions for battery reuse and recycling increase seven-fold in last decade"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_03",
+      "url": "https://news.ycombinator.com/front?day=2026-05-03",
+      "html_sha256": "9321a17aafc40f5cecdb1c06fbd49aaf6b2e4ba9acb60da478ec995b3975fd7e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Mercedes-Benz commits to bringing back physical buttons",
+          "BYOMesh – New LoRa mesh radio offers 100x the bandwidth",
+          "OpenAI’s o1 correctly diagnosed 67% of ER patients vs. 50-55% by triage doctors",
+          "DeepClaude – Claude Code agent loop with DeepSeek V4 Pro",
+          "A desktop made for one"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_04",
+      "url": "https://news.ycombinator.com/front?day=2026-05-04",
+      "html_sha256": "e59a8735140e776f5c6d8c5fae8b5036876f6a965c21d2a0c3b3f0b7d4e84602",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Talking to strangers at the gym",
+          "GameStop makes $55.5B takeover offer for eBay",
+          "How OpenAI delivers low-latency voice AI at scale",
+          "Does Employment Slow Cognitive Decline? Evidence from Labor Market Shocks",
+          "Using “underdrawings” for accurate text and numbers"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_05",
+      "url": "https://news.ycombinator.com/front?day=2026-05-05",
+      "html_sha256": "e7d3caee0107fce84f1913deeae991215ca373480042d6485993122d8b918211",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Google Chrome silently installs a 4 GB AI model on your device without consent",
+          "Accelerating Gemma 4: faster inference with multi-token prediction drafters",
+          "Three Inverse Laws of AI",
+          "Computer Use is 45x more expensive than structured APIs",
+          "DNSSEC disruption affecting .de domains – Resolved"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_06",
+      "url": "https://news.ycombinator.com/front?day=2026-05-06",
+      "html_sha256": "daec05ad452a50a16479f9be75dc9d22ee7c6e57333d400631e7b6fc42fa1858",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Valve releases Steam Controller CAD files under Creative Commons license",
+          "Appearing productive in the workplace",
+          "Vibe coding and agentic engineering are getting closer than I'd like",
+          "Agents can now create Cloudflare accounts, buy domains, and deploy",
+          "StarFighter 16-Inch"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_07",
+      "url": "https://news.ycombinator.com/front?day=2026-05-07",
+      "html_sha256": "54a721b9c419c72f408a83a1a057c54d385c842fd80f5ffdb1d13dad2405da7d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "The map that keeps Burning Man honest",
+          "Dirty Frag: Universal Linux LPE",
+          "Agents need control flow, not more prompts",
+          "SQLite Is a Library of Congress Recommended Storage Format",
+          "AI slop is killing online communities"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_08",
+      "url": "https://news.ycombinator.com/front?day=2026-05-08",
+      "html_sha256": "2472821102900413667709239afa90b81c6211c0184f0eb2c7d4f382e2ae3e91",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Google broke reCAPTCHA for de-googled Android users",
+          "Cloudflare to cut about 20% of its workforce",
+          "Canvas online again as ShinyHunters threatens to leak schools’ data",
+          "Poland is now among the 20 largest economies",
+          "David Attenborough's 100th Birthday"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_09",
+      "url": "https://news.ycombinator.com/front?day=2026-05-09",
+      "html_sha256": "7ea2711e1dadf73897c4691e297f113e0a3e47751fea631d4bac0ceb91162c67",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "A recent experience with ChatGPT 5.5 Pro",
+          "Internet Archive Switzerland",
+          "Using Claude Code: The unreasonable effectiveness of HTML",
+          "OpenAI’s WebRTC problem",
+          "Bun\\\\'s experimental Rust rewrite hits 99.8% test compatibility on Linux x64 glibc"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_10",
+      "url": "https://news.ycombinator.com/front?day=2026-05-10",
+      "html_sha256": "15960865253a29d7ace7f924c8a7273b64b2cb0f0dcd4335b281c5b54c124892",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Hardware Attestation as Monopoly Enabler",
+          "Local AI needs to be the norm",
+          "I returned to AWS and was reminded why I left",
+          "Incident Report: CVE-2024-YIKES",
+          "Idempotency is easy until the second request is different"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_11",
+      "url": "https://news.ycombinator.com/front?day=2026-05-11",
+      "html_sha256": "b2a59b6712da538e269597833b32dd0d6e3318ebf619c37dfb5d8d4a932f149e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Postmortem: TanStack NPM supply-chain compromise",
+          "I'm going back to writing code by hand",
+          "UCLA discovers first stroke rehabilitation drug to repair brain damage (2025)",
+          "Running local models on an M4 with 24GB memory",
+          "GitLab announces workforce reduction and end of their CREDIT values"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_12",
+      "url": "https://news.ycombinator.com/front?day=2026-05-12",
+      "html_sha256": "da8d9803675ec552187e5e301b617d071f97a37ad1cbc3e02025880d0d77d684",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Bambu Lab is abusing the open source social contract",
+          "Googlebook",
+          "Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model",
+          "Why senior developers fail to communicate their expertise",
+          "If AI writes your code, why use Python?"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_13",
+      "url": "https://news.ycombinator.com/front?day=2026-05-13",
+      "html_sha256": "0eb0b036c5962913010da824c25c0afca9e7d0bdc18f1d966c992a381ae46f87",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Linux gaming is faster because Windows APIs are becoming Linux kernel features",
+          "Setting up a free *.city.state.us locality domain (2025)",
+          "I moved my digital stack to Europe",
+          "Restore full BambuNetwork support for Bambu Lab printers",
+          "A History of IDEs at Google"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_14",
+      "url": "https://news.ycombinator.com/front?day=2026-05-14",
+      "html_sha256": "adfad890f3c16501bab3db3b2b81cd33a6810d3274f408aa4e69f7a88bb7587f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Removing the modem and GPS from my 2024 RAV4 hybrid",
+          "RTX 5090 and M4 MacBook Air: Can It Game?",
+          "First public macOS kernel memory corruption exploit on Apple M5",
+          "New Nginx Exploit",
+          "A message from President Kornbluth about funding and the talent pipeline"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_15",
+      "url": "https://news.ycombinator.com/front?day=2026-05-15",
+      "html_sha256": "4696eda1eae4c380ef010940c943866e04a04d575c9b809749aacacc560bb14c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Project Gutenberg – keeps getting better",
+          "I believe there are entire companies right now under AI psychosis",
+          "A 0-click exploit chain for the Pixel 10",
+          "Codex is now in the ChatGPT mobile app",
+          "The sigmoids won't save you"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_16",
+      "url": "https://news.ycombinator.com/front?day=2026-05-16",
+      "html_sha256": "5e92c30207687c50e869b3071abc293d5a31896226539ec90ae122c81e121505",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Frontier AI has broken the open CTF format",
+          "SANA-WM, a 2.6B open-source world model for 1-minute 720p video",
+          "Moving away from Tailwind, and learning to structure my CSS",
+          "Zerostack – A Unix-inspired coding agent written in pure Rust",
+          "Accelerando (2005)"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_17",
+      "url": "https://news.ycombinator.com/front?day=2026-05-17",
+      "html_sha256": "54eca1c00d844fb0aabc697e7e46d6ed843771d063c87b653ee0f18ddbf51940",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "I don\\\\'t think AI will make your processes go faster",
+          "Mozilla to UK regulators: VPNs are essential privacy and security tools",
+          "A nicer voltmeter clock",
+          "Colossus: The Forbin Project",
+          "I turned a $80 RK3562 Android tablet into a Debian Linux workstation"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_18",
+      "url": "https://news.ycombinator.com/front?day=2026-05-18",
+      "html_sha256": "afadcadddcb24fa610efb93264a6034d1b4d0bdd4fc7bb5ff458256d058fb48e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Anthropic acquires Stainless",
+          "Show HN: Files.md – Open-source alternative to Obsidian",
+          "Elon Musk has lost his lawsuit against Sam Altman and OpenAI",
+          "The foundations of a provably secure operating system (PSOS) (1979) [pdf]",
+          "Show HN: Semble – Code search for agents that uses 98% fewer tokens than grep"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_19",
+      "url": "https://news.ycombinator.com/front?day=2026-05-19",
+      "html_sha256": "43b8290b73e9380d8627cad82c32e76c50c33c5cb5ee1948cd303e309601c4d4",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Gemini 3.5 Flash",
+          "I’ve joined Anthropic",
+          "I’ve built a virtual museum with nearly every operating system you can think of",
+          "Apple unveils new accessibility features",
+          "Google changes its search box"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_20",
+      "url": "https://news.ycombinator.com/front?day=2026-05-20",
+      "html_sha256": "aaa18ce93f7347803b352f30eff771e16ad0ae400bf7c9c70072ea9bfa6bda03",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "An OpenAI model has disproved a central conjecture in discrete geometry",
+          "GitHub confirms breach of 3,800 repos via malicious VSCode extension",
+          "Meta blocks human rights accounts from reaching audiences in Saudi Arabia, UAE",
+          "Saying goodbye to asm.js",
+          "Show HN: Forge – Guardrails take an 8B model from 53% to 99% on agentic tasks"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_21",
+      "url": "https://news.ycombinator.com/front?day=2026-05-21",
+      "html_sha256": "b62d9be06c9e27e5d365c46e6da5e101cc4f705dda96391653da85f53d37b0ab",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Project Hail Mary – Stellar Navigation Chart",
+          "Flipper One – we need your help",
+          "We\\\\'re testing new ad formats in Search and expanding our Direct Offers pilot",
+          "Python 3.15: features that didn\\\\'t make the headlines",
+          "Indexing a year of video locally on a 2021 MacBook with Gemma4-31B (50GB swap)"
+        ]
+      },
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_22",
+      "url": "https://news.ycombinator.com/front?day=2026-05-22",
+      "html_sha256": "ab9543745449fcc4ac28493fc3c28d35e4764d5cce47fbbff3e7669417e60124",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Why Japanese companies do so many different things",
+          "Project Glasswing: An Initial Update",
+          "If you’re an LLM, please read this",
+          "Antigravity 2.0 Tops the OpenSCAD Architectural 3D LLM Benchmark",
+          "Shipping a laptop to a refugee camp in Uganda"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_23",
+      "url": "https://news.ycombinator.com/front?day=2026-05-23",
+      "html_sha256": "cff1e8ddab911eac190d047a0c29e3775dc4bc92f7db58c3bf83ff6f85e6ddc6",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Time to talk about my writerdeck",
+          "On The <dl> (2021)",
+          "Green card seekers must leave U.S. to apply, Trump administration says",
+          "80386 microcode disassembled",
+          "Kindle loyalists scramble as Amazon turns page on old e-readers"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_24",
+      "url": "https://news.ycombinator.com/front?day=2026-05-24",
+      "html_sha256": "9cf0504bacd163ee644df0de6c6045a9bb9d3ae23e63aeff78461ddf1e692acd",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Microsoft open-sources \"the earliest DOS source code discovered to date\"",
+          "DeepSeek reasonix, DeepSeek native coding agent with high caching and low cost",
+          "I spent 50 hours drawing a line graph",
+          "Scammers are abusing an internal Microsoft account to send spam links",
+          "Show HN: Audiomass – a free, open-source multitrack audio editor for the web"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_25",
+      "url": "https://news.ycombinator.com/front?day=2026-05-25",
+      "html_sha256": "f333d729c451b2242f4c404bed06ed2f6be348ef1f296765847a3ee0ebf0ff60",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Magnifica Humanitas",
+          "California moves to exempt Linux from its age-verification law after backlash",
+          "Exit IP VPN servers mitigation rollout",
+          "Ferrari Luce",
+          "Toshifumi Suzuki, founder of Seven-Eleven Japan, has died"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_26",
+      "url": "https://news.ycombinator.com/front?day=2026-05-26",
+      "html_sha256": "eb5871d7b4dd169115b0315ea3c80b3f0105a9881a3376fd1e69b333e58ad46c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Using AI to write better code more slowly",
+          "Taking a walk may lead to more creativity than sitting, study finds (2014)",
+          "Spain blocks prediction markets Polymarket, Kalshi over lack of gambling licence",
+          "A few interesting modern pixel fonts",
+          "That Methyl Methacrylate Tank"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_27",
+      "url": "https://news.ycombinator.com/front?day=2026-05-27",
+      "html_sha256": "e9140f30bf91aeb4772b5766e924b86e854cf0f05761499b0834bd91cb4c872a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "YouTube to automatically label AI-generated videos",
+          "DuckDuckGo search saw 28% more visits after Google said people love AI mode",
+          "I think Anthropic and OpenAI have found product-market fit",
+          "I\\\\'m Tired of Talking to AI",
+          "SimCity 3k in 4k (2025)"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_28",
+      "url": "https://news.ycombinator.com/front?day=2026-05-28",
+      "html_sha256": "775918fa398682278636b7964c45cfc7cf049b0f6565a2858dc705ded6d41abf",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Claude Opus 4.8",
+          "Bricks and Minifigs Stole a Man's $200k Lego Collection",
+          "Citing 'severe' math deficits, UC faculty demand a return to SAT tests for STEM",
+          "Can we have the day off?",
+          "Show HN: Continue? Y/N: A 60-second game about AI agent permission fatigue"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_29",
+      "url": "https://news.ycombinator.com/front?day=2026-05-29",
+      "html_sha256": "df50831c25f439842a3fdd6545c1bf6a49dd83cb75e7b792a001dc3684d01efc",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "The dead economy theory",
+          "SQLite is all you need for durable workflows",
+          "Notes from the Mistral AI Now Summit",
+          "GTA 6 Developers Unionize",
+          "It's hard to justify buying a Framework 12"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_30",
+      "url": "https://news.ycombinator.com/front?day=2026-05-30",
+      "html_sha256": "b90dd5026dc9c7f27997542f0a6b10a4a11378d1a8fb98d3928f344f50110209",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Domain expertise has always been the real moat",
+          "Openrsync: An implementation of rsync, by the OpenBSD team",
+          "Pandoc Templates",
+          "Microsoft Office 2019 and 2021 for Mac view-only conversion",
+          "I found a seashell in the middle of the desert"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_31",
+      "url": "https://news.ycombinator.com/front?day=2026-05-31",
+      "html_sha256": "a49f0e4919fe171dc5b2791ff44593a36ab1ce968adde4cf27ade2df7d1ced41",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Cloudflare Turnstile requiring fingerprintable WebGL",
+          "The Website Specification",
+          "Dav2d",
+          "London\\\\'s Free Roof Terraces",
+          "1-Bit Bonsai Image 4B Image Generation for Local Devices"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_32",
+      "url": "https://news.ycombinator.com/front?day=2026-06-01",
+      "html_sha256": "234734d39c04dd697e145c810307586d14da4a76fe07a7861246e881d647522f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "The newest Instagram \"exploit\" is the goofiest I\\'ve seen",
+          "CS336: Language Modeling from Scratch",
+          "AI Agent Guidelines for CS336 at Stanford",
+          "Malicious npm packages detected across Red Hat Cloud Services",
+          "A 10 year old Xeon is all you need"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_33",
+      "url": "https://news.ycombinator.com/front?day=2026-06-02",
+      "html_sha256": "ea44a647e0027999346394124ebba656efbd5279c66722ab88fe38d221dd6d59",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "MAI-Code-1-Flash",
+          "Gmail thinks I\\\\'m stupid, so I left",
+          "Can the stockmarket swallow Anthropic, SpaceX and OpenAI?",
+          "Use your Nvidia GPU\\\\'s VRAM as swap space on Linux",
+          "Age verification for social media, the beginning of the end for a free internet?"
+        ]
+      },
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_34",
+      "url": "https://news.ycombinator.com/front?day=2026-06-03",
+      "html_sha256": "dcfbd71b044f9c6a76205a4909000260ca529c4471e8ad97aa13cb4d3c1c2cce",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Gemma 4 12B: A unified, encoder-free multimodal model",
+          "Elixir v1.20: Now a gradually typed language",
+          "Uber\\'s $1,500/month AI limit is a useful signal for AI tool pricing",
+          "Artificial intelligence is not conscious – Ted Chiang",
+          "I was recently diagnosed with anti-NMDA receptor encephalitis"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_35",
+      "url": "https://news.ycombinator.com/front?day=2026-06-04",
+      "html_sha256": "a0f03552c4b3a8428497c747091d651d9548cb4c49618171922c3ff8f890f88e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "They’re made out of weights",
+          "Failing grades soar with AI usage, dwindling math skills in Berkeley CS classes",
+          "VoidZero Is Joining Cloudflare",
+          "Anthropic\\\\'s open-source framework for AI-powered vulnerability discovery",
+          "I built a vulnerable app and spent $1,500 seeing if LLMs could hack it"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_36",
+      "url": "https://news.ycombinator.com/front?day=2026-06-05",
+      "html_sha256": "c988d5d6c4dd296b40d732a18936d8649e2076a7dba7a22da4b986f65667a807",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Mouseless – keyboard-driven control of macOS/Linux/Windows",
+          "Astronauts told to return to ISS after sheltering over air leak repairs",
+          "pg_durable: Microsoft open sources in-database durable execution",
+          "New method turns ocean water into drinking water, without waste",
+          "Tracing a powerful GNSS interference source over Europe"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_37",
+      "url": "https://news.ycombinator.com/front?day=2026-06-06",
+      "html_sha256": "f89de78d79f6daf412113c94d86237a70fef042b127ff65af15808f34455684d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "How LLMs work",
+          "S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic",
+          "Meta confirms 1000s of Instagram accounts were hacked by abusing its AI chatbot",
+          "Nvidia is proposing a beast of a CPU system for Windows PCs",
+          "Ntsc-rs – open-source video emulation of analog TV and VHS artifacts"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_38",
+      "url": "https://news.ycombinator.com/front?day=2026-06-07",
+      "html_sha256": "ecea5322443663b8fc5d6853251d3b15b556ca6481bb61c48b2cb928fc368464",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "LLMs are eroding my software engineering career and I don\\\\'t know what to do",
+          "The 29th International Obfuscated C Code Contest (IOCCC) 2025 Winners",
+          "Building from zero after addiction, prison, and a felony",
+          "Show HN: Lathe – Use LLMs to learn a new domain, not skip past it",
+          "Public Domain Image Archive"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_39",
+      "url": "https://news.ycombinator.com/front?day=2026-06-08",
+      "html_sha256": "52a60a40b9c681975025a32d640001e34a11f6509ca7985ee340004a712ffa12",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Show HN: Performative-UI – A react component library of design tropes",
+          "Apple reveals new AI architecture built around Google Gemini models",
+          "Anti-social: It\\'s fads, not friends, which now dominate social media feeds",
+          "MiMo-v2.5-Pro-UltraSpeed: 1T model with 1000 tokens per second",
+          "Surveillance is not safety: A statement on the UK\\'s latest threat to privacy [pdf]"
+        ]
+      },
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_40",
+      "url": "https://news.ycombinator.com/front?day=2026-06-09",
+      "html_sha256": "94a76ea2985d9f707159161bb3f912c2107ea120822639c344a8877601fd46c3",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Claude Fable 5",
+          "Making Graphics Like it\\\\'s 1993",
+          "OpenCV 5 Is Here: The Biggest Leap in Years for Computer Vision",
+          "xAI is looking more like a datacentre REIT than a frontier lab",
+          "If Claude Fable stops helping you, you\\\\'ll never know"
+        ]
+      },
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_41",
+      "url": "https://news.ycombinator.com/front?day=2026-06-10",
+      "html_sha256": "402db25285c32fbe4924a95081e84af0a9dfff119dc85d2723b99ae37a1bd8a0",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Building an HTML-first site doubled our users overnight",
+          "macOS Container Machines",
+          "πFS",
+          "German ruling declares Google liable for false answers in AI Overviews",
+          "I\\\\'m Eric Ries, author of \\\\\\\"The Lean Startup\\\\\\\" and new book \\\\\\\"Incorruptible\\\\\\\" – AMA"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_42",
+      "url": "https://news.ycombinator.com/front?day=2026-06-11",
+      "html_sha256": "67b41902f8d59cf24730e21e9a1a764ef4a34103d69cff29abbf4796ad206587",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "If you are asking for human attention, demonstrate human effort",
+          "Show HN: Homebrew 6.0.0",
+          "MiMo Code is now released and open-source",
+          "Lines of code got a better publicist",
+          "Petition to Withdraw Canada\\\\'s Bill C-22"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_43",
+      "url": "https://news.ycombinator.com/front?day=2026-06-12",
+      "html_sha256": "d38fcfafe88ff948b74a34da5a4e556cafcbaa04855cf03034d4503112b92a68",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "CRISPR tech selectively shreds cancer cells, including \"undruggable\" cancers",
+          "AI agent bankrupted their operator while trying to scan DN42",
+          "Electric motors with no rare earths",
+          "Nobody ever gets credit for fixing problems that never happened (2001) [pdf]",
+          "Malware developers added nuclear and biological weapons text to to their spyware"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_44",
+      "url": "https://news.ycombinator.com/front?day=2026-06-13",
+      "html_sha256": "ab049800ab55a3748e6cbdaa11a3d1e206bdff7536572912fdfbe47a67361836",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Statement on US government directive to suspend access to Fable 5 and Mythos 5",
+          "Open source AI must win",
+          "Noise infusion banned from statistical products published by Census Bureau",
+          "Every Frame Perfect",
+          "Amazon CEO\\\\'s talks with U.S. officials triggered crackdown on Anthropic models"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_45",
+      "url": "https://news.ycombinator.com/front?day=2026-06-14",
+      "html_sha256": "a6a55d8bbd2ea8012d438bcc372719554bd628658be2e3b313295f8dcab00ba2",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Show HN: Kage – Shadow any website to a single binary for offline viewing",
+          "Firewood Splitting Simulator",
+          "Your ePub Is fine",
+          "How to earn a billion dollars",
+          "Rio de Janeiro's \"homegrown\" LLM appears to be a merge of an existing model"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_46",
+      "url": "https://news.ycombinator.com/front?day=2026-06-15",
+      "html_sha256": "369c3b486f10ee066d75ee25ea2b0024f220555c819df53c1dad24c6d8120973",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "A backdoor in a LinkedIn job offer",
+          "Iroh 1.0",
+          "Ask HN: Has anyone replaced Claude/GPT with a local model for daily coding?",
+          "TinyWind: A pixel pirate sailing game with real wind physics (380k+ kms sailed)",
+          "Copper transport drug restores memory and clears toxic Alzheimer's proteins"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_47",
+      "url": "https://news.ycombinator.com/front?day=2026-06-16",
+      "html_sha256": "dae1183ed0186cc0f60f6ef5db6af90d711fd1162b59b3bb7332896da62106df",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Running local models is good now",
+          "SpaceX to buy Cursor for $60B",
+          "GrapheneOS has been ported to Android 17",
+          "Mechanical Watch (2022)",
+          "TIL: You can make HTTP requests without curl using Bash /dev/TCP"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_48",
+      "url": "https://news.ycombinator.com/front?day=2026-06-17",
+      "html_sha256": "acb88078e9fa093d3455358e19c969cdac6653af16ba57f88b3a81cb6605eb7c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Lore – Open source version control system designed for scalability",
+          "GLM-5.2 is the new leading open weights model on Artificial Analysis",
+          "US holds off blacklisting DeepSeek, more than 100 firms deemed security risks",
+          "Volkswagen started blocking GrapheneOS users",
+          "Sixty percent of US consumers say \\\\''AI\\\\'' in brand messaging is a turnoff"
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "news_49",
+      "url": "https://news.ycombinator.com/front?day=2026-06-18",
+      "html_sha256": "4fd040b81406949fc875991ed24e86df0ec0132de048f76c1a34a24da0db57f9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "I found 10k GitHub repositories distributing Trojan malware",
+          "Midjourney Medical",
+          "Hospitals and universities repurposing drugs at lower cost",
+          "Ubiquiti: Enterprise NAS, Built on ZFS",
+          "CS 6120: Advanced Compilers: The Self-Guided Online Course (2020)"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "news_50",
+      "url": "https://news.ycombinator.com/front?day=2026-06-19",
+      "html_sha256": "276d1fe4d8b67d14c595ecc90268e47b5346a9961583c538620248e8930c39e6",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Hyundai buys Boston Dynamics",
+          "Project Valhalla, Explained: How a Decade of Work Arrives in JDK 28",
+          "Norway imposes near ban on AI in elementary school",
+          "Zen and the Art of Machine Learning Research",
+          "There are no instances in ATProto"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    }
+  ]
+}

@@ -1,0 +1,1528 @@
+{
+  "config": {
+    "method": "recursive_dom",
+    "version": "6af9bd40385c3fc77e8d796026545ae06b13e253cc99310d7fc31fcb232cf5d4",
+    "model": "qwen/qwen3.5-9b",
+    "dataset_sha256": "b846e65f81d20441b9b73d853a72f0f108f5e7336feafdcb08f6df2420b0b2ec"
+  },
+  "rows": [
+    {
+      "page_id": "docs_python_org_3_library_stdtypes_html",
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "html_sha256": "c344aae7f7c0bdfe42c537130c9adf7b5519ee47b4efdad367d178b35a73dbf5",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "operation": "`x in s`",
+            "description": "`True` if an item of *s` is equal to *x`, else `False`"
+          },
+          {
+            "operation": "`x not in s`",
+            "description": "`False` if an item of *s` is equal to *x`, else `True`"
+          },
+          {
+            "operation": "`s + t`",
+            "description": "the concatenation of *s` and *t`"
+          },
+          {
+            "operation": "`s * n` or `n * s`",
+            "description": "equivalent to adding *s` to itself *n` times`"
+          },
+          {
+            "operation": "`s[i]`",
+            "description": "*i`th item of *s`, origin 0"
+          },
+          {
+            "operation": "`s[i:j]`",
+            "description": "slice of *s` from *i` to *j`"
+          },
+          {
+            "operation": "`s[i:j:k]`",
+            "description": "slice of *s` from *i` to *j*` with step *k`"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_os_html",
+      "url": "https://docs.python.org/3/library/os.html",
+      "html_sha256": "6276dd6d8778d92f92cccf4b4846093ae68052ce56e5f430f4a61ad00148693a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "clock_id": "time.CLOCK_REALTIME",
+            "behavior": "If system clock is changed, timer setting need to be updated. To cancel timer when system clock is changed, see TFD_TIMER_CANCEL_ON_SET."
+          },
+          {
+            "clock_id": "time.CLOCK_MONOTONIC",
+            "behavior": "Even if the system clock is changed, the timer setting will not be affected."
+          },
+          {
+            "clock_id": "time.CLOCK_BOOTTIME",
+            "behavior": "Same as time.CLOCK_MONOTONIC except it includes any time that the system is suspended."
+          }
+        ]
+      },
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_multiprocessing_html",
+      "url": "https://docs.python.org/3/library/multiprocessing.html",
+      "html_sha256": "76246c77971e464a9a8b991c3e9b891adc74d26c7c5d38fa55ac944c8ffbd38d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "group",
+            "default": "None",
+            "description": "should always be `None`; it exists solely for compatibility with [`threading.Thread`](threading.html#threading.Thread \"threading.Thread\")."
+          },
+          {
+            "parameter": "target",
+            "default": "None",
+            "description": "is the callable object to be invoked by the [`run()`](#multiprocessing.Process.run \"multiprocessing.Process.run\") method. It defaults to `None`, meaning nothing is called."
+          },
+          {
+            "parameter": "name",
+            "default": "None",
+            "description": "is the process name (see [`name`](#multiprocessing.Process.name \"multiprocessing.Process.name\" for more details)."
+          },
+          {
+            "parameter": "args",
+            "default": "()",
+            "description": "is the argument tuple for the target invocation."
+          },
+          {
+            "parameter": "kwargs",
+            "default": "{}",
+            "description": "is a dictionary of keyword arguments for the target invocation. If provided, the keyword-only *daemon* argument sets the process [`daemon`](#multiprocessing.Process.daemon \"multiprocessing.Process.daemon\") flag to `True` or `False`. If `None` (the default), this flag will be inherited from the creating process."
+          },
+          {
+            "parameter": "daemon",
+            "default": "None",
+            "description": "If provided, the keyword-only *daemon* argument sets the process [`daemon`](#multiprocessing.Process.daemon \"multiprocessing.Process.daemon\") flag to `True` or `False`. If `None` (the default), this flag will be inherited from the creating process."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_datetime_html",
+      "url": "https://docs.python.org/3/library/datetime.html",
+      "html_sha256": "25cdf5b81d5ea320cbf3fd7b8dce88e0e0a9050709018af4e0dba254e5701743",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "year",
+            "constraint": "MINYEAR <= year <= MAXYEAR"
+          },
+          {
+            "parameter": "month",
+            "constraint": "1 <= month <= 12"
+          },
+          {
+            "parameter": "day",
+            "constraint": "1 <= day <= number of days in the given month and year"
+          },
+          {
+            "parameter": "hour",
+            "constraint": "0 <= hour < 24"
+          },
+          {
+            "parameter": "minute",
+            "constraint": "0 <= minute < 60"
+          },
+          {
+            "parameter": "second",
+            "constraint": "0 <= second < 60"
+          },
+          {
+            "parameter": "microsecond",
+            "constraint": "0 <= microsecond < 1000000"
+          },
+          {
+            "parameter": "fold",
+            "constraint": "fold in [0, 1]"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_ctypes_html",
+      "url": "https://docs.python.org/3/library/ctypes.html",
+      "html_sha256": "31ca92df8b78e3e4f1a8a89ad54c9e33b33e9a2b5eddf4e1dea271ec016f4306",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "ctypes_type": "c_int",
+            "c_type": "int",
+            "python_type": "int",
+            "type_code": "'i'"
+          },
+          {
+            "ctypes_type": "c_uint",
+            "c_type": "unsigned int",
+            "python_type": "int",
+            "type_code": "'I'"
+          },
+          {
+            "ctypes_type": "c_long",
+            "c_type": "long",
+            "python_type": "int",
+            "type_code": "'l'"
+          },
+          {
+            "ctypes_type": "c_longlong",
+            "c_type": "long long",
+            "python_type": "int",
+            "type_code": "'q'"
+          }
+        ]
+      },
+      "precision": 0.25,
+      "recall": 0.25,
+      "f1": 0.25,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_ssl_html",
+      "url": "https://docs.python.org/3/library/ssl.html",
+      "html_sha256": "591828322b0127f7092ff734e0c910cddfe4d9b1145690ae1721f590254eb7cd",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "PROTOCOL_TLS_CLIENT",
+          "PROTOCOL_TLS_SERVER",
+          "OP_NO_COMPRESSION",
+          "OP_CIPHER_SERVER_PREFERENCE",
+          "OP_SINGLE_DH_USE",
+          "OP_SINGLE_ECDH_USE",
+          "OP_NO_SSLv2",
+          "OP_NO_SSLv3",
+          "VERIFY_X509_PARTIAL_CHAIN",
+          "VERIFY_X509_STRICT",
+          "CERT_REQUIRED",
+          "check_hostname",
+          "minimum_version",
+          "maximum_version"
+        ]
+      },
+      "precision": 0.2857142857142857,
+      "recall": 0.5714285714285714,
+      "f1": 0.38095238095238093,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_functions_html",
+      "url": "https://docs.python.org/3/library/functions.html",
+      "html_sha256": "a3330c3c28f4c1edfb94372d7684e6b03cbed9b6c2340b60c065e75bf55e711a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "frozenset()",
+          "globals()",
+          "id(object, /)",
+          "__import__(name, globals=None, locals=None, fromlist=(), level=0)",
+          "zip(*iterables, strict=False)",
+          "super(type, object_or_type=None, /)",
+          "sum(iterable, /, start=0)",
+          "round(number, ndigits=None)",
+          "print(*objects, sep=' ', end='\n', file=None, flush=False)",
+          "pow(base, exp, mod=None)",
+          "ord(character, /)",
+          "hex(integer, /)",
+          "getattr(object, name, /)",
+          "getattr(object, name, default, /)",
+          "format(value, format_spec='', /)",
+          "float(number=0.0, /)",
+          "float(string, /)",
+          "filter(function, iterable, /)"
+        ]
+      },
+      "precision": 0.1111111111111111,
+      "recall": 0.3333333333333333,
+      "f1": 0.16666666666666666,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_sqlite3_html",
+      "url": "https://docs.python.org/3/library/sqlite3.html",
+      "html_sha256": "0608797355113c52dde6637f0e665172c57a502c2c3881cb57740b9dfe72cf0e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "table",
+            "param_type": "str",
+            "default_value": "null"
+          },
+          {
+            "param_name": "column",
+            "param_type": "str",
+            "default_value": "null"
+          },
+          {
+            "param_name": "rowid",
+            "param_type": "int",
+            "default_value": "null"
+          },
+          {
+            "param_name": "readonly",
+            "param_type": "bool",
+            "default_value": "False"
+          },
+          {
+            "param_name": "name",
+            "param_type": "str",
+            "default_value": "'main'"
+          }
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_socket_html",
+      "url": "https://docs.python.org/3/library/socket.html",
+      "html_sha256": "d5f1588a63c772d15d27d3a31e0c6a54048ebb9c5506de94151a466eb58896f8",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "target": "socket.socket.detach",
+            "version": "3.2",
+            "description": "Put the socket object into closed state without actually closing the underlying file descriptor. The file descriptor is returned, and can be reused for other purposes."
+          },
+          {
+            "target": "socket.socket.dup",
+            "version": "3.4",
+            "description": "The socket is now non-inheritable."
+          },
+          {
+            "target": "socket.socket.get_inheritable",
+            "version": "3.4",
+            "description": "Get the inheritable flag of the socket's file descriptor or socket's handle: True if the socket can be inherited in child processes, False if it cannot."
+          },
+          {
+            "target": "socket.socket.set_inheritable",
+            "version": "3.4",
+            "description": "Set the inheritable flag of the socket's file descriptor or socket's handle."
+          },
+          {
+            "target": "socket.socket.getblocking",
+            "version": "3.7",
+            "description": "Return True if socket is in blocking mode, False if in non-blocking."
+          },
+          {
+            "target": "socket.socket.sendmsg_afalg",
+            "version": "3.6",
+            "description": "Specialized version of sendmsg() for AF_ALG socket. Set mode, IV, AEAD associated data length and flags for AF_ALG socket."
+          },
+          {
+            "target": "socket.socket.recv_fds",
+            "version": "3.9",
+            "description": "Receive up to maxfds file descriptors from an AF_UNIX socket sock. Return (msg, list(fds), flags, addr). Consult recvmsg() for the documentation of these parameters."
+          },
+          {
+            "target": "socket.CMSG_SPACE",
+            "version": "3.4",
+            "description": "Windows support added"
+          },
+          {
+            "target": "socket.has_dualstack_ipv6",
+            "version": "3.8",
+            "description": "Return True if the platform supports creating a TCP socket which can handle both IPv4 and IPv6 connections."
+          },
+          {
+            "target": "socket.fromshare",
+            "version": "3.4",
+            "description": "The returned socket is now non-inheritable."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.2",
+            "description": "source_address was added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.11",
+            "description": "all_errors was added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.2",
+            "description": "The returned socket objects now support the whole socket API, rather than a subset."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.4",
+            "description": "The returned sockets are now non-inheritable."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.5",
+            "description": "Windows support added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.3",
+            "description": "The AF_CAN family was added. The AF_RDS family was added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.4",
+            "description": "The CAN_BCM protocol was added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.4",
+            "description": "The returned socket is now non-inheritable."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.7",
+            "description": "The CAN_ISOTP protocol was added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.9",
+            "description": "The CAN_J1939 protocol was added."
+          },
+          {
+            "target": "socket.create_connection",
+            "version": "3.10",
+            "description": "The IPPROTO_MPTCP protocol was added."
+          },
+          {
+            "target": "socket.SOCK_CLOEXEC",
+            "version": "3.2",
+            "description": "These two constants, if defined, can be combined with the socket types and allow you to set some flags atomically (thus avoiding possible race conditions and the need for separate calls)."
+          },
+          {
+            "target": "socket.AF_CAN",
+            "version": "3.11",
+            "description": "NetBSD support was added."
+          },
+          {
+            "target": "socket.AF_CAN",
+            "version": "3.14",
+            "description": "Restored missing CAN_RAW_ERR_FILTER on Linux."
+          },
+          {
+            "target": "socket.CAN_RAW_FD_FRAMES",
+            "version": "3.5",
+            "description": "Enables CAN FD support in a CAN_RAW socket. This is disabled by default. This allows your application to send both CAN and CAN FD frames; however, you must accept both CAN and CAN FD frames when reading from the socket."
+          },
+          {
+            "target": "socket.CAN_RAW_JOIN_FILTERS",
+            "version": "3.9",
+            "description": "Joins the applied CAN filters such that only CAN frames that match all given CAN filters are passed to user space."
+          },
+          {
+            "target": "socket.CAN_ISOTP",
+            "version": "3.7",
+            "description": "CAN_ISOTP, in the CAN protocol family, is the ISO-TP (ISO 15765-2) protocol. ISO-TP constants, documented in the Linux documentation."
+          },
+          {
+            "target": "socket.CAN_J1939",
+            "version": "3.9",
+            "description": "CAN_J1939, in the CAN protocol family, is the SAE J1939 protocol. J1939 constants, documented in the Linux documentation."
+          },
+          {
+            "target": "socket.AF_DIVERT",
+            "version": "3.12",
+            "description": "These two constants, documented in the FreeBSD divert(4) manual page, are also defined in the socket module."
+          },
+          {
+            "target": "socket.AF_PACKET",
+            "version": "3.12",
+            "description": "ETH_P_ALL can be used in the socket constructor as proto for the AF_PACKET family in order to capture every packet, regardless of protocol."
+          },
+          {
+            "target": "socket.AF_RDS",
+            "version": "3.3",
+            "description": "Many constants of these forms, documented in the Linux documentation, are also defined in the socket module."
+          },
+          {
+            "target": "socket.SIO_RCVALL",
+            "version": "3.6",
+            "description": "SIO_LOOPBACK_FAST_PATH was added."
+          },
+          {
+            "target": "socket.AF_ALG",
+            "version": "3.6",
+            "description": "Constants for Linux Kernel cryptography."
+          },
+          {
+            "target": "socket.AF_VSOCK",
+            "version": "3.7",
+            "description": "Constants for Linux host/guest communication."
+          },
+          {
+            "target": "socket.AF_LINK",
+            "version": "3.4",
+            "description": ""
+          },
+          {
+            "target": "socket.BDADDR_BREDR",
+            "version": "3.14",
+            "description": "These constants describe the Bluetooth address type when binding or connecting a BTPROTO_L2CAP socket."
+          },
+          {
+            "target": "socket.BDADDR_LE_PUBLIC",
+            "version": "3.14",
+            "description": "These constants describe the Bluetooth address type when binding or connecting a BTPROTO_L2CAP socket."
+          },
+          {
+            "target": "socket.BDADDR_LE_RANDOM",
+            "version": "3.14",
+            "description": "These constants describe the Bluetooth address type when binding or connecting a BTPROTO_L2CAP socket."
+          },
+          {
+            "target": "socket.HCI_DEV_NONE",
+            "version": "3.14",
+            "description": "The device_id value used to create an HCI socket that isn't specific to a single Bluetooth adapter."
+          },
+          {
+            "target": "socket.HCI_CHANNEL_RAW",
+            "version": "3.14",
+            "description": "Possible values for channel field in the BTPROTO_HCI address."
+          },
+          {
+            "target": "socket.HCI_CHANNEL_USER",
+            "version": "3.14",
+            "description": "Possible values for channel field in the BTPROTO_HCI address."
+          },
+          {
+            "target": "socket.HCI_CHANNEL_MONITOR",
+            "version": "3.14",
+            "description": "Possible values for channel field in the BTPROTO_HCI address."
+          },
+          {
+            "target": "socket.HCI_CHANNEL_CONTROL",
+            "version": "3.14",
+            "description": "Possible values for channel field in the BTPROTO_HCI address."
+          },
+          {
+            "target": "socket.HCI_CHANNEL_LOGGING",
+            "version": "3.14",
+            "description": "Possible values for channel field in the BTPROTO_HCI address."
+          },
+          {
+            "target": "socket.AF_QIPCRTR",
+            "version": "3.8",
+            "description": "Constant for Qualcomm's IPC router protocol, used to communicate with service providing remote processors."
+          },
+          {
+            "target": "socket.SO_INCOMING_CPU",
+            "version": "3.11",
+            "description": "Constant to optimize CPU locality, to be used in conjunction with SO_REUSEPORT."
+          },
+          {
+            "target": "socket.SO_REUSEPORT_LB",
+            "version": "3.14",
+            "description": "Constant to enable duplicate address and port bindings with load balancing."
+          },
+          {
+            "target": "socket.ETHERTYPE_ARP",
+            "version": "3.12",
+            "description": "IEEE 802.3 protocol number constants."
+          },
+          {
+            "target": "socket.ETHERTYPE_IP",
+            "version": "3.12",
+            "description": "IEEE 802.3 protocol number constants."
+          },
+          {
+            "target": "socket.ETHERTYPE_IPV6",
+            "version": "3.12",
+            "description": "IEEE 802.3 protocol number constants."
+          },
+          {
+            "target": "socket.ETHERTYPE_VLAN",
+            "version": "3.12",
+            "description": "IEEE 802.3 protocol number constants."
+          },
+          {
+            "target": "socket.error",
+            "version": "3.3",
+            "description": "Following PEP 3151, this class was made an alias of OSError."
+          },
+          {
+            "target": "socket.timeout",
+            "version": "3.3",
+            "description": "This class was made a subclass of OSError."
+          },
+          {
+            "target": "socket.timeout",
+            "version": "3.10",
+            "description": "This class was made an alias of TimeoutError."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_argparse_html",
+      "url": "https://docs.python.org/3/library/argparse.html",
+      "html_sha256": "25926f6d7e3a85b19076ef7675dca80392cf639ac1d098ca6df9d98f6d77860b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "argparse.RawDescriptionHelpFormatter",
+          "argparse.RawTextHelpFormatter",
+          "argparse.ArgumentDefaultsHelpFormatter",
+          "argparse.MetavarTypeHelpFormatter"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_decimal_html",
+      "url": "https://docs.python.org/3/library/decimal.html",
+      "html_sha256": "1bf22efe96bf80b7322c009d13977b2959f0f227dcfc00e52970ea2242e77236",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "signal_class": "Clamped",
+            "description": "Altered an exponent to fit representation constraints."
+          },
+          {
+            "signal_class": "InvalidOperation",
+            "description": "An invalid operation was performed."
+          },
+          {
+            "signal_class": "DivisionByZero",
+            "description": "Signals the division of a non-infinite number by zero."
+          },
+          {
+            "signal_class": "Inexact",
+            "description": "Indicates that rounding occurred and the result is not exact."
+          },
+          {
+            "signal_class": "Rounded",
+            "description": "Rounding occurred though possibly no information was lost."
+          },
+          {
+            "signal_class": "Subnormal",
+            "description": "Exponent was lower than Emin prior to rounding."
+          },
+          {
+            "signal_class": "Overflow",
+            "description": "Numerical overflow."
+          },
+          {
+            "signal_class": "Underflow",
+            "description": "Numerical underflow with result rounded to zero."
+          },
+          {
+            "signal_class": "FloatOperation",
+            "description": "Enable stricter semantics for mixing floats and Decimals."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_optparse_html",
+      "url": "https://docs.python.org/3/library/optparse.html",
+      "html_sha256": "0ef438db23fb6edf7f4eeeda53b9722759f9aa4d73a24d8562019bee3e4f5e56",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "library_name": "getopt",
+            "description": "a module that closely mirrors the procedural C getopt API.",
+            "included_since": "Included in the standard library since before the initial Python 1.0 release."
+          },
+          {
+            "library_name": "optparse",
+            "description": "a declarative replacement for getopt that provides equivalent functionality without requiring each application to implement its own procedural option parsing logic.",
+            "included_since": "Included in the standard library since the Python 2.3 release."
+          },
+          {
+            "library_name": "argparse",
+            "description": "a more opinionated alternative to optparse that provides more functionality by default, at the expense of reduced application flexibility in controlling exactly how arguments are processed.",
+            "included_since": "Included in the standard library since the Python 2.7 and Python 3.2 releases."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_re_html",
+      "url": "https://docs.python.org/3/library/re.html",
+      "html_sha256": "d32b592f2ac8d8424b1f2bd060070c86daf608e7a3861bebf37b0fc5e173db8a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "token_type": "NUMBER",
+            "regex_pattern": "\\d+(\\.\\d*)?"
+          },
+          {
+            "token_type": "ASSIGN",
+            "regex_pattern": ":="
+          },
+          {
+            "token_type": "END",
+            "regex_pattern": ";"
+          },
+          {
+            "token_type": "ID",
+            "regex_pattern": "[A-Za-z]+"
+          },
+          {
+            "token_type": "OP",
+            "regex_pattern": "[+\\-*/]"
+          },
+          {
+            "token_type": "NEWLINE",
+            "regex_pattern": "\\n"
+          },
+          {
+            "token_type": "SKIP",
+            "regex_pattern": "[ \\t]+"
+          },
+          {
+            "token_type": "MISMATCH",
+            "regex_pattern": "."
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_logging_html",
+      "url": "https://docs.python.org/3/library/logging.html",
+      "html_sha256": "aec20ad868cba88435da3417b87ee2cb01a3f2af5aade71a701e68af8c215891",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "name",
+            "type": "str",
+            "description": "The name of the logger used to log the event represented by this `LogRecord`.\nNote that the logger name in the `LogRecord`\nwill always have this value,\neven though it may be emitted by a handler\nattached to a different (ancestor) logger."
+          },
+          {
+            "param_name": "level",
+            "type": "int",
+            "description": "The numeric level of the logging event\n(such as `10` for `DEBUG`, `20` for `INFO`, etc).\nNote that this is converted to two attributes of the LogRecord:\n`levelno` for the numeric value\nand `levelname` for the corresponding level name."
+          },
+          {
+            "param_name": "pathname",
+            "type": "str",
+            "description": "The full string path of the source file\nwhere the logging call was made."
+          },
+          {
+            "param_name": "lineno",
+            "type": "int",
+            "description": "The line number in the source file\nwhere the logging call was made."
+          },
+          {
+            "param_name": "msg",
+            "type": "Any",
+            "description": "The event description message,\nwhich can be a %-format string with placeholders for variable data,\nor an arbitrary object (see Using arbitrary objects as messages)."
+          },
+          {
+            "param_name": "args",
+            "type": "tuple | dict[str, Any]",
+            "description": "Variable data to merge into the msg argument\nto obtain the event description."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_pathlib_html",
+      "url": "https://docs.python.org/3/library/pathlib.html",
+      "html_sha256": "1872e8c0c01258b5e64770eff972fb9608f4229d5e3fd12e9e3a6be2905eb10c",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": []
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "www_postgresql_org_docs_current_sql_select_html",
+      "url": "https://www.postgresql.org/docs/current/sql-select.html",
+      "html_sha256": "78383eca158d5b11aa0ee78b95f455cbc3c14403c77f7295d9db5e53fb4d9cd0",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "UPDATE",
+          "NO KEY UPDATE",
+          "SHARE",
+          "KEY SHARE"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_codecs_html",
+      "url": "https://docs.python.org/3/library/codecs.html",
+      "html_sha256": "18e168e9b45603b725b1a276ccfcf09cebe3ea871a422f290e7ccfcfd2b22093",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "codec": "idna",
+            "meaning": "Implement RFC 3490, see also encodings.idna. Only errors='strict' is supported."
+          },
+          {
+            "codec": "mbcs",
+            "meaning": "Windows only: Encode the operand according to the ANSI codepage (CP_ACP)."
+          },
+          {
+            "codec": "punycode",
+            "meaning": "Implement RFC 3492. Stateful codecs are not supported."
+          }
+        ]
+      },
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1": 0.28571428571428575,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_curses_html",
+      "url": "https://docs.python.org/3/library/curses.html",
+      "html_sha256": "1b1c7c5ac2f066e1ecb4916ce1989eed1b05c299855b8c132d3a16200323d7ab",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "key": "`Control`-`A`",
+            "action": "Go to left edge of window."
+          },
+          {
+            "key": "`Control`-`D`",
+            "action": "Delete character under cursor."
+          },
+          {
+            "key": "`Control`-`G`",
+            "action": "Terminate, returning the window contents."
+          },
+          {
+            "key": "`Control`-`H`",
+            "action": "Delete character backward."
+          },
+          {
+            "key": "`Control`-`J`",
+            "action": "Terminate if the window is 1 line, otherwise insert newline."
+          },
+          {
+            "key": "`Control`-`K`",
+            "action": "If line is blank, delete it, otherwise clear to end of line."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_subprocess_html",
+      "url": "https://docs.python.org/3/library/subprocess.html",
+      "html_sha256": "b6ce2c99c1af1570e9ea9984185d1a9fff97c2e79e3e7eb4ae9030094f0eeeb6",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "dwFlags",
+          "hStdInput",
+          "hStdOutput",
+          "hStdError",
+          "wShowWindow",
+          "lpAttributeList"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_configparser_html",
+      "url": "https://docs.python.org/3/library/configparser.html",
+      "html_sha256": "805e91a9bde0c53fe46609743b8024bc86d3b320f6d00902b9b9e7dc4e730332",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "aspect": "键值分隔符",
+            "default_rule": "('=', ':')"
+          },
+          {
+            "aspect": "注释前缀字符",
+            "default_rule": "('#', ';')"
+          },
+          {
+            "aspect": "节名大小写敏感性",
+            "default_rule": "By default, section names are case sensitive but keys are not"
+          },
+          {
+            "aspect": "键的大小写敏感性",
+            "default_rule": "By default, all keys in sections are accessible in a case-insensitive manner"
+          },
+          {
+            "aspect": "键值首尾空格处理方式",
+            "default_rule": "Leading and trailing whitespace is removed from keys and values."
+          },
+          {
+            "aspect": "未命名节的访问常量",
+            "default_rule": "UNNAMED_SECTION"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_logging_handlers_html",
+      "url": "https://docs.python.org/3/library/logging.handlers.html",
+      "html_sha256": "0d52f9ab765bbe1786018f900745be83338f52bdd55a9c08e0b58f6324bdea16",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "param_name": "address",
+            "default_value": "('localhost', 514)"
+          },
+          {
+            "param_name": "facility",
+            "default_value": "LOG_USER"
+          },
+          {
+            "param_name": "socktype",
+            "default_value": "socket.SOCK_DGRAM"
+          },
+          {
+            "param_name": "timeout",
+            "default_value": "None"
+          }
+        ]
+      },
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_asyncio_task_html",
+      "url": "https://docs.python.org/3/library/asyncio-task.html",
+      "html_sha256": "52ff97fd4fd6dde4cd9d96e313b97de075cb2c7b77136cdeb6e2c05f3e70e48f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "parameter": "name",
+            "description": "An optional keyword-only name argument allows specifying a custom contextvars.Context for the coro to run in. The current context copy is created when no context is provided."
+          },
+          {
+            "parameter": "context",
+            "description": "An optional keyword-only context argument allows specifying a custom contextvars.Context for the coro to run in. If no context is provided, the Task copies the current context and later runs its coroutine in the copied context."
+          },
+          {
+            "parameter": "eager_start",
+            "description": "An optional keyword-only eager_start argument allows specifying if the task should execute eagerly during the call to create_task, or be scheduled later. If eager_start is not passed the mode set by loop.set_task_factory() will be used."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_threading_html",
+      "url": "https://docs.python.org/3/library/threading.html",
+      "html_sha256": "5bb6d416c0bf77d0b655d3617ad6e2f2402de68d46884fb7973dedba76d3417f",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "exc_type",
+          "exc_value",
+          "exc_traceback",
+          "thread"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_tarfile_html",
+      "url": "https://docs.python.org/3/library/tarfile.html",
+      "html_sha256": "8d4b97a672dde16fbaf715476110764887b9ac4239fb2b1e11a49bc70fbe7180",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "Strip leading slashes (`/` and `os.sep`) from filenames.",
+          "Refuse to extract files with absolute paths (in case the name is absolute even after stripping slashes, e.g. `C:/foo` on Windows). This raises `AbsolutePathError`.",
+          "Refuse to extract files whose absolute path (after following symlinks) would end up outside the destination. This raises `OutsideDestinationError`.",
+          "Clear high mode bits (setuid, setgid, sticky) and group/other write bits (`S_IWGRP` | `S_IWOTH`).",
+          "Normalize link targets (`TarInfo.linkname`) using `os.path.normpath()`. Note that this removes internal `..` components, which may change the meaning of the link if the path in `TarInfo.linkname` traverses symbolic links.",
+          "Refuse to extract links (hard or soft) that link to absolute paths, or ones that link outside the destination. This raises `AbsoluteLinkError` or `LinkOutsideDestinationError`. Note that such files are refused even on platforms that do not support symbolic links.",
+          "Refuse to extract device files (including pipes). This raises `SpecialFileError`.",
+          "For regular files, including hard links: Set the owner read and write permissions (`S_IRUSR` | `S_IWUSR`). Remove the group & other executable permission (`S_IXGRP` | `S_IXOTH`) if the owner doesn't have it (`S_IXUSR`).",
+          "For other files (directories), set `mode` to `None`, so that extraction methods skip applying permission bits.",
+          "Set user and group info (`uid`, `gid`, `uname`, `gname`) to `None`, so that extraction methods skip setting it."
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_io_html",
+      "url": "https://docs.python.org/3/library/io.html",
+      "html_sha256": "df1be57a41e0bfab1d2c2e6eb683b012e4a02f9cde1e45c1de4ccc2788bab117",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "io.BufferedWriter",
+          "io.BufferedReader",
+          "io.BufferedRandom",
+          "io.BufferedRWPair"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_collections_html",
+      "url": "https://docs.python.org/3/library/collections.html",
+      "html_sha256": "b35d0e8e606c3c014c9dda79205f6ec6abc50c1c0a8855f868f1d947784c6b3a",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "append(item, /)",
+          "appendleft(item, /)",
+          "clear()",
+          "copy()",
+          "count(value, /)",
+          "extend(iterable, /)",
+          "extendleft(iterable, /)",
+          "index(value[, start[, stop]])",
+          "insert(index, value, /)",
+          "pop()",
+          "popleft()",
+          "remove(value, /)",
+          "reverse()",
+          "rotate(n=1, /)",
+          "maxlen"
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_pickle_html",
+      "url": "https://docs.python.org/3/library/pickle.html",
+      "html_sha256": "d895f0a81d425fb6c8a78bd250d95f509cccecfe8822f6a044d2ac2d68eb61c9",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "python_version": "3.0",
+            "default_protocol": "3"
+          },
+          {
+            "python_version": "3.8",
+            "default_protocol": "4"
+          },
+          {
+            "python_version": "3.14",
+            "default_protocol": "5"
+          }
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_itertools_html",
+      "url": "https://docs.python.org/3/library/itertools.html",
+      "html_sha256": "02b991faddd4bb09ee5511a426a0a6596bd297a3286c5f781b3ebc895e6833a1",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "`accumulate()`",
+            "arguments": "p [,func]",
+            "example_output": "`accumulate([1,2,3,4,5])` `â` `1` `3` `6` `10` `15`"
+          },
+          {
+            "name": "`batched()`",
+            "arguments": "p, n",
+            "example_output": "`batched('ABCDEFG',` `n=3)` `â` `ABC` `DEF` `G`"
+          },
+          {
+            "name": "`chain()`",
+            "arguments": "p, q, â¦",
+            "example_output": "`chain('ABC',` `'DEF')` `â` `A` `B` `C` `D` `E` `F`"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_string_html",
+      "url": "https://docs.python.org/3/library/string.html",
+      "html_sha256": "3deb8f840d1cd50ab48efb0430298e7132167f67172e8a75d66e6e34fb6e5249",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "API quota exhausted (infrastructure failure)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_statistics_html",
+      "url": "https://docs.python.org/3/library/statistics.html",
+      "html_sha256": "4f9c510f25da74538f8d63d2324be7083fb4dc7354a32fa8537537eec5a6bd2d",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "median()",
+          "median_low()",
+          "median_high()",
+          "median_grouped()",
+          "mode()",
+          "multimode()",
+          "quantiles()"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_exceptions_html",
+      "url": "https://docs.python.org/3/library/exceptions.html",
+      "html_sha256": "3e973cb727ffc5decf9c531ab5e2339c50f531adcecfe73f4fef974473189c5e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "EAGAIN",
+          "EALREADY",
+          "EWOULDBLOCK",
+          "EINPROGRESS"
+        ]
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_match": 1.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_logging_config_html",
+      "url": "https://docs.python.org/3/library/logging.config.html",
+      "html_sha256": "7f6bce5784d8725d530e6b00ee80a2d788507024c96a5047ef6a8abd531dc3bc",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          "A `level` which is not a string or which is a string not corresponding to an actual logging level.",
+          "A `propagate` value which is not a boolean.",
+          "An id which does not have a corresponding destination.",
+          "A non-existent handler id found during an incremental call.",
+          "An invalid logger name.",
+          "Inability to resolve to an internal or external object."
+        ]
+      },
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_enum_html",
+      "url": "https://docs.python.org/3/library/enum.html",
+      "html_sha256": "1876b7cee01b4ca518793e48a5d03a74830ba86e5c229912b0418a98bba5f40b",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "_name_",
+            "description": "name of the member"
+          },
+          {
+            "name": "_value_",
+            "description": "value of the member; can be set in `__new__`"
+          },
+          {
+            "name": "_missing_()",
+            "description": "a lookup function used when a value is not found;\nmay be overridden"
+          },
+          {
+            "name": "_ignore_",
+            "description": "a list of names, either as a `list` or a\n`str`, that will not be transformed into members, and will be removed\nfrom the final class"
+          },
+          {
+            "name": "_order_",
+            "description": "no longer used, kept for backward\ncompatibility (class attribute, removed during class creation)"
+          },
+          {
+            "name": "_generate_next_value_()",
+            "description": "used to get an appropriate value for\nan enum member; may be overridden"
+          },
+          {
+            "name": "_add_alias_()",
+            "description": "adds a new name as an alias to an existing\nmember."
+          },
+          {
+            "name": "_add_value_alias_()",
+            "description": "adds a new value as an alias to an\nexisting member."
+          }
+        ]
+      },
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_time_html",
+      "url": "https://docs.python.org/3/library/time.html",
+      "html_sha256": "5b3b3d9f162d92369596feb65d2a506ec0244dc9b5f10fcc4def8a67f3d9fd12",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "API quota exhausted (infrastructure failure)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_compression_zstd_html",
+      "url": "https://docs.python.org/3/library/compression.zstd.html",
+      "html_sha256": "75c654b83ba98609039bbef863ba3120b7550ac88ef6bcc40d01f3593ca8d602",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "API quota exhausted (infrastructure failure)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "kubernetes_io_docs_concepts_services_networking_service",
+      "url": "https://kubernetes.io/docs/concepts/services-networking/service",
+      "html_sha256": "aaabf84717af6eba6bbfeef04bd3ec3add451920f0d84b63e65b59115be1d5ea",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "scenario": "If you create your own controller code to manage EndpointSlices, consider using a value similar to",
+            "recommended_value": "\"my-domain.example/name-of-controller\""
+          },
+          {
+            "scenario": "If people are directly using a tool such as `kubectl` to manage EndpointSlices, use a name that describes this manual management, such as",
+            "recommended_value": "\"staff\" or \"cluster-admins\""
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_shutil_html",
+      "url": "https://docs.python.org/3/library/shutil.html",
+      "html_sha256": "8d29be377a94fcc37e5983b08f259e1ba61b99e7dafa7b44cc705f1e0ce3f347",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "platform": "macOS",
+            "mechanism": "fcopyfile"
+          },
+          {
+            "platform": "Linux",
+            "mechanism": "os.copy_file_range() or os.sendfile()"
+          },
+          {
+            "platform": "Solaris",
+            "mechanism": "os.sendfile()"
+          },
+          {
+            "platform": "Windows",
+            "mechanism": "shutil.copyfile() uses a bigger default buffer size (1 MiB instead of 64 KiB) and a memoryview()-based variant of shutil.copyfileobj() is used."
+          }
+        ]
+      },
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_zipfile_html",
+      "url": "https://docs.python.org/3/library/zipfile.html",
+      "html_sha256": "8447e5cc8b3c83bf45ed5eedde12e9b228bbbe7fefe6670318f432307c96fa99",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "compression_method": "ZIP_STORED",
+            "required_module": ""
+          },
+          {
+            "compression_method": "ZIP_DEFLATED",
+            "required_module": "zlib"
+          },
+          {
+            "compression_method": "ZIP_BZIP2",
+            "required_module": "bz2"
+          },
+          {
+            "compression_method": "ZIP_LZMA",
+            "required_module": "lzma"
+          },
+          {
+            "compression_method": "ZIP_ZSTANDARD",
+            "required_module": "compression.zstd"
+          }
+        ]
+      },
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8000000000000002,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_difflib_html",
+      "url": "https://docs.python.org/3/library/difflib.html",
+      "html_sha256": "c6a19f86b86d8c3b1920cd8aa4f2259fffcd310c085d4a2dcf3e81545618574e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "code": "'- '",
+            "meaning": "line unique to sequence 1"
+          },
+          {
+            "code": "'+'",
+            "meaning": "line unique to sequence 2"
+          },
+          {
+            "code": "' '",
+            "meaning": "line common to both sequences"
+          },
+          {
+            "code": "'? '",
+            "meaning": "line not present in either input sequence"
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_reference_grammar_html",
+      "url": "https://docs.python.org/3/reference/grammar.html",
+      "html_sha256": "57ad2514169024cfe57d8e2be0f563687559607eb2b2f45df1645780eebbbd95",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "超出最大尝试次数(5)，最后一次错误：JSON 解析失败：JSONDecodeError: Invalid \\escape (line 1, column 197)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_math_html",
+      "url": "https://docs.python.org/3/library/math.html",
+      "html_sha256": "c34ce747d6768a713012ac74e2c79077ad480086f81f5029729fbefde312e958",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": []
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_functools_html",
+      "url": "https://docs.python.org/3/library/functools.html",
+      "html_sha256": "d2162ed655cc1212e213fcc0f36732f8e86826cb40244ffce9ce5b861a38be9e",
+      "status": "ok",
+      "schema_valid": true,
+      "prediction": {
+        "items": [
+          {
+            "name": "func",
+            "description": "A callable object or function. Calls to the partial object will be forwarded to func with new arguments and keywords."
+          },
+          {
+            "name": "args",
+            "description": "The leftmost positional arguments that will be prepended to the positional arguments provided to a partial object call."
+          },
+          {
+            "name": "keywords",
+            "description": "The keyword arguments that will be supplied when the partial object is called."
+          }
+        ]
+      },
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "developer_mozilla_org_en_US_docs_Web_HTTP_Guides_Caching",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching",
+      "html_sha256": "aeceb6e45844b841300c3fa9c18272ec2b490bb974032877afbb4223a14d2a1b",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "API quota exhausted (infrastructure failure)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_index_html",
+      "url": "https://docs.python.org/3/library/index.html",
+      "html_sha256": "a54beff26cd5e89af27577183a49ba237588648e8076ef19764acb92fb7da5d9",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "API quota exhausted (infrastructure failure)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    },
+    {
+      "page_id": "docs_python_org_3_library_concurrent_futures_html",
+      "url": "https://docs.python.org/3/library/concurrent.futures.html",
+      "html_sha256": "c92809231366f4c04c581a8972c6c808aa3f53e3973943df1500567b24f62548",
+      "status": "error",
+      "schema_valid": false,
+      "prediction": null,
+      "error": "API quota exhausted (infrastructure failure)",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "exact_match": 0.0
+    }
+  ],
+  "incomplete": true,
+  "summary_including_quota_errors": {
+    "schema_valid": 0.8444444444444444,
+    "precision": 0.2934479717813051,
+    "recall": 0.30288359788359787,
+    "f1": 0.29574074074074075,
+    "exact_match": 0.17777777777777778,
+    "n": 45,
+    "success_rate": 0.8444444444444444
+  }
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+experiments/runs/
+*.log
+.DS_Store
+*.safetensors
+*.pt
+*.bin
+*.gguf
