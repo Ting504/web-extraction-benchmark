@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="SiteName" content="中华人民共和国财政部">
+<meta name="SiteDomain" content="http://www.mof.gov.cn">
+<meta name="SiteIDCode" content="bm14000001">
+<meta name="ColumnName" content="财政新闻">
+<meta name="ColumnDescription" content="财政新闻">
+<meta name="ColumnKeywords" content="财政新闻">
+<meta name="ColumnType" content="财政新闻">
+<meta name="viewport" content="width=1000"/>
+<title>财政新闻</title>
+<link href="../../images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+<link href="../../images/common_13_1.css" rel="stylesheet" type="text/css">
+<link href="../../images/czbstyle_6.css" rel="stylesheet" type="text/css">
+<style>
+body{  background:#fff url(../../images/czb_bgbig2.jpg) center top no-repeat; }
+</style>
+</head>
+<body>
+<!-- 头部-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+
+<meta name="viewport" content="width=1000"/>
+
+<link href="/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+<!--<script src="/images/jquery_1.min.js"></script>-->
+
+<script src="/images/jquery-3.6.0.min.js"></script>
+<script src="/images/jquery-migrate-3.4.0.min.js"></script>
+<script src="/images/jquery.SuperSlide.js"></script>
+<link href="/images/common_7.css" rel="stylesheet" type="text/css">
+<link href="/images/czbstyle_1.css" rel="stylesheet" type="text/css">
+<!--网站变灰Begin -->
+
+
+</head>
+<body>
+<div class="logodiv" style="height:140px;">
+<script>
+      String.prototype.trim = function () {
+            return this.replace(/^\s*/, "").replace(/\s*$/, "");
+        };
+        function checkInput() {
+            var andsen = document.getElementById("andsen").value.trim();
+			//var scope= $(".select_box span").html();
+			//setSearchScope(scope);
+            if (andsen != '') {
+                var form = document.getElementById('searchform');
+                form.submit();
+            } else {
+                document.getElementById("andsen").focus();
+                alert("检索词不能为空");
+                return false;
+            }
+        }
+document.onkeydown = function (e) { // 回车提交表单
+// 兼容FF和IE和Opera
+    var theEvent = window.event || e;
+    var code = theEvent.keyCode || theEvent.which || theEvent.charCode;
+    if (code == 13) {
+        checkInput();
+    }
+}
+
+
+
+
+
+
+function goSearch(searchword){
+if(searchword==1){
+document.getElementById("andsen").value="财政收支";
+}
+if(searchword==2){
+document.getElementById("andsen").value="积极财政政策";
+}
+if(searchword==3){
+document.getElementById("andsen").value="减税降费";
+}
+if(searchword==0){
+var swd=document.getElementById("swd").value;
+if(swd=="" || swd==null || swd=="请输入关键字"){
+   alert("请输入关键词后再查询！");
+   return false;
+}
+document.getElementById("andsen").value=swd;
+}
+
+var form = document.getElementById('searchform');
+form.submit();
+}
+</script>
+<h2><a href='http://www.mof.gov.cn'><img class="logoimgred" src="http://www.mof.gov.cn/images/czb_logo_zwnew.png" alt="中华人民共和国财政部" /></a></h2>
+<div class="top_sear">
+<span style="padding-left:280px;;">
+<img src="/images/langiconnew.png" />
+<a href="http://www.mof.gov.cn/en/">EN</a>
+</span>
+
+
+<form id="searchform" name="searchform" action="https://search.mof.gov.cn/was5/web/search" method="post" accept-charset="utf-8" onsubmit="document.charset='utf-8';" target="_blank">
+<!--<form id="searchform" name="searchform" action="http://search.mof.gov.cn/was5/web/search" method="post" accept-charset="utf-8" onsubmit="document.charset='utf-8';" target="_blank">-->
+   <input id="hidechannelid" type="hidden" name="channelid" value="295890" />
+    <input type="hidden" name="searchword" id="searchword" value="" />
+    <input type="hidden" name="searchscope" id="searchscope" value="doctitle" />
+    <input type="hidden" name="orderby" value="-PUBORDER,-DOCRELTIME" />
+<div style="margin-top:5px;"><input id="andsen" name="andsen" type="text" placeholder="请输入关键字" value="" /><a href="javascript:void(0)" onclick="javascript:checkInput();"><img src="/images/czb_searicon_1.png" alt="" /></a></div>
+<p>热门检索：<a href="javascript:void(0)" onclick="javascript:goSearch('1');" >财政收支</a><a href="javascript:void(0)" onclick="javascript:goSearch('2');">积极财政政策</a><a href="javascript:void(0)" onclick="javascript:goSearch('3');">减税降费</a></p></div>
+</form>
+</div>
+<div id="navbar">
+<!--<ul>
+<li><a href="http://www.mof.gov.cn/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav1_1.png" alt="" />首页</a></li>
+<li><a href="http://www.mof.gov.cn/znjg/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav2_1.png" alt="" />职能机构</a></li>
+<li><a href="http://www.mof.gov.cn/zhengwuxinxi/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav3_1.png" alt="" />新闻报道</a></li>
+<li><a href="http://www.mof.gov.cn/gkml/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav4_1.png" alt="" />信息公开</a></li>
+<li><a href="http://www.mof.gov.cn/zaixianfuwu/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav5_1.png" alt="" />政务服务</a></li>
+<li><a href="http://www.mof.gov.cn/gongzhongcanyu/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav6_1.png" alt="" />交流互动</a></li>
+<li><a href="http://www.mof.gov.cn/zhuantihuigu/" class="hvr-wobble-vertical"><img src="/images/czb_iconnav7_1.png" alt="" />专题专栏</a></li>
+</ul>-->
+<ul>
+<li style="width:12%"><a href="http://www.mof.gov.cn/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav1_1.png" alt="" />首页</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/znjg/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav2_1.png" alt="" />职能机构</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/zhengwuxinxi/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav3_1.png" alt="" />新闻报道</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/gkml/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav4_1.png" alt="" />信息公开</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/zaixianfuwu/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav5_1.png" alt="" />政务服务</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/gongzhongcanyu/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav6_1.png" alt="" />交流互动</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/zhuantihuigu/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav7_1.png" alt="" />专题专栏</a></li>
+<li style="width:12%"><a href="http://www.mof.gov.cn/caizhengshipin/" class="hvr-wobble-vertical"><img src="http://www.mof.gov.cn/images/czb_iconnav3_1.png" alt="" />财政视频</a></li>
+</ul>
+</div>
+</body>
+</html>
+
+<!--当前位置-->
+<div class="dangqian">
+<p>您现在的位置：<a href="../../" title="首页" class="CurrChnlCls">首页</a>><a href="../" title="新闻报道" class="CurrChnlCls">新闻报道</a>><a href="./" title="财政新闻" class="CurrChnlCls">财政新闻</a></p>
+</div>
+<div class="mainboxerji">
+<div class="xwfb_listerji">
+
+
+<ul class="xwfb_listbox">
+
+<li><a href="http://zwgls.mof.gov.cn/ywgg/202611/t20261102_4003848.htm" title='财政部发行2026年记账式贴现（七十期）国债' target="_blank">财政部发行2026年记账式贴现（七十期）国债  </a><span>2026-11-02</span></li>
+
+<li><a href="http://zwgls.mof.gov.cn/ywgg/202611/t20261102_4003849.htm" title='财政部发行2026年记账式贴现（七十一期）国债' target="_blank">财政部发行2026年记账式贴现（七十一期）国债  </a><span>2026-11-02</span></li>
+
+<li><a href="http://tj.mof.gov.cn/gzdt2/caizhengjiancha/202607/t20260722_3993927.htm" title='财政部天津监管局：坚持高位统筹 精准发力&nbsp;推动过紧日子监督加力提效' target="_blank">财政部天津监管局：坚持高位统筹 精准发力&nbsp;推动过紧日子监督加力提效  </a><span>2026-11-02</span></li>
+
+<li><a href="./202610/t20261030_4003825.htm" title='财政部党组召开会议传达学习党的二十届五中全会精神' target="_blank">财政部党组召开会议传达学习党的二十届五中全会精神  </a><span>2026-10-30</span></li>
+
+<li><a href="http://yn.mof.gov.cn/caizhengjiancha/202610/t20261021_4003208.htm" title='财政部云南监管局：立足属地监管职能抓实财政金融监管激活云岭大地消费动能' target="_blank">财政部云南监管局：立足属地监管职能抓实财政金融监管激活云岭大地消费动能  </a><span>2026-10-30</span></li>
+
+<div class="clear"></div>
+ </ul>
+
+<ul class="xwfb_listbox">
+
+<li><a href="http://nb.mof.gov.cn/caizhengjiancha/202610/t20261022_4003231.htm" title='财政部宁波监管局：抓重点 强主业 夯基础&nbsp;助力财政科学管理提质增效' target="_blank">财政部宁波监管局：抓重点 强主业 夯基础&nbsp;助力财政科学管理提质增效  </a><span>2026-10-30</span></li>
+
+<li><a href="http://jsz.mof.gov.cn/caizhengjiancha/202610/t20261009_4002430.htm" title='财政部江苏监管局：“三个强化”提升地方财政运行分析评估工作质效' target="_blank">财政部江苏监管局：“三个强化”提升地方财政运行分析评估工作质效  </a><span>2026-10-30</span></li>
+
+<li><a href="http://jl.mof.gov.cn/caizhengjiancha/202610/t20261023_4003439.htm" title='财政部吉林监管局：“四维发力”强化地方财政运行分析调研' target="_blank">财政部吉林监管局：“四维发力”强化地方财政运行分析调研  </a><span>2026-10-30</span></li>
+
+<li><a href="./202610/t20261029_4003704.htm" title='蓝佛安会见世界银行常务副行长兼首席行政官张文才' target="_blank">蓝佛安会见世界银行常务副行长兼首席行政官张文才  </a><span>2026-10-29</span></li>
+
+<li><a href="./202610/t20261029_4003721.htm" title='财政部党校召开校委会会议暨第83期处级干部进修班开学典礼' target="_blank">财政部党校召开校委会会议暨第83期处级干部进修班开学典礼  </a><span>2026-10-29</span></li>
+
+<div class="clear"></div>
+ </ul>
+
+<ul class="xwfb_listbox">
+
+<li><a href="http://gs.mof.gov.cn/dcyj/202610/t20261020_4003126.htm" title='财政部甘肃监管局：严监管 强穿透&nbsp;扎实开展会计师事务所执业质量检查' target="_blank">财政部甘肃监管局：严监管 强穿透&nbsp;扎实开展会计师事务所执业质量检查  </a><span>2026-10-29</span></li>
+
+<li><a href="http://hb.mof.gov.cn/gzdt2019/caizhengjiancha/202610/t20261021_4003139.htm" title='财政部湖北监管局：坚持“四环贯通”&nbsp;推动属地中央预算单位预算编制审核工作走深走实' target="_blank">财政部湖北监管局：坚持“四环贯通”&nbsp;推动属地中央预算单位预算编制审核工作走深走实  </a><span>2026-10-29</span></li>
+
+<li><a href="http://xm.mof.gov.cn/caizhengjiancha/202610/t20261016_4002963.htm" title='构建全链条监管机制 驱动会计监督提质增效——财政部厦门监管局会计监督新模式的探索与实践' target="_blank">构建全链条监管机制 驱动会计监督提质增效——财政部厦门监管局会计监督新模式的探索与实践  </a><span>2026-10-28</span></li>
+
+<li><a href="http://sd.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261016_4002978.htm" title='财政部山东监管局：抓实“三个注重”提升超长期特别国债资金使用质效' target="_blank">财政部山东监管局：抓实“三个注重”提升超长期特别国债资金使用质效  </a><span>2026-10-28</span></li>
+
+<li><a href="http://qd.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261016_4002980.htm" title='财政部青岛监管局：“四环相扣”构建宣传文化企业增值税审核闭环' target="_blank">财政部青岛监管局：“四环相扣”构建宣传文化企业增值税审核闭环  </a><span>2026-10-28</span></li>
+
+<div class="clear"></div>
+ </ul>
+
+<ul class="xwfb_listbox">
+
+<li><a href="http://jx.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261020_4003087.htm" title='财政部江西监管局：落实财政科学管理试点座谈会精神“五个坚持”推动转移支付监管提质增效' target="_blank">财政部江西监管局：落实财政科学管理试点座谈会精神“五个坚持”推动转移支付监管提质增效  </a><span>2026-10-28</span></li>
+
+<li><a href="http://nmg.mof.gov.cn/caizhengjiancha/202609/t20260923_3998041.htm" title='财政部内蒙古监管局：坚持“四维发力”持续推动财政收入监管提质增效' target="_blank">财政部内蒙古监管局：坚持“四维发力”持续推动财政收入监管提质增效  </a><span>2026-10-27</span></li>
+
+<li><a href="http://fj.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261015_4002848.htm" title='财政部福建监管局：坚持“四个聚焦”深化部门预算执行常态化监督' target="_blank">财政部福建监管局：坚持“四个聚焦”深化部门预算执行常态化监督  </a><span>2026-10-27</span></li>
+
+<li><a href="http://sz.mof.gov.cn/caizhengjiancha/202608/t20260812_3995294.htm" title='财政部深圳监管局：高站位谋划 高标准推进扎实做好零基预算审核试点工作' target="_blank">财政部深圳监管局：高站位谋划 高标准推进扎实做好零基预算审核试点工作  </a><span>2026-10-27</span></li>
+
+<li><a href="http://zwgls.mof.gov.cn/ywgg/202610/t20261026_4003460.htm" title='财政部发行2026年记账式贴现（六十九期）国债' target="_blank">财政部发行2026年记账式贴现（六十九期）国债  </a><span>2026-10-26</span></li>
+
+<div class="clear"></div>
+ </ul>
+
+<ul class="xwfb_listbox">
+
+<li><a href="http://bj.mof.gov.cn/caizhengjiancha/202610/t20261008_3998543.htm" title='财政部北京监管局：以财政科学管理为引领&nbsp;推动中央预算单位财政监管提质增效' target="_blank">财政部北京监管局：以财政科学管理为引领&nbsp;推动中央预算单位财政监管提质增效  </a><span>2026-10-26</span></li>
+
+<li><a href="http://ha.mof.gov.cn/caizhengjiancha/202610/t20261014_4002781.htm" title='财政部河南监管局：立足核心职能 健全体系机制&nbsp;着力推动财会监督工作再上新台阶' target="_blank">财政部河南监管局：立足核心职能 健全体系机制&nbsp;着力推动财会监督工作再上新台阶  </a><span>2026-10-26</span></li>
+
+<li><a href="http://ln.mof.gov.cn/gzdt2/caizhengjiancha/202610/t20261023_4003367.htm" title='财政部辽宁监管局：多措并举 加力提升消费品以旧换新重点绩效评价工作质效' target="_blank">财政部辽宁监管局：多措并举 加力提升消费品以旧换新重点绩效评价工作质效  </a><span>2026-10-26</span></li>
+
+<li><a href="http://sn.mof.gov.cn/gzdt/caizhengjiancha/202609/t20260915_3997426.htm" title='财政部山西监管局：锚定“一统二融三重四抓”赋能财政科学管理试点提质增效' target="_blank">财政部山西监管局：锚定“一统二融三重四抓”赋能财政科学管理试点提质增效  </a><span>2026-10-26</span></li>
+
+<li><a href="./202610/t20261023_4003429.htm" title='2026年前三季度财政收支情况新闻发布会文字实录' target="_blank">2026年前三季度财政收支情况新闻发布会文字实录  </a><span>2026-10-23</span></li>
+
+<div class="clear"></div>
+ </ul>
+
+
+
+<SCRIPT LANGUAGE="JavaScript">
+//createPageHTML(20, 8, "index", "htm");
+var currentPage = 8;//所在页从0开始
+//var headPage = "index"+"."+"htm";//首页
+//var tailPage = "index_" + (countPage-1) + ".htm"//尾页
+var prevPage = currentPage-1//上一页
+var nextPage = currentPage+1//下一页
+var countPage = 20//共多少页
+
+//document.write("共"+countPage+"页&nbsp;&nbsp;");
+document.write("<p class='pagerji'>");
+//设置上一页代码
+if(countPage>1&&currentPage!=0&&currentPage!=1)
+	document.write("<span><a href=\"index.htm\"><<</a></span>&nbsp;<span><a href=\"index"+"_" + prevPage + "."+"htm\"><</a></span>&nbsp;");
+else if(countPage>1&&currentPage!=0&&currentPage==1)
+	document.write("<span><a href=\"index.htm\"><<</a></span>&nbsp;<span><a href=\"index.htm\"><</a></span>&nbsp;");
+else
+	document.write("<span><a href='#'><<</a></span>&nbsp;<span><a href='#'><</a></span>&nbsp;");
+//循环
+var num = 3;
+for(var i=0+(currentPage-1-(currentPage-1)%num) ; i<=(num+(currentPage-1-(currentPage-1)%num))&&(i<countPage) ; i++){
+	if(currentPage==i)
+		document.write("<span><a href='#' class=\"dq\">"+(i+1)+"</a></span>&nbsp;");
+	else if(i==0){
+		document.write("<span><a href=\"index.htm\">"+1+"</a></span>&nbsp;");
+	}else 
+		document.write("<span><a href=\"index"+"_" + i + "."+"htm\">"+(i+1)+"</a></span>&nbsp;");
+}
+
+//设置下一页代码 
+if(countPage>1&&currentPage!=(countPage-1))
+	document.write("<span><a href=\"index"+"_" + nextPage + "."+"htm\">></a></span>&nbsp;<span><a href=\"index_" + (countPage-1) + ".htm\">>></a></span>&nbsp;");
+else
+	document.write("<span><a href='#'>></a></span>&nbsp;<span><a href='#'>>></a></span>&nbsp;");
+	
+//跳转页面
+document.write("</p>");
+		             
+function toPage(){
+	var _num = document.getElementById("num").value;
+	var str = "index"+"_"+(_num-1)+"."+"htm";
+	var url = location.href.substring(0,location.href.lastIndexOf("/")+1);
+	if(_num<=1||_num==null)
+		location.href = url+"index"+"."+"htm";
+	else if(_num>countPage)
+		alert("本频道最多"+countPage+"页");
+	else
+		location.href = url+str;
+}	
+
+			</SCRIPT>
+</div>
+<div class="clear"></div>
+</div> 
+<!-- 底部-->
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=1000"/>
+
+<link href="/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
+
+<link href="/images/common_7.css" rel="stylesheet" type="text/css">
+<link href="/images/czbstyle_1.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<style media=print>
+ @media print { .noprint { display: none;color:green } }
+</style>
+<style>
+@media screen and (max-width:1270px){ .popfr{ right:0 !important; } }
+@media screen and (max-width:1220px){ .popfr{display:none !important; } }
+.footerconfr ul li{float:none;display: inline-block;border-left: 1px solid #999;border-right:0;}
+.footerconfr ul li:first-child{border-left:0;}
+
+</style>
+<div id="footer">
+  <div class="footercon">
+  <div class="footerconfl">
+<a href="https://zfwzgl.www.gov.cn/exposure/jiucuo.html?site_code=bm14000001&url=http%3A%2F%2Fwww.mof.gov.cn%2Findex.htm" target="_blank"><img src="http://www.mof.gov.cn/images/czb_jiucuo_2.png" /></a>
+<a href="http://bszs.conac.cn/sitename?method=show&id=266EB2A9742A78D5E053022819ACC6F4" target="_blank"><img src="http://www.mof.gov.cn/images/czb_dangzh.png" /></a>
+</div>
+<div class="footerconfr">
+ <ul>
+  <li><a href="http://www.mof.gov.cn/wzdt/"target="_blank" >网站地图</a></li>
+  <li><a href="http://www.mof.gov.cn/gywm/" target="_blank">联系我们</a></li>
+  <div class="clear"></div>
+ </ul>
+ <p>主办单位：中华人民共和国财政部<br />
+网站标识码：bm14000001&nbsp;&nbsp;<a href="https://beian.miit.gov.cn/#/Integrated/index"  style="color: #777;">京ICP备05002860号</a> &nbsp;&nbsp;<a  href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010202000006" target="_blank" style="color: #777;"><img src="http://www.mof.gov.cn/images/czb_beian.png" />京公网安备11010202000006号</a><br />
+技术支持：财政部信息网络中心<br />
+中华人民共和国财政部&nbsp;&nbsp;版权所有，如需转载，请注明来源</p>	
+</div>
+<div class="clear"></div>
+</div> 
+</div>
+<!--<div class="popfr noprint" style="top:574px;">-->
+<div class="popfr noprint" style="top:232px;">
+<ul>
+<!--
+<p>
+
+
+<a href="https://liuyan.www.gov.cn/2024wwzfgzbgtjy/bmdf.html?q=czb" target="_blank"><img src="../gwyds/202312/W020240311348193035198.jpg" alt="" /></a>
+
+</p>
+-->
+    <!--<img src="../images/weixinsph.jpg" alt="" />
+    <img src="../images/douyin.jpg" alt="" />
+    <img src="../images/douyinh.png" alt="" />-->
+<li><img src="http://www.mof.gov.cn/images/czb_pop3.jpg" /><h3>财政部微信</h3></li>
+<li><img style="width:88px;height:88px" src="http://www.mof.gov.cn/images/weixinsph.jpg" alt="" /><h3>财政部视频号</h3></li>
+<li><img style="width:88px;height:108px" src="http://www.mof.gov.cn/images/dyhao.jpg" alt="" /><h3>财政部<br/>官方抖音号</h3></li>
+<!--<li><img style="width:88px;height:88px" src="../images/douyinh.png" alt="" /><h3>财政部<br/>官方抖音号</h3></li>-->
+<li><img style="width:88px;height:88px" src="http://www.mof.gov.cn/images/czb_pop_android.png" /><h3>移动客户端</h3><span>Android下载</span></li>
+<li><img src="http://www.mof.gov.cn/images/czb_pop5.jpg" /><h3>移动客户端</h3><span>iphone下载</span></li>
+
+</ul>
+</div>
+</body>
+</html>
+
+</body>
+</html>

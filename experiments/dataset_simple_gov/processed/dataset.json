@@ -1,0 +1,4202 @@
+[
+  {
+    "page_id": "gov_stats_12",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 12,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_12.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "ca9999af46b4c7d9f533ab055b0de8c72c842b51b4fa44c177ffc50cb57e7a2f",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年居民收入和消费支出情况",
+        "2025年四季度全国规模以上工业产能利用率为74.9%",
+        "2025年12月份70个大中城市商品住宅销售价格变动情况",
+        "2026年1月上旬流通领域重要生产资料市场价格变动情况",
+        "2025年12月份居民消费价格同比上涨0.8%"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962321.html",
+      "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962320.html",
+      "https://www.stats.gov.cn/sj/zxfb/202601/t20260119_1962319.html",
+      "https://www.stats.gov.cn/sj/zxfb/202601/t20260113_1962302.html",
+      "https://www.stats.gov.cn/sj/zxfb/202601/t20260109_1962273.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_13",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 13,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_13.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "0a515569f6c67106404bfb9a646e84dd2a30d9ad9dc568d94375096bf8aadbed",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2024年全国数字经济核心产业增加值占GDP比重为10.5%",
+        "2025年1—11月份全国规模以上工业企业利润增长0.1%",
+        "国家统计局关于2025年棉花产量的公告",
+        "国家统计局关于2024年国内生产总值最终核实的公告",
+        "加速构建协同发展格局 2024年京津冀区域协同发展指数继续提升"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251230_1962177.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251227_1962158.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962156.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962144.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251224_1962139.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_14",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 14,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_14.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "5b0726d1a998815f0b09c8595d49e47d782063c407beaab006098792d29cea6d",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家统计局关于2025年粮食产量数据的公告",
+        "2025年11月份居民消费价格同比上涨0.7%",
+        "2025年11月份工业生产者出厂价格环比继续上涨",
+        "2025年11月下旬流通领域重要生产资料市场价格变动情况",
+        "2025年11月中国采购经理指数运行情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251212_1962049.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251210_1962015.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251210_1962014.html",
+      "https://www.stats.gov.cn/sj/zxfb/202512/t20251203_1961979.html",
+      "https://www.stats.gov.cn/sj/zxfb/202511/t20251130_1961945.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_15",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 15,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_15.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "17852a389a84afb6e23339ef262c49fc1008be0a25b429ab09b149c9ca4ef0be",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年10月份居民消费价格同比上涨0.2%",
+        "2025年10月份工业生产者出厂价格同比降幅继续收窄 环比由平转涨",
+        "2025年10月下旬流通领域重要生产资料市场价格变动情况",
+        "2025年10月中国采购经理指数运行情况",
+        "2025年前三季度全国规模以上文化及相关产业企业营业收入增长7.9%"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202511/t20251109_1961826.html",
+      "https://www.stats.gov.cn/sj/zxfb/202511/t20251109_1961822.html",
+      "https://www.stats.gov.cn/sj/zxfb/202511/t20251103_1961784.html",
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251031_1961740.html",
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251030_1961731.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_16",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 16,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_16.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "33f1588e04a9d8b7e2514262c8c61559c06e212d10132f3e513a413da338a4f9",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年前三季度居民收入和消费支出情况",
+        "2025年三季度全国规模以上工业产能利用率为74.6%",
+        "2025年9月份70个大中城市商品住宅销售价格变动情况",
+        "2025年9月份居民消费价格同比下降0.3% 环比上涨0.1%",
+        "2025年9月份工业生产者出厂价格同比降幅继续收窄"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961604.html",
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961598.html",
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251020_1961597.html",
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251015_1961521.html",
+      "https://www.stats.gov.cn/sj/zxfb/202510/t20251015_1961520.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_17",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 17,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_17.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "df9df0bdb9bf64bfa2109c60dcf5214aaac967d3457adbb13b2df14ebda252b9",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年1—8月份全国房地产市场基本情况",
+        "2025年8月份能源生产情况",
+        "2025年8月份70个大中城市商品住宅销售价格变动情况",
+        "2025年9月上旬流通领域重要生产资料市场价格变动情况",
+        "2025年8月份居民消费价格同比下降0.4% 环比持平"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961183.html",
+      "https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961176.html",
+      "https://www.stats.gov.cn/sj/zxfb/202509/t20250915_1961175.html",
+      "https://www.stats.gov.cn/sj/zxfb/202509/t20250912_1961169.html",
+      "https://www.stats.gov.cn/sj/zxfb/202509/t20250910_1961112.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_18",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 18,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_18.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "ecd555a6ca4b9a3d67008ae0727b1ecb65e0e0eb64852b17fbdaaab79beb0cfd",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年1—7月份全国房地产市场基本情况",
+        "2025年7月份社会消费品零售总额增长3.7%",
+        "2025年7月份能源生产情况",
+        "2025年7月份70个大中城市商品住宅销售价格变动情况",
+        "2025年8月上旬流通领域重要生产资料市场价格变动情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960787.html",
+      "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960783.html",
+      "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960782.html",
+      "https://www.stats.gov.cn/sj/zxfb/202508/t20250815_1960781.html",
+      "https://www.stats.gov.cn/sj/zxfb/202508/t20250813_1960659.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_19",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 19,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_19.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "18c58de9cead0a1fc2100633c5d32c9eee4f80136d5fc09128e5de051fd6ab3f",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年6月份规模以上工业增加值增长6.8%",
+        "2025年上半年全国固定资产投资增长2.8%",
+        "2025年上半年全国房地产市场基本情况",
+        "2025年6月份社会消费品零售总额增长4.8%",
+        "2025年6月份能源生产情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960413.html",
+      "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960412.html",
+      "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960410.html",
+      "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960409.html",
+      "https://www.stats.gov.cn/sj/zxfb/202507/t20250715_1960407.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_20",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 20,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_20.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "98b29dac4c74831831fddfac85af02b2a4a029683e5d4a5822c84f3eb5acf4e0",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2024年全国文化及相关产业发展情况报告",
+        "2025年6月中旬流通领域重要生产资料市场价格变动情况",
+        "5月份国民经济运行总体平稳、稳中有进",
+        "2025年5月份规模以上工业增加值增长5.8%",
+        "2025年1—5月份全国固定资产投资增长3.7%"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202506/t20250627_1960269.html",
+      "https://www.stats.gov.cn/sj/zxfb/202506/t20250623_1960227.html",
+      "https://www.stats.gov.cn/sj/zxfb/202506/t20250616_1960173.html",
+      "https://www.stats.gov.cn/sj/zxfb/202506/t20250616_1960172.html",
+      "https://www.stats.gov.cn/sj/zxfb/202506/t20250616_1960171.html"
+    ]
+  },
+  {
+    "page_id": "gov_stats_21",
+    "source": "stats",
+    "agency": "国家统计局",
+    "section": "数据发布",
+    "page_index": 21,
+    "url": "https://www.stats.gov.cn/sj/zxfb/index_21.html",
+    "title": "数据发布 - 国家统计局",
+    "selector": ".list-content li a.pc_1600",
+    "html_sha256": "017ea9da1db4f02c6263655507621b47657aa0356b2395b5d34f72dcfbed8183",
+    "query": "请按页面顺序提取国家统计局“数据发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2025年5月中旬流通领域重要生产资料市场价格变动情况",
+        "4月份国民经济顶住压力稳定增长",
+        "2025年4月份规模以上工业增加值增长6.1%",
+        "2025年1—4月份全国固定资产投资增长4.0%",
+        "2025年1—4月份全国房地产市场基本情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.stats.gov.cn/sj/zxfb/202505/t20250523_1959935.html",
+      "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959864.html",
+      "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959862.html",
+      "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959860.html",
+      "https://www.stats.gov.cn/sj/zxfb/202505/t20250519_1959865.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_12",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 12,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_12.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "434783cfea2eb0209c85d7f372a104f5f74b12e323452be748bed70b8f9819a9",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "全力推动构建新发展格局取得新突破",
+        "2023年4月17日24时起国内成品油价格按机制上调",
+        "国家发展改革委召开学习贯彻习近平新时代中国特色社会主义思想主题教育动员部署会",
+        "创新完善宏观调控 推动经济向上向好——国家发展改革委主要负责同志在中国发展高层论坛2023年年会上的演讲",
+        "2023年3月31日24时起国内成品油价格按机制下调"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230417_1353651.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230417_1353648.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230407_1353399.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230406_1353304.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202303/t20230331_1353081.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_13",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 13,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_13.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "c84874dbfc051562aef0b601b05969b748230568cf687a4d106470046bab7226",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2022年12月5日24时起国内成品油价格按机制下调",
+        "2022年11月21日24时起国内成品油价格按机制下调",
+        "郑州－卢森堡“空中丝绸之路”国际合作论坛开幕",
+        "国家发展改革委举行11月份新闻发布会",
+        "国家发展改革委负责同志在第28期“求是论坛”作党的二十大精神专题宣讲"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202212/t20221205_1343287.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202211/t20221121_1341667.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202211/t20221116_1341448.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202211/t20221116_1341432.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202211/t20221108_1340982.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_14",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 14,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_14.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "95a943ac9bf97815a8fb249b92bfc0a238e8df809322835f8aea07156e8fa05c",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家发展改革委召开上半年发展改革形势通报会",
+        "2022年7月26日24时起国内成品油价格按机制下调",
+        "国家发展改革委主要负责同志视频会见印尼海洋与投资统筹部长卢胡特",
+        "中央第八巡视组向国家发展和改革委员会党组反馈巡视情况",
+        "国家发展改革委举行上半年经济形势媒体吹风会"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202208/t20220802_1332549.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202207/t20220726_1331402.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202207/t20220725_1331297.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202207/t20220723_1331236.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202207/t20220714_1330514.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_15",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 15,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_15.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "793aa6d089bca64df40c607fdf0473e938b44ffdbcce2133c58b336a0fe8729b",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家发展改革委举行新闻发布会 介绍“十四五”生物经济发展规划有关情况",
+        "2022年4月28日24时起国内成品油价格按机制上调",
+        "积极扩大有效投资 促进经济平稳健康发展",
+        "国家发展改革委负责同志就《关于进一步释放消费潜力促进消费持续恢复的意见》答记者问",
+        "国家发展改革委 工业和信息化部等部门就2022年粗钢产量压减工作进行研究部署"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202205/t20220510_1324488.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202204/t20220428_1323651.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202204/t20220427_1323305.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202204/t20220425_1323074.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202204/t20220419_1322416.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_16",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 16,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_16.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "cc7955dad90e1611566a8dfd47f2499b277995e38af4d9d63fa08c9c9155c945",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2022年1月29日24时起国内成品油价格按机制上调",
+        "践行初心使命 勇于自我革命 坚持不懈把全面从严治党向纵深推进 以实际行动迎接党的二十大胜利召开——国家发展改革委召开2022年党风廉政建设工作会议暨专题警示教育活动部署动员会议",
+        "国家发展改革委举行新闻发布会 介绍深圳建设中国特色社会主义先行示范区放宽市场准入若干特别措施有关情况",
+        "国家发展改革委举行新闻发布会 介绍“十四五”现代流通体系建设规划有关情况",
+        "国家发展改革委举行新闻发布会介绍促进绿色消费实施方案有关情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202201/t20220129_1313943.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202201/t20220127_1313520.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202201/t20220126_1313444.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202201/t20220124_1313034.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202201/t20220121_1312619.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_17",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 17,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_17.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "32c7a064f793190a9e2fbbb66dd8345fc7eb685630f80e828f448e497330f479",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家发展改革委党组召开会议传达学习贯彻党的十九届六中全会精神",
+        "国家发展改革委举行新闻发布会介绍“十四五”长江经济带发展“1+N”规划政策体系有关情况",
+        "2021年11月5日国内成品油价格不作调整",
+        "新闻发布会通知",
+        "国家发展改革委举行新闻发布会介绍推进体育公园建设有关情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202111/t20211113_1303849.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202111/t20211105_1303172.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202111/t20211105_1303113.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202111/t20211104_1303000.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202110/t20211029_1302034.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_18",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 18,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_18.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "e316d84ab61f928bad224bfbb9cdcea3ee58b8e1b4eb79dba30e8a959c2c5e8f",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家发展改革委举行新闻发布会 介绍稳投资稳外资有关工作情况",
+        "国家扩大化肥铁路优惠运价范围 缓释肥等8种新型肥料铁路运费降低",
+        "开展绿色电力交易试点，推动构建以新能源为主体的新型电力系统——访国家发展改革委有关负责同志",
+        "国家发展改革委有关负责同志就《关于加强义务教育阶段学科类校外培训收费监管的通知》答记者问",
+        "国家发展改革委等三部门加强学科类校外培训收费监管"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202109/t20210908_1296293.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202109/t20210907_1296203.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202109/t20210907_1296138.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202109/t20210906_1296115.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202109/t20210906_1296112.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_19",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 19,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_19.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "cb801c9bd20f03acaf83327ab93cf06a61c1cd99ee8cc093c8aff586d3a8244f",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "民营企业境外投资提质效防风险培训班在京举行",
+        "国家发展改革委举行7月份新闻发布会 介绍宏观经济运行情况并回应热点问题",
+        "新闻发布会通知",
+        "2021年7月12日24时起国内成品油价格按机制上调",
+        "国家发展改革委 住房城乡建设部指导地方推进非居民厨余垃圾处理计量收费工作"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202107/t20210723_1291415.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202107/t20210719_1290743.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202107/t20210716_1290591.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202107/t20210712_1290249.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202107/t20210707_1285572.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_20",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 20,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_20.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "f9a7a0bc53f6395a7fefb6eee68ca8abbcecd20def251c2e01926e979963adcb",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家发展改革委修订印发《排水设施建设中央预算内投资专项管理暂行办法》",
+        "2021年5月28日国内成品油价格不作调整",
+        "国家发展改革委有关负责同志就《“十四五”时期深化价格机制改革行动方案》答记者问",
+        "国家发展改革委出台“十四五”时期深化价格机制改革行动方案",
+        "国家发展改革委等五部门联合约谈提醒大宗商品重点企业"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202106/t20210602_1282455.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202105/t20210528_1281546.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202105/t20210525_1280783.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202105/t20210525_1280782.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202105/t20210524_1280583.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_21",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 21,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_21.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "cd5870b07691f9d0d5639b61f732a631660388fe153e49d75a1240574f11f6c4",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家发展改革委 体育总局联合印发《“十四五”时期全民健身设施补短板工程实施方案》",
+        "国家发展改革委有关负责同志就《关于加强城市内涝治理的实施意见》答记者问",
+        "国家发展改革委举行4月份新闻发布会 介绍宏观经济运行情况并回应热点问题",
+        "2021年4月15日国内成品油价格不作调整",
+        "《粮食流通管理条例》贯彻实施座谈会在北京召开"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210427_1277525.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210425_1277398.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210419_1273739.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210415_1272336.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210414_1272321.html"
+    ]
+  },
+  {
+    "page_id": "gov_mee_12",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 12,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_12.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "abd03bd2b5eb3bb006a64b863eaca7141690a83f10ff759eacbea698945631f7",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "生态环境部发布2026年1月上半月全国空气质量预报会商结果",
+        "生态环境部公布2025年11月全国环境空气质量状况",
+        "12月例行新闻发布会答问实录",
+        "生态环境部发布12月下半月全国空气质量预报会商结果",
+        "生态环境部发布12月上半月全国空气质量预报会商结果"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202601/t20260101_1139527.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202512/t20251230_1139419.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202512/t20251227_1139115.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202512/t20251216_1137958.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202512/t20251207_1137268.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_13",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 13,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_13.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "621b7c26ebe60f99001239da79f61631eb59d8d1b54881a26b49994f1dc2cff7",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "《2025年黄岩岛海域生态环境状况调查评估报告》发布",
+        "11月例行新闻发布会最新情况通报",
+        "“健全管理制度，强化固体废物与化学品环境监管”有关情况",
+        "生态环境部公布2025年10月全国环境空气质量状况",
+        "生态环境部发布11月下半月全国空气质量预报会商结果"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202511/t20251128_1135193.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202511/t20251128_1135190.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202511/t20251128_1135215.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202511/t20251126_1134866.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202511/t20251115_1133835.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_14",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 14,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_14.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "5c98e0804bb64196095db003369f4ad6fda155b4d1129a09ee16a5979e6923c7",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "10月例行新闻发布会答问实录",
+        "生态环境部公布2025年第三季度和1—9月全国地表水环境质量状况",
+        "生态环境部公布2025年9月和1—9月全国环境空气质量状况",
+        "10月例行新闻发布会最新情况通报",
+        "“积极应对气候变化，推动人与自然和谐共生”有关情况"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202510/t20251030_1131010.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202510/t20251029_1130968.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202510/t20251029_1130965.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202510/t20251029_1130964.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202510/t20251029_1130963.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_15",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 15,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_15.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "11306a82f7684f58861a3010aea6a2cf2b1dd383c4cedf2dd399ca18e21bf31e",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "生态环境部发布10月上半月全国空气质量预报会商结果",
+        "生态环境部公布2025年8月全国环境空气质量状况",
+        "生态环境部发布9月下半月全国空气质量预报会商结果",
+        "生态环境部发布9月上半月全国空气质量预报会商结果",
+        "8月例行新闻发布会答问实录"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202509/t20250930_1128847.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202509/t20250922_1127903.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202509/t20250916_1127550.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202509/t20250907_1126983.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202508/t20250827_1126233.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_16",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 16,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_16.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "c1975232a8d0473fd49fb00b1ead121c2958b65e6f44540c5185055ff362111c",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "8月例行新闻发布会最新情况通报",
+        "生态环境部公布2025年7月全国环境空气质量状况",
+        "生态环境部发布8月下半月全国空气质量预报会商结果",
+        "生态环境部发布8月上半月全国空气质量预报会商结果",
+        "7月例行新闻发布会答问实录"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202508/t20250826_1126165.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202508/t20250825_1126120.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202508/t20250816_1125497.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202508/t20250803_1124845.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202507/t20250729_1124481.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_17",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 17,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_17.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "74fde2824c5f6fdc04b3c73ccb8735b7b99afea20347960b1703c3fd3acb50d7",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "生态环境部公布2025年第二季度和1—6月全国地表水环境质量状况",
+        "生态环境部公布2025年6月和1—6月全国环境空气质量状况",
+        "生态环境部发布7月下半月全国空气质量预报会商结果",
+        "生态环境部发布7月上半月全国空气质量预报会商结果",
+        "我国持续开展管辖海域辐射环境质量监测，结果未见异常"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202507/t20250728_1124435.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202507/t20250728_1124359.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202507/t20250716_1123573.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202506/t20250630_1122298.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202506/t20250628_1122164.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_18",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 18,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_18.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "cfa23527b5275e595418edb55ca3e511e3e4050ebf01a84c10586a44abff5699",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "生态环境部发布《中国适应气候变化进展报告（2024）》",
+        "生态环境部发布《产品碳足迹管理体系建设进展报告（2025）》",
+        "6月例行新闻发布会最新情况通报",
+        "生态环境部公布2025年5月全国环境空气质量状况",
+        "生态环境部发布2025年“全国低碳日”招贴画"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202506/t20250625_1121907.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202506/t20250625_1121882.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202506/t20250625_1121878.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202506/t20250623_1121791.shtml",
+      "https://www.mee.gov.cn/ywgz/ydqhbh/wsqtkz/202506/t20250621_1121703.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_19",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 19,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_19.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "4bfc1d186ad78966b914f96936cdd945f132b7df2f29d5cfa881b5cacf313f98",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "生态环境部发布6月上半月全国空气质量预报会商结果",
+        "法规司司长：立法取得重大突破，开启生态环境法治新阶段 | 新闻发布会答问实录",
+        "生态环境部公布2025年4月全国环境空气质量状况",
+        "5月例行新闻发布会最新情况通报",
+        "生态环境部发布5月下半月全国空气质量预报会商结果"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202505/t20250531_1120486.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202505/t20250528_1120216.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202505/t20250527_1120179.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202505/t20250527_1120167.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202505/t20250516_1119519.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_20",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 20,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_20.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "e550c124b3bbbe808e63286d88548355ce2a29b241c6dd66789243d97ca95528",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "“守牢美丽中国建设核安全防线” | 新闻发布会答问实录",
+        "生态环境部公布2025年第一季度全国地表水环境质量状况",
+        "4月例行新闻发布会最新情况通报",
+        "生态环境部公布2025年3月和1—3月全国环境空气质量状况",
+        "生态环境部发布4月下半月全国空气质量预报会商结果"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202504/t20250424_1117494.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202504/t20250423_1117465.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202504/t20250423_1117407.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202504/t20250423_1117401.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202504/t20250415_1114961.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mee_21",
+    "source": "mee",
+    "agency": "生态环境部",
+    "section": "新闻发布",
+    "page_index": 21,
+    "url": "https://www.mee.gov.cn/ywdt/xwfb/index_21.shtml",
+    "title": "新闻发布_中华人民共和国生态环境部",
+    "selector": "ul.cjcx_danduimg_list li dt a.cjcx_biaobnan",
+    "html_sha256": "12358da46a8a9368b642c69384846669764bed43a26b9fade0d729f3ef71921d",
+    "query": "请按页面顺序提取生态环境部“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "监测司司长：虚假数据比没有数据更可怕 | 新闻发布会答问实录",
+        "3月例行新闻发布会最新情况通报",
+        "生态环境部公布2025年2月全国环境空气质量状况",
+        "生态环境部发布3月下半月全国空气质量预报会商结果",
+        "生态环境部发布3月上半月全国空气质量预报会商结果"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mee.gov.cn/ywdt/xwfb/202503/t20250326_1104787.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202503/t20250326_1104770.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202503/t20250324_1104577.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202503/t20250315_1104087.shtml",
+      "https://www.mee.gov.cn/ywdt/xwfb/202502/t20250228_1103146.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_12",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 12,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_12.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "0079096a2f0cac1c10588d4b0fef86491fb263db74816a6e44380ac9b7c31e54",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "黄淮江汉等地仍有较强降雨 国家防总办公室持续调度部署重点地区防范应对",
+        "国家安全生产应急救援中心调派国家专业队 赴重庆彭水县山体垮塌现场开展抢险救援",
+        "国家防减救灾委办公室、应急管理部会同国家粮食和储备局 调拨8000件中央救灾物资 支持重庆彭水做好地质灾害救灾工作",
+        "国家防灾减灾救灾委员会启动国家四级救灾应急响应 指导重庆做好山体垮塌救灾救助工作",
+        "国家防办向辽宁增调中央防汛物资 支持做好防汛抢险工作"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260717_677006.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260717_676992.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260717_676852.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260717_676851.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260716_676780.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_13",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 13,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_13.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "706a7af1fa9f7739dc7c512cb28ab64797e15d7bcb1df4804c2346cadddae982",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "国家防总调整启动应急响应 派出工作组加强指导",
+        "应急管理部将针对河北的国家地质灾害四级应急响应提升至三级 针对安徽启动国家地质灾害四级应急响应",
+        "财政部、应急管理部紧急预拨4000万元中央自然灾害救灾资金 支持福建、浙江做好“巴威”台风应急抢险救灾工作",
+        "应急管理部针对天津、辽宁、吉林启动国家地质灾害四级应急响应",
+        "国家防总针对上海江苏安徽江西四川启动防汛防台风四级应急响应"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260711_676026.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260711_676025.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260711_676013.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260711_675986.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260711_675983.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_14",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 14,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_14.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "65ac6a0a0ee9cafc6999580e6d294c6142940e25ed7e018c8c8015ad51fb147b",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "应急管理部公布3起化工非法生产典型案例",
+        "财政部、应急管理部紧急预拨5000万元中央自然灾害救灾资金 支持湖北、甘肃做好灾害应急抢险救灾工作",
+        "国务院安委会办公室部署加强重要电力用户供用电安全工作",
+        "国家防总办公室联合工作组赴广西南宁横州市协助指导水库溃坝抢险救灾工作",
+        "国家防办、应急管理部持续调度部署广西等地防汛救灾工作 16万件中央救灾物资已运抵广西 增加调拨3.6万余件中央防汛物资、4万件生活类救灾物资"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260708_675530.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260708_675490.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260708_675466.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260708_675403.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260707_675401.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_15",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 15,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_15.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "524ac4d6bfc91454e2976f605e512aa1dd96a4105c65739c087df4fd72ac0d11",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "应急管理部针对广东、广西、海南启动国家地质灾害四级应急响应",
+        "台风“美莎克”即将登陆 多地仍有强降雨 国家防总办公室滚动调度部署防范应对工作",
+        "国家防总针对海南广西广东启动防汛防台风四级应急响应 派出工作组赴海南协助指导",
+        "7月2日中午11:50央视12频道将播出浙江义乌安全发展经验特别节目",
+        "云贵至江南中北部强降雨持续 国家防办加密会商部署和应急响应"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260703_674257.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260703_674254.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260702_673908.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202607/t20260701_673819.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202606/t20260630_673676.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_16",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 16,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_16.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "a84b2c07f6fee562b8b64b14ae14d08f534bbafea1a45a398960e03ba0fac940",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2026年全国“安全宣传咨询日”直播活动",
+        "国家防总将针对广东广西的防汛四级应急响应提升至三级",
+        "预告｜全国“安全宣传咨询日”主场活动将于16日上午在安徽合肥举行",
+        "应急管理部针对江西、广东、广西启动国家地质灾害四级应急响应",
+        "应急管理部举办全国灾害事故调查评估和统计业务视频培训班"
+      ]
+    },
+    "evidence_urls": [
+      "https://w.yangshipin.cn/video?type=2&vid=2031149901&pid=600224342",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202606/t20260615_607765.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202606/t20260615_607745.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202606/t20260612_607589.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202606/t20260612_607575.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_17",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 17,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_17.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "49f1341b364359a7955c1bbd9b02c035b7dfa956266b9cf9f37bd0c7c4c2c53c",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "南方地区仍有较强降雨 国家防总办公室持续组织多部门会商部署防汛救灾工作",
+        "2026年全国“安全生产月”活动主题海报",
+        "财政部、应急管理部再次紧急预拨1.6亿元中央自然灾害救灾资金 支持湖南、重庆等5省（区、市）做好自然灾害应急抢险救灾工作",
+        "主雨带逐步东移南压 多地强降雨持续 国家防总办公室组织多部门滚动会商部署防范应对",
+        "应急管理部启动2026年油气储存企业部级专家指导服务"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260526_605070.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260526_605032.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260526_604966.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260525_604869.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260525_604794.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_18",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 18,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_18.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "519a42e7ac8f5dacd6f96ee28587fb26db47109e7931be26f96412fc213e5108",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "“我要拍隐患”小程序正式上线",
+        "筑牢防灾减灾救灾人民防线 提高自然灾害防范应对能力——各地各部门扎实开展全国防灾减灾日活动",
+        "[第18个全国防灾减灾日]这份防灾减灾指南请查收",
+        "5月11日中午11:40央视12频道《应急时刻》中央安全生产考核巡查明查暗访特别节目",
+        "《关于切实做好受灾群众集中安置点管理服务工作的指导意见》解读"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260512_603206.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260512_603168.shtml",
+      "https://weibo.com/l/wblive/p/show/1022:2321325297456983703641",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202605/t20260510_602961.shtml",
+      "https://www.mem.gov.cn/gk/zcjd/202605/t20260509_602955.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_19",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 19,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_19.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "e429289edb1ad3c449976d18412ce88ba21db0017a9fc6276defb9f5769c3d93",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "工贸企业使用可燃性有机溶剂开展清洁作业安全提示",
+        "国家防灾减灾救灾委员会办公室 应急管理部发布2026年4月份全国自然灾害风险形势",
+        "应急管理部、国家消防救援局政策吹风会",
+        "2025年轻工纺织行业生产安全事故分析",
+        "2025年机械行业生产安全事故分析"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202604/t20260410_599711.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202604/t20260408_599558.shtml",
+      "https://www.mem.gov.cn/xw/xwfbh/2026n2y27xwfbh_1/",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202604/t20260407_599409.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202604/t20260407_599408.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_20",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 20,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_20.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "e0df73246d9acd65b1cc9104e9edfb63c170bb5e31f3ba4339dcf625aeab2ff6",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "《应急救援员职业资格管理办法（试行）》发布",
+        "国务院安委会办公室紧急通报近期典型较大事故情况 决定对4起事故查处挂牌督办",
+        "应急管理部政务新媒体2025年第四季度检查考核情况",
+        "国家防灾减灾救灾委员会办公室 应急管理部发布2026年2月全国自然灾害情况",
+        "国家防灾减灾救灾委员会办公室 应急管理部发布2026年3月份全国自然灾害风险形势"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260316_597131.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260315_597096.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260313_597034.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260309_596503.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202603/t20260306_596275.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mem_21",
+    "source": "mem",
+    "agency": "应急管理部",
+    "section": "工作动态",
+    "page_index": 21,
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/index_21.shtml",
+    "title": "工作动态--中华人民共和国应急管理部",
+    "selector": ".tonglan_list .cont li a",
+    "html_sha256": "e918d9ab72ae00f740eafd7770cb2ea8979b14dd9123fc38913db55d488c53ce",
+    "query": "请按页面顺序提取应急管理部“工作动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "进一步强化标准引领保障 《生产安全事故调查技术规范》等4项强制性国家标准发布",
+        "应急管理部政府门户网站工作年度报表（2025年度）",
+        "工贸有限空间作业与高层建筑消防安全科普进企业宣传活动在厦门举行",
+        "国家防灾减灾救灾委员会针对安徽河南湖南贵州四省启动国家低温雨雪冰冻灾害四级应急响应",
+        "国家防灾减灾救灾委员会办公室 应急管理部发布2025年全国十大自然灾害"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260123_592765.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260122_592736.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260120_592499.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260118_592309.shtml",
+      "https://www.mem.gov.cn/xw/yjglbgzdt/202601/t20260116_592137.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_mof_07",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 7,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_7.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "9debfa8f1a605c3bce97335d38d33d409694582db950bb67a00aa109fbf47760",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部广西监管局：“三步走”扎实推进2027年属地中央预算单位部门预算编制审核工作",
+        "财政部河北监管局：坚持查改一体推进以整改闭环机制赋能财政监管提质增效",
+        "国务院关税税则委员会关于调整对原产于美国的进口商品加征关税措施的公告",
+        "国务院关税税则委员会发布公告调整对原产于美国的进口商品加征关税措施",
+        "财政部青海监管局：创新驱动扎实做好财政金融监管工作"
+      ]
+    },
+    "evidence_urls": [
+      "http://gx.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261023_4003394.htm",
+      "http://he.mof.gov.cn/caizhengjiancha/202611/t20261102_4003894.htm",
+      "https://gss.mof.gov.cn/gzdt/zhengcefabu/202611/t20261109_4004260.htm",
+      "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202611/t20261109_4004261.htm",
+      "http://qh.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261027_4003591.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_08",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 8,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_8.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "9fe10ee2028fe54c627e032c919f1b53387a1db5e814402fb6bdea3b65a3b48c",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部发行2026年记账式贴现（七十期）国债",
+        "财政部发行2026年记账式贴现（七十一期）国债",
+        "财政部天津监管局：坚持高位统筹 精准发力 推动过紧日子监督加力提效",
+        "财政部党组召开会议传达学习党的二十届五中全会精神",
+        "财政部云南监管局：立足属地监管职能抓实财政金融监管激活云岭大地消费动能"
+      ]
+    },
+    "evidence_urls": [
+      "http://zwgls.mof.gov.cn/ywgg/202611/t20261102_4003848.htm",
+      "http://zwgls.mof.gov.cn/ywgg/202611/t20261102_4003849.htm",
+      "http://tj.mof.gov.cn/gzdt2/caizhengjiancha/202607/t20260722_3993927.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261030_4003825.htm",
+      "http://yn.mof.gov.cn/caizhengjiancha/202610/t20261021_4003208.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_09",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 9,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_9.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "a66945f0fe29376c84a109bc842808cc6a3117d86ca8336a4cfd4785530720f0",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2026年前三季度财政收支情况",
+        "财政部、应急管理部紧急拨付5000万元中央自然灾害救灾资金 支持西藏做好那曲市巴青县7.0级地震应急抢险救灾工作",
+        "财政部在香港成功发行2026年第五期155亿元人民币国债",
+        "财政金融协同促内需一揽子政策专题 | 财政部河北监管局：抓实财政金融协同促内需政策落地 推动属地扩投资促消费提质增效",
+        "财政金融协同促内需一揽子政策专题 | 财政部江西监管局：财金协同扩内需 政策集成见实效"
+      ]
+    },
+    "evidence_urls": [
+      "https://gks.mof.gov.cn/tongjishuju/202610/t20261023_4003380.htm",
+      "http://zyhj.mof.gov.cn/gzdt/202610/t20261023_4003357.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261023_4003358.htm",
+      "http://he.mof.gov.cn/caizhengjiancha/202610/t20261020_4003080.htm",
+      "http://jx.mof.gov.cn/gzdt/caizhengjiancha/202610/t20261020_4003088.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_10",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 10,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_10.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "93a9b33ecdbe37920a16af3fe4370c525384a99f8164dc290f4d07ae41419ead",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部海南监管局：筑牢内控“四张网”推动部门预算管理效能持续提升",
+        "财政部重庆监管局：聚焦五个方面持续推动中央转移支付监管提质增效",
+        "2026年APEC财长会会前访财政部有关负责人",
+        "财政部河北监管局：“四坚持四强化”扎实推进中央财政农业保险保费补贴资金审核工作",
+        "财政部发行2026年记账式贴现（六十五期）国债"
+      ]
+    },
+    "evidence_urls": [
+      "http://hq.mof.gov.cn/caizhengjiancha/202610/t20261009_4002402.htm",
+      "http://cq.mof.gov.cn/gzdt2019/caizhengjiancha/202609/t20260917_3997588.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202610/t20261014_4002757.htm",
+      "http://he.mof.gov.cn/caizhengjiancha/202610/t20261014_4002790.htm",
+      "http://zwgls.mof.gov.cn/ywgg/202610/t20261013_4002703.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_11",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 11,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_11.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "68b610d830023f3211a5a864f24b4cf845642542c3ed10a9dd3fc9bc173127da",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部陕西监管局：落实六字工作方针持续提升财政运行分析评估“三化”水平",
+        "财政部内蒙古监管局：三方面发力持续推动预算执行常态化监督提质增效",
+        "2026年第四季度国债发行有关安排公布",
+        "蓝佛安以视频方式出席亚洲基础设施投资银行第十一届理事会年会",
+        "财政部 中国人民银行 金融监管总局关于实施居民购房贷款贴息政策的通知"
+      ]
+    },
+    "evidence_urls": [
+      "http://sx.mof.gov.cn/gzdt/caizhengjiancha/202609/t20260922_3997949.htm",
+      "http://nmg.mof.gov.cn/caizhengjiancha/202609/t20260911_3997275.htm",
+      "http://zwgls.mof.gov.cn/ywgg/202609/t20260929_3998334.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202609/t20260929_3998331.htm",
+      "http://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_12",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 12,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_12.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "5b0bfde54786a505a71c2362fcaa5f2ce4ed2dac6ddef5e9e23c2141f2ae4bee",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2026年1-8月财政收支情况",
+        "财政部山东监管局：抓实绩效评价推动超长期特别国债支持消费品以旧换新资金提质增效",
+        "廖岷会见新加坡国立大学教授席睿德",
+        "财政部发行2026年记账式贴现（六十一期）国债",
+        "《企业会计准则解释第22号（征求意见稿）》征求意见"
+      ]
+    },
+    "evidence_urls": [
+      "https://gks.mof.gov.cn/tongjishuju/202609/t20260918_3997709.htm",
+      "http://sd.mof.gov.cn/gzdt/caizhengjiancha/202609/t20260915_3997476.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202609/t20260917_3997577.htm",
+      "http://zwgls.mof.gov.cn/ywgg/202609/t20260917_3997584.htm",
+      "http://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260915_3997441.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_13",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 13,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_13.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "485bc85bf9d6deb9d887c29c5a13474490289c15324e88b55c83421d87902fd7",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "廖岷出席中国-世界银行集团全球生态系统与转型中心“两山”理念高级别研讨会",
+        "《关于加快农业保险高质量发展的实施方案》印发",
+        "中央纪委办公厅 财政部办公厅公开通报六起地方政府隐性债务追责问责典型案例",
+        "财政部青海监管局：积极贯彻落实财政科学管理试点座谈会精神 着力谋划提升财政监管工作水平",
+        "财政部上海监管局：立柱架梁 夯基固本 稳步推进会计师事务所日常监督工作"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202609/t20260913_3997316.htm",
+      "http://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260911_3997257.htm",
+      "http://jdjc.mof.gov.cn/jianchagonggao/202609/t20260911_3997260.htm",
+      "http://qh.mof.gov.cn/gzdt/caizhengjiancha/202609/t20260904_3996744.htm",
+      "http://sh.mof.gov.cn/gzdt/caizhengjiancha/202609/t20260904_3996747.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_14",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 14,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_14.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "750e0fae4f37fa53ee5202315bbc685ac1c47c384294daf2981ec085d402ff11",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部大连监管局：三维发力 切实抓好一般增值税先征后退审核工作",
+        "财政部青岛监管局：迅速传达 认真落实财政科学管理试点座谈会精神",
+        "廖岷出席2026年二十国集团财长和央行行长第二次会议",
+        "浙江：加强预算绩效管理 激活内生发展动力",
+        "财政部发行2026年记账式贴现（五十六期）国债"
+      ]
+    },
+    "evidence_urls": [
+      "http://dl.mof.gov.cn/caizhengjiancha/202608/t20260805_3994957.htm",
+      "http://qd.mof.gov.cn/gzdt/caizhengjiancha/202608/t20260831_3996364.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202609/t20260902_3996478.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/xinwenlianbo/zhejiangcaizhengxinxilianbo/202608/t20260827_3996205.htm",
+      "http://zwgls.mof.gov.cn/ywgg/202609/t20260901_3996444.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_15",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 15,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_15.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "cbf3859b9bfc994e5fddca9009bde34036c5b828f2e8d8d6a85d4ccb34396970",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部云南监管局：线上赋能 线下核查 多维统筹持续提升转移支付预算执行常态化监督质效",
+        "财政部上海监管局：坚持法治十六字方针 加大财会监督力度 推进财政科学管理",
+        "丁薛祥在安徽合肥出席财政科学管理试点座谈会时强调 落实当家理财责任 提升财政工作水平 更好服务和保障中国式现代化建设",
+        "财政部、应急管理部紧急拨付1.2亿元中央自然灾害救灾资金 支持西藏做好日喀则吉隆泥石流应急抢险救灾工作",
+        "贯彻落实新注册会计师法 推动注册会计师行业高质量发展——新注册会计师法系列解读之一"
+      ]
+    },
+    "evidence_urls": [
+      "http://yn.mof.gov.cn/caizhengjiancha/202608/t20260821_3995882.htm",
+      "http://sh.mof.gov.cn/gzdt/caizhengjiancha/202608/t20260825_3996042.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202608/t20260826_3996165.htm",
+      "http://zyhj.mof.gov.cn/gzdt/202608/t20260826_3996161.htm",
+      "https://tfs.mof.gov.cn/zhengcejiedu/202608/t20260825_3996088.htm"
+    ]
+  },
+  {
+    "page_id": "gov_mof_16",
+    "source": "mof",
+    "agency": "财政部",
+    "section": "财政新闻",
+    "page_index": 16,
+    "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/index_16.htm",
+    "title": "财政新闻",
+    "selector": "ul.xwfb_listbox li a",
+    "html_sha256": "c7b540bbd539c530eca240ef69a6b4ff6ff2966e0aa354675dbf5752a8cc2e22",
+    "query": "请按页面顺序提取财政部“财政新闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "财政部第二次续发行2026年记账式附息（十三期）国债",
+        "财政部第一次续发行2026年记账式附息（十五期）国债",
+        "四川：以预算绩效管理为抓手深化财政科学管理",
+        "财政部江苏监管局：系统谋划 五维发力 持续提升财政监管工作效能",
+        "廖岷出席2026年首次金砖国家财长和央行行长会议"
+      ]
+    },
+    "evidence_urls": [
+      "http://zwgls.mof.gov.cn/ywgg/202608/t20260814_3995464.htm",
+      "http://zwgls.mof.gov.cn/ywgg/202608/t20260814_3995465.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/xinwenlianbo/sichuancaizhengxinxilianbo/202607/t20260717_3993717.htm",
+      "http://jsz.mof.gov.cn/caizhengjiancha/202608/t20260806_3995067.htm",
+      "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202608/t20260813_3995399.htm"
+    ]
+  },
+  {
+    "page_id": "gov_most_12",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 12,
+    "url": "https://www.most.gov.cn/kjbgz/index_12.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "ef76960921513dfd7915b9e961e2f6c3653225455b47967c23b6685bdb3b359f",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "科技部副部长邱勇会见来华出席第二届“一带一路”科技交流大会的外方科技创新部门负责人并出席相关活动",
+        "科技部部长阴和俊会见来华出席第二届“一带一路”科技交流大会的外方政要及科技创新部长",
+        "上合组织成员国第九届科技部长会议成功举办",
+        "共建“一带一路”科技创新共同体成都宣言",
+        "科技部部长阴和俊主持召开第二届“一带一路”科技创新部长会议"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202507/t20250711_194078.html",
+      "https://www.most.gov.cn/kjbgz/202507/t20250711_194077.html",
+      "https://www.most.gov.cn/kjbgz/202507/t20250711_194087.html",
+      "https://www.most.gov.cn/kjbgz/202507/t20250711_194076.html",
+      "https://www.most.gov.cn/kjbgz/202507/t20250708_194057.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_13",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 13,
+    "url": "https://www.most.gov.cn/kjbgz/index_13.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "27925e7151b6d34ebb4960bb5ffed860bf126df87bf50e33afbc4a2fadb56851",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "科技部与巴西科技创新部签署共建技术转移中心的谅解备忘录",
+        "科技部、中国人民银行、金融监管总局、中国证监会、国家发展改革委、财政部、国务院国资委联合发布《加快构建科技金融体制 有力支撑高水平科技自立自强的若干政策举措》",
+        "科技部召开党组理论学习中心组学习（扩大）会议暨科技部安全生产委员会2025年第一次全体会议",
+        "科技部部长阴和俊会见巴西科技创新部部长卢西亚娜·桑托斯",
+        "科学技术部党组书记、部长阴和俊赴上海调研科技创新工作"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202505/t20250514_193575.html",
+      "https://www.most.gov.cn/kjbgz/202505/t20250514_193574.html",
+      "https://www.most.gov.cn/kjbgz/202505/t20250513_193571.html",
+      "https://www.most.gov.cn/kjbgz/202505/t20250512_193570.html",
+      "https://www.most.gov.cn/kjbgz/202505/t20250512_193569.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_14",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 14,
+    "url": "https://www.most.gov.cn/kjbgz/index_14.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "c08eaf48ec52be20b5e7861df5d097923644b8b987f3e75c83e487e68f94d751",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "金融监管总局、科技部、国家发展改革委联合发布《银行业保险业科技金融高质量发展实施方案》",
+        "科技部召开2025年全面从严治党工作会议暨深入贯彻中央八项规定精神学习教育动员部署会",
+        "科技部2024年法治政府建设情况报告",
+        "中国科学技术发展战略研究院召开国家高端智库第二届理事会成立大会",
+        "科技部党组召开会议部署开展深入贯彻中央八项规定精神学习教育工作"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202504/t20250407_193359.html",
+      "https://www.most.gov.cn/kjbgz/202504/t20250403_193355.html",
+      "https://www.most.gov.cn/kjbgz/202503/t20250331_193340.html",
+      "https://www.most.gov.cn/kjbgz/202503/t20250331_193332.html",
+      "https://www.most.gov.cn/kjbgz/202503/t20250329_193331.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_15",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 15,
+    "url": "https://www.most.gov.cn/kjbgz/index_15.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "cd54830b7eb37a1e9ac13044e317cdbd9fd14c5fd62239105e0bd49004dce805",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "阴和俊部长带队走访民盟中央并召开座谈会",
+        "科技部党组召开2024年度基层党组织书记抓党建工作述职暨党政“一把手”述责述廉评议考核会",
+        "科技部代表团赴法国出席科技部与ITER组织双边合作协议执行情况2024年度会议",
+        "阴和俊同志检查应急值守并慰问春节期间值班人员",
+        "科技部副部长龙腾看望国家最高科学技术奖获奖者赵忠贤院士"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202502/t20250220_193099.html",
+      "https://www.most.gov.cn/kjbgz/202502/t20250217_193084.html",
+      "https://www.most.gov.cn/kjbgz/202502/t20250205_193029.html",
+      "https://www.most.gov.cn/kjbgz/202501/t20250127_193024.html",
+      "https://www.most.gov.cn/kjbgz/202501/t20250126_193006.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_16",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 16,
+    "url": "https://www.most.gov.cn/kjbgz/index_16.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "579c0c2ffdc5d8ed09a70479a6652a3ce9895a663e3f2ed413794a9d22b358aa",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "中国—塞尔维亚科技合作委员会工作组第一次会议成功举行",
+        "“创新引领产业升级 标准助推共同发展”中国—中东欧国家标准化科技创新交流活动成功举办",
+        "全国科技评估标准化技术委员会2024年度工作会议召开",
+        "科技部党组传达学习贯彻中央经济工作会议精神",
+        "中美续签两国政府科学技术合作协定"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202412/t20241220_192741.html",
+      "https://www.most.gov.cn/kjbgz/202412/t20241218_192720.html",
+      "https://www.most.gov.cn/kjbgz/202412/t20241217_192706.html",
+      "https://www.most.gov.cn/kjbgz/202412/t20241215_192689.html",
+      "https://www.most.gov.cn/kjbgz/202412/t20241213_192688.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_17",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 17,
+    "url": "https://www.most.gov.cn/kjbgz/index_17.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "009c19dd81a457ae091d7e4991efa42b9e9640f34a591b0424f51b8eb2033423",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "中国、巴西、南非、非盟开放科学国际合作倡议",
+        "2024年科技监督评估与科研诚信工作会在成都成功举办",
+        "国家统计局2024年常规统计督察第10统计督察组进驻科学技术部开展统计督察",
+        "科技部副部长邱勇出席中国民营企业投融资洽谈会",
+        "中方代表团赴南非参加平方公里阵列天文台（SKAO）理事会第十三次会议"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202411/t20241121_192516.html",
+      "https://www.most.gov.cn/kjbgz/202411/t20241120_192405.html",
+      "https://www.most.gov.cn/kjbgz/202411/t20241120_192404.html",
+      "https://www.most.gov.cn/kjbgz/202411/t20241119_192400.html",
+      "https://www.most.gov.cn/kjbgz/202411/t20241119_192399.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_18",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 18,
+    "url": "https://www.most.gov.cn/kjbgz/index_18.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "73759648231c792397e4de355ca0fd0786150ee5de7169900921f868d82222da",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "陈家昌副部长出席国际媒体中关村参访活动",
+        "中国-西班牙科技合作联委会第10次会议在京召开",
+        "科技部副部长陈家昌会见国际地质科学联合会主席哈西娜·莫里",
+        "第五届内地与澳门产学研合作路演对接会在澳门成功举办",
+        "2024年“一带一路”科普交流系列活动圆满落幕"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202410/t20241031_192262.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192201.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192200.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192202.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192204.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_19",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 19,
+    "url": "https://www.most.gov.cn/kjbgz/index_19.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "50db968fa2362978cfff38cf9830120e667898ccff3d3c9c3b4c8a0e35004654",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "“国际科技人才交流·科技创新支撑乡村振兴发展专题”活动在南京成功举办",
+        "第二届中欧科技管理人员交流计划在京启动",
+        "2024年GEO工作计划项目研讨会和开放数据开放知识研讨会在杭州开幕",
+        "科技部部长阴和俊率团出席二十国集团研究与创新部长级会议",
+        "2024浦江创新论坛青年科学家座谈会召开"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202409/t20240925_192044.html",
+      "https://www.most.gov.cn/kjbgz/202409/t20240924_192039.html",
+      "https://www.most.gov.cn/kjbgz/202409/t20240924_192035.html",
+      "https://www.most.gov.cn/kjbgz/202409/t20240920_192030.html",
+      "https://www.most.gov.cn/kjbgz/202409/t20240914_191532.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_20",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 20,
+    "url": "https://www.most.gov.cn/kjbgz/index_20.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "3fb70a17c6ee2679b32baf8f71f9468fd1b3693fab951a5835f60d4e78aff149",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "中方代表团赴英国参加平方公里阵列天文台（SKAO）理事会第十二次会议",
+        "2024年全国国际科技合作工作会议在京召开",
+        "“台湾杰出青年科技行”活动在蓉成功举办",
+        "科技部党组召开会议传达学习贯彻党的二十届三中全会精神",
+        "中国-柬埔寨科技创新合作联委会首次会议顺利召开"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192209.html",
+      "https://www.most.gov.cn/kjbgz/202407/t20240729_191358.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192239.html",
+      "https://www.most.gov.cn/kjbgz/202407/t20240721_191342.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192210.html"
+    ]
+  },
+  {
+    "page_id": "gov_most_21",
+    "source": "most",
+    "agency": "科技部",
+    "section": "科技部工作",
+    "page_index": 21,
+    "url": "https://www.most.gov.cn/kjbgz/index_21.html",
+    "title": "中华人民共和国科学技术部",
+    "selector": "ul.info_list2 li a",
+    "html_sha256": "51ac2646c7415b3bb7125010dc22ee792c2ffe9fa0bbf906d6b41cb2dd69014f",
+    "query": "请按页面顺序提取科技部“科技部工作”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "科技部副部长陈家昌会见国际遗传工程和生物技术中心总干事劳伦斯·班克斯",
+        "科技部副部长陈家昌会见中国美国商会总裁何迈可一行",
+        "积极开展援外培训 推动科技人文交流",
+        "科技部党组召开会议学习贯彻习近平总书记重要讲话和全国科技大会精神",
+        "科技部部长阴和俊会见芬兰经济事务与就业部部长吕德曼"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192215.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192240.html",
+      "https://www.most.gov.cn/kjbgz/202410/t20241030_192218.html",
+      "https://www.most.gov.cn/kjbgz/202406/t20240627_191250.html",
+      "https://www.most.gov.cn/kjbgz/202406/t20240626_191240.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_12",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 12,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_12.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "0081fac28728e422bf885f0945b59dd58de190b755efcd2c2eaf1fbc60da1d37",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2026中国国际人才交流大会陕西行活动举办",
+        "中共中央举行纪念朱德同志诞辰140周年座谈会",
+        "习近平在纪念朱德同志诞辰140周年座谈会上的讲话",
+        "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+        "习近平接见中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖长江韬奋奖颁奖会代表"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261203_3735231.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261202_3734803.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261202_3734779.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261202_3734799.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261202_3734789.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_13",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 13,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_13.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "55748c6ea0d73015abdea26060134baff8653b5ef626067159b526849078e20d",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "陕西醉酒危险驾驶犯罪审判工作质效提升",
+        "陕西连续4年对新开工民间投资项目给予贷款贴息",
+        "陕西启动“养老贷”白名单申报",
+        "省妇联举办娘家人暖“新”关爱活动",
+        "陕西加快构建水网主骨架和大动脉"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261201_3734095.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261201_3734094.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261201_3734092.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261201_3734090.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202612/t20261201_3734085.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_14",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 14,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_14.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "47cc6e928101d5120b7fe5e550df35503e0b630d434f672fd8a3d7a1906d8650",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "服役17年的老站，换上国产新“大脑”",
+        "新修订的《陕西省档案条例》2027年1月1日起施行",
+        "陕西两个项目入选并在京集中推介",
+        "陕西规范废弃电器电子产品回收处理",
+        "让群众真正掌握自防自救技能"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261129_3729276.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261129_3729274.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261129_3729273.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261129_3729272.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261129_3729271.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_15",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 15,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_15.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "00aa278feae16d5c5545b40b0645b05b5ca9e2c5997bb54d476c1e34caa28a97",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "陕西持续提升县域经济发展质效",
+        "省十四届人大常委会第二十六次会议开展审计整改情况专题询问",
+        "陕西4园区跻身国家首批高标准数字园区建设对象名单",
+        "全国应急广播服务防汛救灾（2026年）专项行动总结会在西安召开",
+        "陕西省“文明实践我行动”暨“强基工程——文艺赋能精神文明建设”示范活动（高校专场）举行"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261127_3728800.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261127_3728795.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261127_3728791.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261127_3728790.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261127_3728788.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_16",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 16,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_16.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "cb2f8e138caf1b6fdcca2b18b08ee0d5a9854ce63b638aa62c34f9fec940c92a",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "陕西省人民代表大会常务委员会关于王青峰任陕西省副省长的决定",
+        "陕西省人民代表大会常务委员会关于接受陈昕辞去陕西省第十四届人民代表大会常务委员会委员等职务的请求的决定",
+        "陕西省人民代表大会常务委员会任免职人员名单",
+        "2026年产创协同创新活动低空经济专场在西安举行",
+        "陕西省乘用车（新能源）产业链推介招商签约互采对接会召开"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261126_3728451.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261126_3728450.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261126_3728449.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261126_3728448.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261126_3728447.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_17",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 17,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_17.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "f7eab7e885c75f6b58c42e1c023e75f8e3ed4ff232464ec358e14bae1d5d324b",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "中央安全生产考核巡查组第二十组进驻陕西省开展年度考核巡查",
+        "省政府召开经济运行分析调度会",
+        "全省新任县（市、区）党委政法委书记培训班开班",
+        "全省出版印刷发行产业链高质量发展推进会举行",
+        "“十五五”期间陕西力争完成水利投资2700亿元"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261125_3728142.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261125_3728140.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261125_3728139.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261125_3728138.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261125_3728137.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_18",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 18,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_18.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "01055cd3636587fcb0915b1d7939201004c34e4833129daf1c8f10cb59fd68e8",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "陕西扎实推进经济责任审计结果联合反馈工作",
+        "陕西21条跨市河流生态流量保障实施方案印发",
+        "陕西完成辖内长江流域主要支流中小河流治理项目核查工作",
+        "陕西持续提升依法治污能力",
+        "前10月陕西经济运行稳中向好"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261124_3727767.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261124_3727762.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261124_3727760.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261124_3727759.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261123_3727301.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_19",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 19,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_19.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "6e6d0ddd2f963cf62c5d671b4d91cedfc4db3e8f5429b312e53ef1ca7097b56a",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "陕西部署未来五年知识产权工作",
+        "第四届苏陕东西部融合发展大会举行",
+        "第七届西部国际采购展览会开幕",
+        "习近平会见澳大利亚总理阿尔巴尼斯",
+        "习近平会见新加坡总理黄循财"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261122_3727193.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261122_3727192.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261122_3727191.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261121_3727143.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261121_3727142.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_20",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 20,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_20.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "6ae803c678b5d7e834305c4bee8844ba77c32e81e3d06f9ceaaed7841d78e438",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "赵刚在西安市长安区调研信访工作并接访时强调深化民生领域信访问题集中治理 切实维护保障人民群众切身利益",
+        "省十四届人大常委会召开第九十五次主任会议",
+        "建设亚太共同体，续写“亚太奇迹”新篇章",
+        "努力实现老有所养老有所乐老有所为",
+        "全省重点产业链发展呈现“稳中有进、进中提质”态势"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261120_3726695.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261120_3726694.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261120_3726690.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261120_3726689.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261120_3726686.html"
+    ]
+  },
+  {
+    "page_id": "gov_shaanxi_21",
+    "source": "shaanxi",
+    "agency": "陕西省人民政府",
+    "section": "要闻",
+    "page_index": 21,
+    "url": "https://www.shaanxi.gov.cn/xw/sxyw/index_21.html",
+    "title": "要闻_陕西省人民政府",
+    "selector": "ul.szf_news-list li a",
+    "html_sha256": "6f15e12eea25b8b8ec2939232bf8fe1af59998404f75c5c68ea9e4ce2df562f3",
+    "query": "请按页面顺序提取陕西省人民政府“要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "《陕西省残疾人保障和发展“十五五”规划》印发",
+        "陕西省第三届托育职业技能大赛决赛举行",
+        "香港百余名高中生来陕研学",
+        "陕甘川宁毗邻区域校企人才合作倡议发起",
+        "习近平分别会见出席亚太经合组织领导人非正式会议的部分国家领导人"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261119_3726307.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261119_3726306.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261119_3726305.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261119_3726294.html",
+      "https://www.shaanxi.gov.cn/xw/sxyw/202611/t20261118_3725828.html"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_12",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 12,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_12.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "64be79c33aa403c9b69526cc246bdb2b1b12a8e67dbae3f8807ad3fcae456206",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "《山西省会展业标准体系》出台",
+        "山西中小企业创新创业大赛赛后对接会举行",
+        "学习贯彻党的二十届五中全会精神省委宣讲团在吕梁、我省金融系统宣讲",
+        "深化国资国企改革 持续塑强竞争优势",
+        "山西19家省重点实验室获批建设"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261126_10267320.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261126_10267319.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261125_10266518.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261125_10266517.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261125_10266516.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_14",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 14,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_14.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "bd663657629f37cee68813c70a58c2a16121c698947bac6fc93be96adbfe7f6e",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "全省林缘地带100米内可燃物清理工作启动",
+        "学习贯彻党的二十届五中全会精神省委宣讲团在忻州、晋城、运城、省直机关宣讲",
+        "山西部署“十五五”质量强省建设工作",
+        "山西首家省级数字广告产业园揭牌",
+        "中俄文化交流嘉年华启动 三晋文化邂逅伏尔加河畔风情"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261122_10264761.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261121_10264646.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261121_10264644.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261121_10264642.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261121_10264640.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_15",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 15,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_15.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "75923964ee8aeed81702f5125802c6c87ed850fe39b62d64a428e9da7839427b",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "从“用上电”到“用好电”——山西农村配电网升级二十年蝶变",
+        "铁腕执法守底线 精准监管护三晋",
+        "首批“晋心调解”婚姻家庭纠纷调解工作品牌公布",
+        "【五中全会精神在基层】以高质量党建引领企业高质量发展",
+        "【五中全会精神在基层】推动养老服务从“有”向“优”转变"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261119_10262606.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261119_10262604.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261119_10262602.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261118_10261867.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261118_10261866.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_16",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 16,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_16.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "4e8f622173a30ecd1732f4b4b27d16d6b90c4ec272183fde8b64c9f9535a24f4",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "山西省省属企业社会责任披露进入规范提升新阶段",
+        "雄忻高铁山西段进入联调联试阶段",
+        "首届全省退役军人事务员职业技能大赛举行",
+        "2026两个博览会在苏州举行 山西展区精彩亮相",
+        "晋问AI：一座“会说话”的山西典籍馆"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261116_10260049.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261116_10260046.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261116_10260044.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261116_10260042.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261116_10260040.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_17",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 17,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_17.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "36182a24bc22c6dabea300dcc1a08596c824c2cfba6ab43c7f6c5e88e9f6178e",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "下周山西冷空气活动频繁",
+        "宣讲进基层 精神入人心",
+        "以高质量党建引领高质量发展",
+        "山西两项县域特色产业担保模式入选全国典型案例",
+        "第二十三届中国国际农产品交易会在杭州开幕 山西57家企业参展"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261115_10259901.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261114_10259761.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261114_10259760.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261114_10259759.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261114_10259758.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_18",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 18,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_18.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "2055476d37aac6a95946293f261311993133b4787eea6dbd47885075711285b1",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "省属高校分别召开会议 传达学习党的二十届五中全会精神",
+        "织密保障网络 增进民生福祉",
+        "共享进博机遇 同启开放未来",
+        "省财政完成今年中央消费品以旧换新资金下达工作",
+        "植保社会化服务筑牢粮食生产绿色屏障"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261112_10258238.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261112_10258237.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261112_10258234.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261112_10258233.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261112_10258232.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_19",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 19,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_19.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "17f01461d856e40e09cad1ed99efd6b281960f79add802eb5752cde7e67a07ef",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "【关注第九届进博会】非遗文创：同守一脉共创未来",
+        "山西省2027年表（导）演类、播音与主持类统考报名时间为11月11日至15日",
+        "省直单位分别召开会议 传达学习党的二十届五中全会精神",
+        "【中央媒体关注山西】山寺相依，守护历经千年的“对望”",
+        "科技助力 “望闻问切”守护矿产"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261111_10257458.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261111_10257456.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261110_10256923.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261110_10256916.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261110_10256915.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_20",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 20,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_20.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "e23dc7317f466fa7efb51978c014052f9e1842f6672785351540f0b5fa915087",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "【五中全会精神在基层】山西新石能源科技有限公司：以高质量党建引领企业行稳致远",
+        "从管理向服务转变 从兜底向提质拓展",
+        "省发展改革委发布首批35个省级应用场景清单",
+        "2026年“我最喜欢的自驾游线路”名单揭晓 山西两公路入选",
+        "山西17条硬核措施促进非化石能源电力消费"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261109_10255695.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261109_10255693.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261109_10255692.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261109_10255691.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261109_10255690.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_21",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 21,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_21.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "f082760a370a5b0e7448ef8f057fb8d8605dcbae134ab12485d8f6ae8894bcdc",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2026年消防宣传月活动启动",
+        "雄忻高铁山西段外部供电工程全部投产送电",
+        "【五中全会精神在基层】应县白马石乡：争当乡村振兴排头兵",
+        "【五中全会精神在基层】山西长河天泽合成材料制造有限公司：党建领航加快高质量发展",
+        "太原大同朔州忻州吕梁晋中召开会议传达学习党的二十届五中全会精神"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261107_10255467.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261107_10255465.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261107_10255463.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261107_10255460.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261106_10254486.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_shanxi_22",
+    "source": "shanxi",
+    "agency": "山西省人民政府",
+    "section": "山西要闻",
+    "page_index": 22,
+    "url": "https://www.shanxi.gov.cn/ywdt/sxyw/index_22.shtml",
+    "title": "山西要闻 - 山西省人民政府",
+    "selector": "ul.common-textnews-list li a",
+    "html_sha256": "003026eca183f1495e2f3a8e4a76cdd7797b7fa954bb5159baed0a29aa723f46",
+    "query": "请按页面顺序提取山西省人民政府“山西要闻”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "前三季度全省社会融资规模新增3839.01亿元",
+        "全链条履职守护医保基金安全",
+        "2026年全省移风易俗优秀文艺节目集中展演活动在太原举办",
+        "“绿电园区”专题推介对接会在上海举办",
+        "山西首届社区工作者职业技能大赛收官"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261105_10253198.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261105_10253196.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261105_10253193.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261105_10253191.shtml",
+      "https://www.shanxi.gov.cn/ywdt/sxyw/202611/t20261105_10253189.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_cq_12",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 12,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_12.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "6241483beea84e523ff419a8f3e68aa6cea8f4d5a40443ae7bf6b04e07c58cf6",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "卫星定位延伸到地下车库 无人机巡河使涉水事件下降超八成 从“天边”到“身边” 空天技术走进重庆日常",
+        "统筹推进各领域党组织建设 推动政治功能和组织功能全面增强",
+        "近两年重庆获批国家社科基金项目560余项",
+        "头雁领飞 群雁齐追 雏雁跟飞——重庆公安深入推进“师带徒”百千万工程",
+        "重庆人把时间酿成美味 两月“炕”腊肉 半年“养”腐乳 四年“等”冬菜"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261204_16525992.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261204_16526008.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261204_16525989.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261204_16525971.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261204_16525950.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_13",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 13,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_13.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "16c476241e5f4d772e3f51d7916aadb06770555db206e7eeee2eee210e06833b",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "从“一湾一港一厂” 看成渝双核如何同频共振",
+        "守护市民接娃就医路 今年重庆完成100所学校、50家医院周边环境提升",
+        "重庆“渝邻共治”何以破解超大城市治理难题 从议事桌、边角地、老街看解题思路",
+        "新就业形态劳动者注意！这些人可免费接种流感疫苗 接种单位名单看这里",
+        "重庆成都双核联动联建会议第五次会议在渝召开 陈新武曹立军出席并讲话"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261203_16518503.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261203_16518500.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261203_16518499.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261203_16518490.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261202_16517066.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_14",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 14,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_14.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "ea6a33754dad6226f0de9ac8b7d687f355df874ae079f46449d04f050746877d",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "守正铸魂聚合力 创新赋能启新程——2026年重庆思想政治工作综述",
+        "重庆市政府门户网站西语版、法语版上线 建成多语种国际传播矩阵",
+        "全市水利系统交出除险固安成绩单 建立全流程闭环管控机制 排查风险隐患上万处",
+        "在重庆，办“一件事”就这么轻松——全市政务服务全面通办改革一线观察",
+        "重庆出台“十五五”疾控规划 30分钟基层响应 4小时全市动员"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261201_16504051.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261201_16504037.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261201_16504028.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261201_16504027.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202612/t20261201_16504023.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_15",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 15,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_15.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "fc36183cc154689a30fa58d9a710e14e9ecda1e0e0be0d854fb2f45e48583a92",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "少年剑客两江论剑 2026年重庆市青少年击剑锦标赛开赛",
+        "新金家岩隧道贯通 成渝铁路重庆至江津段改造工程提速",
+        "重点项目“重”在兜底“一老一小” 重庆一批民生项目加快落地",
+        "金凤城市中心一期三标段 项目主体全面封顶",
+        "市委宣讲团赴各地各部门各单位各学校各企业宣讲党的二十届五中全会精神 推动全会精神深入人心落地生根"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261130_16496186.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261130_16496185.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261130_16496183.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261130_16496179.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261129_16494162.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_16",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 16,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_16.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "45b32261f6842581bd4a5397b241b1f73da73df3fad698b91ebc2ae1fb042888",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "缅怀革命先烈 传承红岩精神 重庆社会各界纪念“11·27”烈士殉难77周年",
+        "锚定4个关键词 以全面从严治党新成效护航重庆高质量发展",
+        "真抓实干勇争先 凝心聚力开新局——我市广大党员干部围绕市委六届十次全会精神谈体会话落实",
+        "创意点亮山城 奇思照进现实 首届重庆国际城市创意博览会启幕",
+        "一号接入 分类受理 12353全国殡葬服务热线在重庆启用"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261128_16488850.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261128_16488849.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261128_16488841.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261128_16488836.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261128_16488832.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_17",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 17,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_17.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "248c30f88ec898fe63d38408d764041d95c7b9af37b694113cbd12bdcc41968f",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "入境游持续升温",
+        "中国青年志愿服务项目大赛颁奖仪式举行 决出金奖150个",
+        "市委六届十次全会召开 持之以恒推进全面从严治党 纵深推进新时代市域党建新高地建设 奋力谱写中国式现代化重庆篇章 市委常委会主持 市委书记袁家军讲话",
+        "严字当头 实干兴渝——写在中国共产党重庆市第六届委员会第十次全体会议召开之际",
+        "把全会精神落实到具体工作中体现在实际行动上 市委宣讲团赴各地各单位和企业宣讲党的二十届五中全会精神"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261127_16480825.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261127_16480812.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261126_16479789.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261126_16475371.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261126_16475364.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_18",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 18,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_18.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "f5c47a3711f4501d3065d30c11b3b497bc598bf1609ae5e7ea6d9f8c138d0e90",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "成渝地区“一带一路”国际技术转移中心促进创新资源跨境流动 新增东盟三国海外节点",
+        "不限学历、资历、职称、年龄 我市向重点企业开放高层次人才评价权限",
+        "聚焦污染防治 重庆立法守护溶洞生态环境",
+        "重庆市学校安全条例草案明确——学校周边200米以内公共区域适用规定",
+        "重庆整治养老机构消防欠账，不搞“一关了之” 651家“领证” 207家关停"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261125_16469348.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261125_16469342.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261125_16469339.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261125_16469331.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261125_16469325.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_19",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 19,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_19.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "6a4c8f84828bf6f0a30dcdcff9d7e7698daa370496c9be9c2212348cb6398307",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "《重庆市民营企业社会责任报告（2026）》发布 调研企业社会责任总体评分同比提高1.52分",
+        "贯通欧美、中国（川渝）、东盟三大市场 11条跨境游精品线路发布",
+        "2026中国—东盟周在渝开幕 袁家军会见重要嘉宾并宣布开幕 玛利甲·集拉班瓦尼出席并致辞 陈新武 张利忠 阿斯塔纳·阿卜杜勒·阿齐兹致辞 昂梭 钦貌梭 程丽华出席",
+        "袁家军陈新武会见山东省省长周乃翔",
+        "2026中国—东盟周今日在渝启幕 跨越山海 共绘同心圆"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261124_16464281.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261124_16464280.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261123_16463185.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261123_16463746.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261123_16459182.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_20",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 20,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_20.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "2260b50fe8aa94266c5b5678f5549589dd28caf2f90a444ab739d20fe9280a7b",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "推动教育科技人才一体发展 把学生放进真实问题 把科研放进产业场景",
+        "中外嘉宾点赞重庆产业生态，为人才发展支招——条条“新赛道” 人才怎么跑",
+        "一场场“新型招聘会”来了 为人才“清单化画像” 精准高效对接产业链",
+        "人才来 岗位来 服务来 西部引才涌动“重庆引力”",
+        "重庆发布86项低空产业发展机会清单 预计总投资约289亿元"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261122_16456965.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261122_16456963.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261122_16456961.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261122_16456960.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261122_16456949.html"
+    ]
+  },
+  {
+    "page_id": "gov_cq_21",
+    "source": "cq",
+    "agency": "重庆市人民政府",
+    "section": "今日重庆",
+    "page_index": 21,
+    "url": "https://www.cq.gov.cn/ywdt/jrcq/index_21.html",
+    "title": "今日重庆_重庆市人民政府网",
+    "selector": ".common-list li a",
+    "html_sha256": "190c3a4b149e9fed272275afe59eff3178ff71376cf71d88b243f2c3971b2e6b",
+    "query": "请按页面顺序提取重庆市人民政府“今日重庆”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "@科研人员 重庆启动2026年度乡村振兴专项项目申报",
+        "12月1日起，新海航天津航空重开重庆⇌乌鲁木齐⇌阿勒泰航线",
+        "袁家军在调研低空经济安全发展工作时强调 积极探索低空安全治理路子 扎实推进低空经济创新发展强市建设 陈新武参加",
+        "市委六届十次全会将于11月26日召开",
+        "市委宣讲团深入各级各部门宣讲党的二十届五中全会精神"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261121_16451558.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261121_16451553.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261120_16450013.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261120_16443708.html",
+      "https://www.cq.gov.cn/ywdt/jrcq/202611/t20261120_16443706.html"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_12",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 12,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_12.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "4a07399e68b78c757a5bebe0013ac45b9780858cd28c83a7f0e2f1e9cb16dacd",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "“能否解决实际问题”是“武有绝活”赛场上的必答题",
+        "2026CFS世界总决赛在汉激战，加速将赛事流量转化为城市消费增量",
+        "孙志洋赴武汉革命博物馆学习调研：传承红色基因、牢记初心使命，奋力推进中国式现代化武汉实践",
+        "“米洋人”医学助理之子接受长江日报记者专访：“米洋人”“鲍洋人”后人生活在同一小城",
+        "武汉拟新增8个国家3A级旅游景区"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887143.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887142.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887665.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887140.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202612/t20261201_2887594.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_13",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 13,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_13.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "d419581bbd80c57c6ee8612d853b58806524d9423a986d17c311aa419f0156af",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "全市“五个中心”重大项目四季度现场推进会召开 集中精力抓好重大项目谋划建设 以重大项目牵引支撑高质量发展",
+        "鸡蛋壳上刻“中国”",
+        "飒！这些新人坐装甲车举行婚礼",
+        "商场屋顶改建空中绿电厂 一年可省电费近10万元",
+        "2026禁毒研究学术论坛在汉举行"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261129_2886322.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261129_2886331.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261129_2886327.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261129_2886325.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261129_2886324.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_14",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 14,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_14.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "0df26226b13f5531576a883223577329e6d99b3fce55b01c88fca91b8e404705",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "市政府举行专题学习：加快建设更高水平法治政府，以高质量法治服务保障高质量发展",
+        "全球科研城市排名武汉位列第八，国际科技创新中心指数连续四年进位",
+        "7年业务量年均增长20%，极兔在汉新建华中物流枢纽",
+        "AI“读单员”让订单处理效率提升90倍，武汉“小巨人”新厂房建设过半",
+        "用精细养护换全民亲近，百片公园草坪，欢迎来撒欢"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261127_2885587.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261127_2885586.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261127_2885583.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261127_2885582.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261127_2885581.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_15",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 15,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_15.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "b37cfa691829e311d0b9179aa6e90f4a63030e789cd5aa657a643b8bd95370bb",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "搭载“汉原2号”，像用豆包一样调用量子算力",
+        "“武汉量子论坛·2026”开幕",
+        "今冬观鸟首选这里！万鸟来栖，小天鹅扎堆，离市区很近，吃喝玩乐住都有",
+        "量子科技产业，武汉离合肥还有多远？",
+        "首套中性原子量子计算机数字孪生平台等创新成果在汉发布"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261125_2884511.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261125_2884507.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261124_2884403.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261124_2884337.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261124_2884272.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_16",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 16,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_16.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "32f11ce93321dcf4224c0f43f5944a1df7b58ceb3f2020b1817364b158ce6435",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "工信部发布全国中小企业特色产业集群名单 青山区石化化工新材料产业集群入选",
+        "推动武汉都市圈产业链对接 跨区域产业合作项目集中签约",
+        "APEC上，武汉企业都在聊什么",
+        "武汉市未来能源产业联盟成立 71家成员共建未来能源产业生态",
+        "一栋楼“跑通”脑机接口产业链"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261123_2883207.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261122_2883155.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261122_2883154.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261122_2883153.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261122_2883152.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_17",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 17,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_17.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "5524607b98614d4f10420256975655f777c55db0565d8f7a1465d0fa22e2cc15",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "一天两场会，对内联产业对外通市场，武汉亮出数智时代“接口”",
+        "学习贯彻党的二十届五中全会精神市委宣讲团 市委办公厅、青山、东西湖报告会举行",
+        "武汉智能体超市亮相，阿里、腾讯、字节都来上柜，他们盯上了武汉工厂的什么",
+        "2026武汉民企百强榜单发布，制造业利润增长近四成",
+        "多国驻华大使参加汉交会：武汉充满商机，值得长期布局"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261120_2882579.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261120_2882578.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261120_2882577.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261120_2882575.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261119_2882556.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_18",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 18,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_18.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "9bca43715d54ce766cde5032265fb4296b7abf2121134fbc8873a4afeb0c2953",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "市委召开专题会议研究12345市民热线优化提升工作：借鉴先进经验、深化系统改革，全力提升市民热线服务质效",
+        "88年前，两位美国人在武汉保护了2万多中国人，东湖之畔这栋楼房被认定为“不可移动文物”",
+        "光谷科创“前哨站”落地深圳 近两月一批科创企业上门对接",
+        "武汉入选国家氢能综合应用试点 青山区14家企业布局氢能全产业链",
+        "通关15分钟就进“中央厨房”，一条三文鱼身价近乎翻倍"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261118_2881299.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261118_2881298.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261118_2881297.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261118_2881296.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261118_2881295.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_19",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 19,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_19.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "e3588b3928e3a1db1434d178115999720231f0bdbee1946e66daf9266887bb1c",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "主场3:2击败上海女足，武汉女足升至女超积分榜次席",
+        "近两百在沪汉商共谋落子“科创武汉”",
+        "就业前景看好、产业潜力提升，武汉马术运动持续升温",
+        "2026武汉马运会精彩落幕，各项赛事座次排定",
+        "“森林大学”迎来秋日变装"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261116_2880701.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261116_2879948.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261116_2879941.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261116_2879944.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261116_2879950.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_20",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 20,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_20.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "b762ad5999170c1dbc4486116674d4d812969f23df6b33405e02ae4d7dbb46b4",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "武汉科技保险创新示范区2.0将做大产业共保体",
+        "中证光谷指数发布 集中映射全国光电子产业链 世界光谷立起资本标尺",
+        "学习贯彻党的二十届五中全会精神全市宣讲工作动员会暨备课会召开",
+        "第十三届产教融合发展战略国际论坛在汉开幕",
+        "科技、文化、生态多点发力，武汉城市国际影响力再获关注"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261114_2879849.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261114_2879848.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261114_2879847.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261113_2879131.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261113_2879173.shtml"
+    ]
+  },
+  {
+    "page_id": "gov_wuhan_21",
+    "source": "wuhan",
+    "agency": "武汉市人民政府",
+    "section": "武汉动态",
+    "page_index": 21,
+    "url": "https://www.wuhan.gov.cn/sy/whyw/index_21.shtml",
+    "title": "武汉动态 - 武汉市人民政府门户网站",
+    "selector": ".articleList li a",
+    "html_sha256": "a423e1baaa9711b43428abbf8c3676b79992861728f2fa2f96819bd194f38a4a",
+    "query": "请按页面顺序提取武汉市人民政府“武汉动态”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "盛阅春调研武汉火车站、汉口火车站综合改造提升工作 整体提升火车站周边交通功能 满足群众安全快捷便利出行需求",
+        "武汉产教融合地方发展指数居全国“第一方阵”",
+        "武汉首个“名特优新”街区揭牌 《小白开餐馆》主创现身荣华街与商户面对面聊避坑",
+        "全球顶奢品牌抢滩江城 ——武汉国际消费季观察①",
+        "12岁女孩靠意念通关“打地鼠”"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261115_2879887.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261112_2878274.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261112_2878273.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261111_2877599.shtml",
+      "https://www.wuhan.gov.cn/sy/whyw/202611/t20261111_2877602.shtml"
+    ]
+  }
+]

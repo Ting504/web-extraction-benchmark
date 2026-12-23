@@ -1,6 +1,6 @@
 # 网页结构化信息抽取评测
 
-本仓库包含 200 个网页快照、查询、JSON Schema、参考答案、抽取与评分代码，以及已保存的逐页预测。无需下载模型权重。测试从 HTML 快照开始，不评估在线抓取或反爬能力。
+当前评测包含 100 个政府网站列表页（Simple）和 100 个长技术文档（Hard）。每页包含 HTML 快照、查询、JSON Schema 和参考答案。仓库另保留历史 Simple v2，便于复核旧结果。测试从 HTML 快照开始，不评估在线抓取或反爬能力。
 
 ## 快速验证（不调用模型）
 
@@ -12,17 +12,35 @@ cd web-extraction-benchmark
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+python experiments/collect_simple_gov.py
 python experiments/report_oss.py
 ```
 
-上述命令按页面 ID、URL、数据与快照 SHA-256、Schema 和逐页指标检查五组完整实验，并重新生成[正式报告](experiments/results/oss/report_zh.md)。不要用 `python -O`，它会跳过断言。报告读取归档结果，不会发起推理。
+第一个脚本从政府网页快照重新提取 500 条标题，核对来源、链接、哈希和参考答案。第二个脚本检查五组已归档的实验并生成[历史报告](experiments/results/oss/report_zh.md)，不包含当前政府网页的模型分数。不要用 `python -O`，它会跳过断言。
+
+## Simple：政府网站列表
+
+[100 条样本与参考答案](experiments/dataset_simple_gov/processed/dataset.json) · [网页快照](experiments/dataset_simple_gov/raw_html/) · [采集与校验脚本](experiments/collect_simple_gov.py)
+
+选取 10 个政府网站，每站 10 个不同的列表分页。每页提取主列表前 5 条标题原文，排除导航、序号、日期、摘要和重复展示。共 500 个不同的文章链接；不同文章可能同名。任务覆盖 10 种栏目模板，并非 100 个独立网站。
+
+| 来源 | 栏目 | 页数 |
+|---|---|---:|
+| 国家统计局、国家发展改革委、生态环境部 | 数据发布、新闻发布、新闻发布 | 30 |
+| 应急管理部、财政部、科技部 | 工作动态、财政新闻、科技部工作 | 30 |
+| 陕西省、山西省、重庆市、武汉市人民政府 | 要闻、山西要闻、今日重庆、武汉动态 | 40 |
+
+每条样本提供来源 URL、CSS 选择器、快照 SHA-256 和五个对应的文章链接。标签由脚本提取，未逐条人工标注。保留完整页面结构，统一换行、去除零宽空格和页脚链接中的会话标识。标题中的连续空白合并为空格。跳过标题被截断、链接重复或有效条目不足的页面。参考答案按页面顺序保存；沿用原有评分规则，选错条目会失分，单纯顺序差异不扣分。
+
+执行 `python experiments/collect_simple_gov.py --collect experiments/runs/fresh_gov` 可限速重新采集到新目录。网页会更新，复现本版本时请直接使用仓库内的快照。
 
 ## 数据与代码
 
 | 路径 | 内容 |
 | --- | --- |
 | [Hard](experiments/dataset/processed/dataset.json) | 100 个长技术文档。5 个种子页，另有 95 个 Python 文档页。含问题、证据、字段约束、参考答案及难点说明。问题与答案由模型辅助生成。 |
-| [Simple v2](experiments/dataset_simple_v2/processed/dataset.json) | Books to Scrape 商品列表 50 页和 Hacker News 历史列表 50 页，分别取前五个价格和前五个新闻标题。用 CSS 选择器生成答案。仅有两种模板，非早期 Sample。 |
+| [Simple（当前）](experiments/dataset_simple_gov/processed/dataset.json) | 60 页中央部门网站、40 页地方政府网站。命令行 `simple` 默认使用此版本。 |
+| [Simple v2（归档）](experiments/dataset_simple_v2/processed/dataset.json) | Books to Scrape 商品列表和 Hacker News 历史列表各 50 页。仅用于复核历史分数。 |
 | [experiments](experiments/) | 数据采集、构造、实验入口和指标计算。每个数据集下的 raw_html 按 page_id 对应网页。Hard 的 processed 还含逐页正文、提纲与清单。 |
 | [web_info_extract](web_info_extract/) · [html_node](html_node/) · [base](base/) · [prompt](prompt/) | 递归 DOM 抽取、节点表示、模型客户端和提示词。 |
 | [results](experiments/results/) | 归档数据。各次实验的版本标识对应原始运行时的代码或镜像，发布副本已移除本机路径、密钥与调试示例。 |
@@ -30,6 +48,8 @@ python experiments/report_oss.py
 快照仅作评测输入，来源 URL 在每条样本中。原始网页内容归各自权利人所有。复现请使用现有快照，网页重新采集后可能发生变化。若需构造新数据，请在独立副本的空数据目录中运行 `fetch_pages.py`、`build_dataset.py` 或 `collect_simple_v2.py`，不要覆盖归档。
 
 ## 已完成结果
+
+**政府网页 Simple 尚未跑模型评测。** 下表的 Simple v2 仅指旧版商品和新闻列表。新实验在输出路径中使用 `simple_gov`，不会读取旧版 `simple` 的断点。
 
 | 数据集 | 方法 | 模型 | Precision | Recall | F1 | Exact Match |
 | --- | --- | --- | ---: | ---: | ---: | ---: |

@@ -121,13 +121,14 @@ def main():
         version = os.environ["FIRECRAWL_VERSION"]
     else:
         version = hashlib.sha256((ROOT.parent / "web_info_extract/recursive_acquisition.py").read_bytes()).hexdigest()
-    dataset = ROOT / ("dataset" if args.data == "hard" else "dataset_simple_v2")
+    dataset = ROOT / ("dataset" if args.data == "hard" else "dataset_simple_gov")
+    run_name = "simple_gov" if args.data == "simple" else "hard"
     raw = (dataset / "processed/dataset.json").read_bytes()
     samples = json.loads(raw)
     assert len(samples) == len({s["page_id"] for s in samples}) == 100
-    out = ROOT / "runs/oss" / args.data / (args.method + ".json")
+    out = ROOT / "runs/oss" / run_name / (args.method + ".json")
     if args.model:
-        out = ROOT / "runs/model_comparison" / args.data / args.model / out.name
+        out = ROOT / "runs/model_comparison" / run_name / args.model / out.name
     out.parent.mkdir(parents=True, exist_ok=True)
     config = dict(method=args.method, version=version, model=args.model or EXTRACTOR_MODEL_NAME,
                   dataset_sha256=hashlib.sha256(raw).hexdigest())

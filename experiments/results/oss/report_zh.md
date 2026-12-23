@@ -1,4 +1,4 @@
-# 开源框架网页快照抽取评测
+# 历史评测：Hard 与 Simple v2（商品及新闻，不含政府网页）
 
 每组 100 页，同一数据集使用相同的 HTML 快照、中文查询、字段约束和回答模型。评测从已有 HTML 开始，不包含在线抓取、浏览器导航或反爬处理。
 
@@ -10,7 +10,7 @@
 | [simple](simple/firecrawl.json) | firecrawl | 100% | 100% | 100% | 95% | 0.9900 | 0.9900 | 0.9900 |
 | [simple](simple/recursive_dom.json) | recursive_dom | 100% | 100% | 100% | 97% | 0.9940 | 0.9940 | 0.9940 |
 
-## 新版 Simple 分项结果
+## 历史 Simple v2 分项结果
 
 | 方法 | 页面类型 | 合格且非空 | 完全匹配 | F1 |
 |---|---|---:|---:|---:|
@@ -32,5 +32,5 @@
 - 回答模型为 `qwen3.5-35b-a3b`。均使用原实验的严格抽取要求。各方法使用自身提示模板和解析逻辑。
 - Crawl4AI 0.8.0 使用 LXMLWebScrapingStrategy、DefaultMarkdownGenerator 和 LLMExtractionStrategy。关闭分块，整页抽取。合并返回块中的 items，缺少 items 或返回错误块按失败处理。
 - 自托管 Firecrawl 构建 `97f726cb4723b3c6c4733a5e4d0763b5d24d7208` 使用 /v2/parse 上传 HTML，指定 JSON 格式、Schema 并在提示中重述 Schema。首次两页配置试跑另存于 firecrawl_pilot_before_schema_prompt.json，不计入正式结果。
-- 新版 Simple 的 recursive_dom 在查询改写、节点选择、最终抽取三个阶段共用 35B 客户端，最终输出最多尝试 5 次。旧 Hard 的递归方法在节点选择和生成答案时使用了 9B，本表未纳入旧结果。
+- 历史 Simple v2 的 recursive_dom 在查询改写、节点选择、最终抽取三个阶段共用 35B 客户端，最终输出最多尝试 5 次。旧 Hard 的递归方法在节点选择和生成答案时使用了 9B，本表未纳入旧结果。
 - 各方法内部重试与提示模板存在差异，表中记录完整流程表现。五组结果均已按页面 ID、数据集及 HTML 哈希、Schema 和逐页分数复核。
