@@ -420,48 +420,6 @@
     ]
   },
   {
-    "page_id": "gov_ndrc_12",
-    "source": "ndrc",
-    "agency": "国家发展改革委",
-    "section": "新闻发布",
-    "page_index": 12,
-    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_12.html",
-    "title": "新闻发布-国家发展和改革委员会",
-    "selector": "ul.u-list li a",
-    "html_sha256": "434783cfea2eb0209c85d7f372a104f5f74b12e323452be748bed70b8f9819a9",
-    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
-    "answer_schema": {
-      "type": "object",
-      "properties": {
-        "items": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        }
-      },
-      "required": [
-        "items"
-      ]
-    },
-    "gold_answer": {
-      "items": [
-        "全力推动构建新发展格局取得新突破",
-        "2023年4月17日24时起国内成品油价格按机制上调",
-        "国家发展改革委召开学习贯彻习近平新时代中国特色社会主义思想主题教育动员部署会",
-        "创新完善宏观调控 推动经济向上向好——国家发展改革委主要负责同志在中国发展高层论坛2023年年会上的演讲",
-        "2023年3月31日24时起国内成品油价格按机制下调"
-      ]
-    },
-    "evidence_urls": [
-      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230417_1353651.html",
-      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230417_1353648.html",
-      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230407_1353399.html",
-      "https://www.ndrc.gov.cn/xwdt/xwfb/202304/t20230406_1353304.html",
-      "https://www.ndrc.gov.cn/xwdt/xwfb/202303/t20230331_1353081.html"
-    ]
-  },
-  {
     "page_id": "gov_ndrc_13",
     "source": "ndrc",
     "agency": "国家发展改革委",
@@ -837,6 +795,48 @@
       "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210419_1273739.html",
       "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210415_1272336.html",
       "https://www.ndrc.gov.cn/xwdt/xwfb/202104/t20210414_1272321.html"
+    ]
+  },
+  {
+    "page_id": "gov_ndrc_22",
+    "source": "ndrc",
+    "agency": "国家发展改革委",
+    "section": "新闻发布",
+    "page_index": 22,
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/index_22.html",
+    "title": "新闻发布-国家发展和改革委员会",
+    "selector": "ul.u-list li a",
+    "html_sha256": "d23b1ee611ecb12fa37e1505e981ff772c329eeb1886fd7b1c68bf8d75e927d1",
+    "query": "请按页面顺序提取国家发展改革委“新闻发布”栏目当前页主列表的前五条标题原文。不要包含导航、序号、发布日期、摘要、网址或同一条目的重复展示。只在 items 数组中返回五个标题字符串。",
+    "answer_schema": {
+      "type": "object",
+      "properties": {
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "items"
+      ]
+    },
+    "gold_answer": {
+      "items": [
+        "2021年2月18日24时起国内成品油价格按机制上调",
+        "国家发展改革委、国家中医药管理局负责同志就《关于加快中医药特色发展的若干政策措施》答记者问",
+        "国家发展改革委地区经济司负责人就《海南自由贸易港鼓励类产业目录（2020年本）》答记者问",
+        "建设高标准市场体系 助力构建新发展格局——国家发展改革委有关负责同志就《建设高标准市场体系行动方案》答记者问",
+        "2021年1月29日24时起国内成品油价格按机制上调"
+      ]
+    },
+    "evidence_urls": [
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202102/t20210218_1267341.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202102/t20210210_1267269.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202102/t20210204_1266889.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202102/t20210201_1266555.html",
+      "https://www.ndrc.gov.cn/xwdt/xwfb/202101/t20210129_1266271.html"
     ]
   },
   {

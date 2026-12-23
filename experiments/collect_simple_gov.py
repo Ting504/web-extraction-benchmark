@@ -90,6 +90,8 @@ def collect(site, root):
     rows = []
     seen = set()
     start, stop = (7, 20) if site == "mof" else (12, 36)
+    if site == "ndrc":
+        start = 13  # Revision 2 replaces index_12 with the next eligible page.
     with requests.Session() as session:
         for page in range(start, stop):
             path = root / "raw_html" / f"gov_{site}_{page:02}.html"
